@@ -1,0 +1,146 @@
+被执行文件名称:create_risk_analysis.hql
+Java HotSpot(TM) 64-Bit Server VM warning: ignoring option MaxPermSize=5120M; support was removed in 8.0
+Java HotSpot(TM) 64-Bit Server VM warning: Using incremental CMS is deprecated and will likely be removed in a future release
+SLF4J: Class path contains multiple SLF4J bindings.
+SLF4J: Found binding in [jar:file:/opt/cloudera/parcels/CDH-5.12.2-1.cdh5.12.2.p0.4/lib/hbase/lib/phoenix-4.14.0-cdh5.12.2-client.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: Found binding in [jar:file:/opt/cloudera/parcels/CDH-5.12.2-1.cdh5.12.2.p0.4/jars/slf4j-log4j12-1.7.5.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+SLF4J: Actual binding is of type [org.slf4j.impl.Log4jLoggerFactory]
+Java HotSpot(TM) 64-Bit Server VM warning: ignoring option MaxPermSize=5120M; support was removed in 8.0
+SLF4J: Class path contains multiple SLF4J bindings.
+SLF4J: Found binding in [jar:file:/opt/cloudera/parcels/CDH-5.12.2-1.cdh5.12.2.p0.4/jars/slf4j-log4j12-1.7.5.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: Found binding in [jar:file:/opt/cloudera/parcels/CDH-5.12.2-1.cdh5.12.2.p0.4/lib/hbase/lib/phoenix-4.14.0-cdh5.12.2-client.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+SLF4J: Actual binding is of type [org.slf4j.impl.Log4jLoggerFactory]
+
+Logging initialized using configuration in jar:file:/opt/cloudera/parcels/CDH-5.12.2-1.cdh5.12.2.p0.4/jars/hive-common-1.1.0-cdh5.12.2.jar!/hive-log4j.properties
+OK
+Time taken: 1.173 seconds
+OK
+Time taken: 0.594 seconds
+OK
+Time taken: 0.01 seconds
+OK
+Time taken: 0.041 seconds
+OK
+Time taken: 0.009 seconds
+OK
+Time taken: 0.079 seconds
+OK
+Time taken: 0.008 seconds
+OK
+Time taken: 0.029 seconds
+OK
+Time taken: 0.008 seconds
+OK
+Time taken: 0.047 seconds
+OK
+Time taken: 0.008 seconds
+OK
+Time taken: 0.043 seconds
+OK
+Time taken: 0.008 seconds
+OK
+Time taken: 0.036 seconds
+OK
+Time taken: 0.008 seconds
+OK
+Time taken: 0.056 seconds
+OK
+Time taken: 0.008 seconds
+OK
+Time taken: 0.027 seconds
+OK
+Time taken: 0.008 seconds
+OK
+Time taken: 0.03 seconds
+OK
+Time taken: 0.008 seconds
+OK
+Time taken: 0.027 seconds
+OK
+Time taken: 0.008 seconds
+OK
+Time taken: 0.027 seconds
+OK
+Time taken: 0.007 seconds
+OK
+Time taken: 0.029 seconds
+OK
+Time taken: 0.008 seconds
+OK
+Time taken: 0.027 seconds
+OK
+Time taken: 0.007 seconds
+OK
+Time taken: 0.029 seconds
+OK
+Time taken: 0.009 seconds
+OK
+Time taken: 0.088 seconds
+OK
+Time taken: 0.008 seconds
+OK
+Time taken: 0.077 seconds
+OK
+Time taken: 0.008 seconds
+OK
+Time taken: 0.059 seconds
+OK
+Time taken: 0.008 seconds
+OK
+Time taken: 0.037 seconds
+OK
+Time taken: 0.008 seconds
+OK
+Time taken: 0.03 seconds
+OK
+Time taken: 0.007 seconds
+OK
+Time taken: 0.037 seconds
+OK
+Time taken: 0.008 seconds
+OK
+Time taken: 0.026 seconds
+OK
+Time taken: 0.008 seconds
+OK
+Time taken: 0.038 seconds
+OK
+Time taken: 0.007 seconds
+OK
+Time taken: 0.036 seconds
+OK
+Time taken: 0.008 seconds
+OK
+Time taken: 0.037 seconds
+OK
+Time taken: 0.007 seconds
+OK
+Time taken: 0.057 seconds
+OK
+Time taken: 0.007 seconds
+OK
+Time taken: 0.053 seconds
+OK
+Time taken: 0.008 seconds
+OK
+Time taken: 0.029 seconds
+OK
+Time taken: 0.007 seconds
+OK
+Time taken: 0.029 seconds
+OK
+Time taken: 0.007 seconds
+OK
+Time taken: 0.03 seconds
+OK
+Time taken: 0.007 seconds
+OK
+Time taken: 0.027 seconds
+OK
+Time taken: 0.007 seconds
+FAILED: Execution Error, return code 1 from org.apache.hadoop.hive.ql.exec.DDLTask. MetaException(message:Add request failed : INSERT INTO `COLUMNS_V2` (`CD_ID`,`COMMENT`,`COLUMN_NAME`,`TYPE_NAME`,`INTEGER_IDX`) VALUES (?,?,?,?,?) )
+WARN: The method class org.apache.commons.logging.impl.SLF4JLogFactory#release() was invoked.
+WARN: Please see http://www.slf4j.org/codes.html#release for an explanation.
+执行结束，执行删除并创建4302张表

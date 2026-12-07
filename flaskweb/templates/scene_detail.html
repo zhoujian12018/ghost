@@ -1,0 +1,99 @@
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Layui</title>
+    <meta name="renderer" content="webkit">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <script src="../static/js/jquery-3.4.1.min.js" type="text/javascript"></script>
+    <link rel="stylesheet" href="../static/layui/css/layui.css" tppabs="http://layui/dist/css/layui.css" media="all">
+    <!-- 注意：如果你直接复制所有代码到本地，上述css路径需要改成你本地的 -->
+
+</head>
+<body>
+<form class="layui-form layui-form-pane" action="" id="insert_info" lay-filter="insert_info">
+        <div class="layui-form-item">
+        <input id="request_id" name="id" lay-verify="required" autocomplete="off" placeholder="请输入id"
+               class="layui-input"
+               value="{{data_dic.id}}" type="hidden" readonly>
+        <div class="layui-inline">
+            <label class="layui-form-label required"><span style="color: red;">* </span>任务名称:</label>
+            <div class="layui-input-inline" style="width: 240px">
+                <input id="project_name" type="text" name="project_name" class="layui-input" style="width: 240px" value="{{data_dic.project_name}}" readonly>
+            </div>
+        </div>
+        <div class="layui-inline">
+            <label class="layui-form-label"><span style="color: red;">* </span>创建人:</label>
+            <div class="layui-input-block">
+                <input id="create_by" type="text" name="create_by"
+                       class="layui-input" style="width: 240px" value="{{data_dic.create_by}}" readonly>
+            </div>
+        </div>
+    </div>
+    <div class="layui-form-item">
+        <div class="layui-inline">
+            <label class="layui-form-label required"><span style="color: red;">* </span>目标表名:</label>
+            <div class="layui-input-inline" style="width: 240px">
+                <input id="target_tb" type="text" name="target_tb" required lay-verify="required" autocomplete="off"
+                       class="layui-input" style="width: 240px" value="{{data_dic.target_tb}}" readonly>
+            </div>
+        </div>
+        <div class="layui-inline">
+            <label class="layui-form-label"><span style="color: red;">* </span>子任务:</label>
+            <div class="layui-input-block">
+                <input id="subtask" type="text" name="subtask"
+                       class="layui-input" style="width: 240px" value="{{data_dic.subtask}}" readonly>
+            </div>
+        </div>
+    </div>
+
+    <div class="layui-form-item">
+        <div class="layui-inline">
+            <label class="layui-form-label required"><span style="color: red;">* </span>执行时间:</label>
+            <div class="layui-input-inline" style="width: 240px">
+                <input id="update_time" type="text" name="update_time" required lay-verify="required" autocomplete="off"
+                       class="layui-input" style="width: 240px" value="{{data_dic.update_time}}" readonly>
+            </div>
+        </div>
+        <div class="layui-inline">
+            <label class="layui-form-label"><span style="color: red;">* </span>执行状态:</label>
+            <div class="layui-input-block">
+                <input id="status" type="text" name="status"
+                       class="layui-input" style="width: 240px" value="{{data_dic.status}}" readonly>
+            </div>
+        </div>
+    </div>
+   <div class="layui-form-item">
+        <label class="layui-form-label"><span style="color: red;">* </span>结果详情:</label>
+        <div class="layui-input-block">
+<!--            <input type="text" id="msg" name="msg" class="layui-input" value="{{data_dic.msg}}" readonly>-->
+            <textarea name="msg" id="msg" class="layui-textarea" value="{{data_dic.msg}}">{{data_dic.msg}}</textarea>
+        </div>
+    </div>
+
+    <div class="layui-form-item" style="position:fixed; left:43%; bottom:120px; width:100%; ">
+        <button type="button" class="layui-btn" name="close" value="取消" onclick="closeWindow()">确定</button>
+    </div>
+</form>
+
+<script src="../static/layui/layui.js" charset="utf-8"></script>
+<!-- 注意：如果你直接复制所有代码到本地，上述 JS 路径需要改成你本地的 -->
+<script>
+
+    function closeWindow() {//关闭弹出层事件
+        var index = parent.layer.getFrameIndex(window.name);
+        parent.layer.close(index);
+    }
+
+
+</script>
+
+<style>
+    td .layui-form-select {
+        margin-top: -10px;
+        margin-left: -15px;
+        margin-right: -15px;
+    }
+</style>
+</body>
+</html>

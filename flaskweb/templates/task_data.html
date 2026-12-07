@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>测试管理系统</title>
+    <link rel="shortcut icon" href="../static/images/favicon.ico">
+    <meta name="renderer" content="webkit">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <link rel="stylesheet" href="../static/layui/css/layui.css" tppabs="http://layui/dist/css/layui.css" media="all">
+    <link href="../static/css/bootstrap.min.css" rel="stylesheet">
+    <link href="../static/css/font-awesome.css" rel="stylesheet">
+    <link href="../static/layui/css/layui.css" rel="stylesheet">
+    <!-- FooTable -->
+    <link href="../static/css/footable.core.css" rel="stylesheet">
+    <link href="../static/css/animate.css" rel="stylesheet">
+    <link href="../static/css/style_min.css" rel="stylesheet">
+    <script src="../static/js/jquery-3.4.1.min.js" type="text/javascript"></script>
+    <style>
+        .layui-form-select .layui-select-title .layui-icon-close {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            cursor: pointer;
+            transition: all .3s;
+            -webkit-transition: all .3s;
+            font-size: 12px;
+        }
+
+        .layui-form-select .layui-select-title .layui-icon-close::before {
+            border-radius: 50%;
+            background: #b8b8bb;
+            color: #fff;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+
+<div id="wrapper">
+
+    <nav class="navbar-default navbar-static-side" role="navigation" lay-filter="demo" style="margin-right: 10px;">
+        <div class="sidebar-collapse ">
+            <ul class="nav metismenu layui-nav layui-nav-tree layui-bg-cyan layui-inline" id="side-menu"
+                lay-shrink="all">
+                <li class="nav-header">
+                    <div class="dropdown profile-element"> <span>
+                            <img alt="image" class="img-circle" src="../static/images/profile_small.jpg"/>
+                             </span>
+                        <a data-toggle="dropdown" class="dropdown-toggle" href="#">
+                            <span class="clear"> <span class="block m-t-xs"> <strong
+                                    class="font-bold">{{username}}</strong>
+                             </span> <span class="text-muted text-xs block">管理员 <b class="caret"></b></span> </span>
+                        </a>
+                        <ul class="dropdown-menu animated fadeInRight m-t-xs">
+                            <li><a href="/home/index" style="color:#000;">个人信息</a></li>
+                            <li class="divider"></li>
+                            <li><a href="/logout" style="color:#000;">登出</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <!--                <li>-->
+                <!--                    <a href="/home/index"> <span class="nav-label">测试任务信息</span></a>-->
+                <!--                </li>-->
+                <li class="layui-nav-item">
+                    <a href="javascript:;"><i class="layui-icon">&#xe705;</i>测试管理</a>
+                    <dl class="layui-nav-child">
+                        <dd><a href="../home/index">测试环境信息</a></dd>
+                        <dd><a href="../add/mock">Mock节点信息</a></dd>
+                        <dd><a href="../home/taskData">测试任务信息</a></dd>
+                    </dl>
+
+                </li>
+                <li class="layui-nav-item">
+                    <a href="javascript:;"><i class="layui-icon">&#xe628;</i>自动化管理</a>
+                    <dl class="layui-nav-child">
+                        <dd><a href="../interface/home">自动化造数</a></dd>
+                        <dd><a href="../scene_auto/home">场景自动化</a></dd>
+                        <dd><a href="../uploadFile/index">源表同步</a></dd>
+                         <dd><a href="../devtools/index">测试工具</a></dd>
+                    </dl>
+                </li>
+            </ul>
+
+        </div>
+    </nav>
+
+    <div id="page-wrapper" class="gray-bg">
+        <div class="row border-bottom">
+            <nav class="navbar navbar-static-top" role="navigation" style="margin-bottom: 0">
+                <!--                <div class="navbar-header">-->
+                <!--                    <a class="navbar-minimalize minimalize-styl-2 btn btn-primary " href="#"><i class="fa fa-bars"></i>-->
+                <!--                    </a>-->
+                <!--                    <form role="search" class="navbar-form-custom" action="search_results.html">-->
+                <!--                    </form>-->
+                <!--                </div>-->
+                <ul class="nav navbar-top-links navbar-right">
+                    <li>
+                        <span class="m-r-sm text-muted welcome-message">欢迎来到测试信息管理中心</span>
+                    </li>
+                    <li>
+                        <a href="/logout"><i class="layui-icon">&#xe682;</i>
+                            注销
+                        </a>
+                    </li>
+                </ul>
+
+            </nav>
+        </div>
+        <div class="row wrapper border-bottom white-bg page-heading">
+            <div class="col-lg-10">
+                <h3>测试任务管理</h3>
+                <ol class="breadcrumb">
+                    <li>
+                        <a>测试管理</a>
+                    </li>
+                    <li class="active">
+                        <strong>测试任务信息</strong>
+                    </li>
+                </ol>
+            </div>
+            <div class="col-lg-2">
+
+            </div>
+        </div>
+        <fieldset class="layui-elem-field layui-field-title" style="margin-top: 1px;">
+        </fieldset>
+        <form class="layui-form layui-form-pane" action="" id="search_info">
+            <div class="layui-form-item">
+                <label class="layui-form-label">应用系统</label>
+                <div class="layui-input-inline" style="width: 135px">
+                    <select name="projects_name" id="projects_name" lay-search>
+                        <option name="projects_name_op" value="">请选择应用系统</option>
+                        {% for option in projects_name_list %}
+                        <option name="projects_name_op" value={{option}}>{{option}}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <label class="layui-form-label">测试人员</label>
+
+                <div class="layui-input-inline" style="width: 120px">
+                    <select name="tester_name" id="tester_name" lay-search>
+                        <option name="tester_name_op" value="">请选择测试人员</option>
+                        <option name="tester_name_op" value="{{username}}" selected="">{{username}}</option>
+                        {% for option in tester_name_list %}
+                        {% if username!=option %}
+                        <option name="tester_name_op" value={{option}}>{{option}}</option>
+                        {% endif %}
+                        {% endfor %}
+                    </select>
+                </div>
+                <label class="layui-form-label">任务名称</label>
+                <div class="layui-input-inline">
+                    <input id="request_no" type="text" name="request_no" autocomplete="off" placeholder="请输入任务名称"
+                           class="layui-input">
+                </div>
+                <label class="layui-form-label">任务状态</label>
+                <div class="layui-input-inline" style="width: 120px">
+                    <select id="status" name="status" lay-search>
+                        <option name="status_op" value="">请选择状态</option>
+                        <option name="status_op" value="未开始">未开始</option>
+                        <option name="status_op" value="进行中">进行中</option>
+                        <option name="status_op" value="已完成">已完成</option>
+                        <option name="status_op" value="已上线">已上线</option>
+                        <option name="status_op" value="暂停">暂停</option>
+                    </select>
+                </div>
+                <label class="layui-form-label">上线时间</label>
+                <div class="layui-input-inline">
+                    <input type="text" name="s_date" id="s_date" autocomplete="off" value="" placeholder="请选择时间范围"
+                           style="width: 180px;" class="layui-input">
+                </div>
+                <div class="layui-input-inline">
+                    <button type="button" class="layui-btn" id="searc" lay-filter="search" lay-event="searc">查询
+                    </button>
+                    <button type="reset" class="layui-btn" id="reset">重置
+                    </button>
+                </div>
+            </div>
+        </form>
+
+        <table class="layui-hide" id="test" lay-filter="test" lay-data="{id: 'idTest'}"></table>
+        <script type="text/html" id="toolbarDemo">
+            <div class="layui-btn-container">
+                <button class="layui-btn layui-btn-sm" lay-event="getCheckData">获取选中行数据</button>
+                <button class="layui-btn layui-btn-sm" lay-event="getCheckLength">获取选中数目</button>
+                <button type="button" class="layui-btn layui-btn-sm" id="add" lay-event="add">新增</button>
+            </div>
+        </script>
+
+        <script type="text/html" id="barDemo">
+            <a class="layui-btn layui-btn-xs" lay-event="edit">编辑</a>
+            <a class="layui-btn layui-btn-danger layui-btn-xs" lay-event="del">删除</a>
+        </script>
+
+
+        <!-- 注意：如果你直接复制所有代码到本地，上述 JS 路径需要改成你本地的 -->
+        <script src="../static/layui/layui.js" charset="utf-8"></script>
+
+        <script>
+            window.onload = function () {
+                url = window.location.pathname;
+                console.log(url);
+                $("a[href='.." + url + "']").parent().addClass('layui-this');
+                $("a[href='.." + url + "']").parent().parent().parent().addClass('layui-nav-itemed');
+            }
+        </script>
+
+        <script>
+
+            //时间范围控件实现
+            layui.use(['form', 'layedit', 'laydate', 'table', 'element'], function () {
+                var form = layui.form,//表单
+                    $ = layui.$,//jquery
+                    table = layui.table,//表格
+                    layer = layui.layer,//基础
+                    laypage = layui.laypage,//分页
+                    laydate = layui.laydate,//日期
+                    util = layui.util,
+                    excel = layui.excel;//导出表格
+                var myDate = new Date();//获取当前时间设置选择时间的范围
+                var maxtime = myDate.getFullYear() + "-" + (myDate.getMonth() + 1) + "-" + (myDate.getDate());//拼接当前是时间
+
+                //初始化选择时间控件
+                laydate.render({
+                    elem: '#s_date'
+                    , type: 'date'
+                    , range: '~'
+                    , max: maxtime//设置选择最大时间为当前
+                    , calendar: true
+                    , btns: ['clear', 'confirm', 'now']
+                    , done: function (value, date) {
+                        //这里时选中后触发事件
+                        //value是选中的值
+                        var time = value;
+
+                    }
+                });
+
+            });
+
+
+            layui.use('table', function () {
+                var table = layui.table;
+
+                table.render({
+                    elem: '#test'
+                    , url: '/home/task_info'/*tpa=http://test/table/demo1.json*/
+                    , toolbar: '#toolbarDemo' //开启头部工具栏，并为其绑定左侧模板
+                    , defaultToolbar: ['filter', 'exports', 'print', { //自定义头部工具栏右侧图标。如无需自定义，去除该参数即可
+                        title: '提示'
+                        , layEvent: 'LAYTABLE_TIPS'
+                        , icon: 'layui-icon-tips'
+                    }]
+                    , title: '测试任务信息表'
+                    , cols: [[
+                        {type: 'checkbox', fixed: 'left'}
+                        , {
+                            field: 'task_id',
+                            title: 'ID',
+                            width: 50,
+                            fixed: 'left',
+                            unresize: true,
+                            sort: true,
+                            hide: true
+                        }
+                        , {field: 'projects_name', title: '应用系统', width: 100}
+                        , {field: 'feature_no', title: '需求编号', edit: 'text', width: 100}
+                        , {field: 'request_no', title: '提测单', width: 120}
+                        , {field: 'tester_name', title: '测试人', width: 100}
+                        , {field: 'test_no', title: '测试单', width: 120}
+                        , {field: 'version', title: '版本号', width: 150}
+                        , {field: 'request_type', title: '需求类型', width: 100, hide: true}
+                        , {field: 'status', title: '测试状态', width: 100}
+                        , {field: 'progress', title: '测试进度', width: 100}
+                        , {field: 'plan_test_date', title: '计划提测时间', width: 115}
+                        , {field: 'actual_test_date', title: '实际提测时间', width: 115}
+                        , {field: 'plan_online_date', title: '计划上线时间', width: 115}
+                        , {field: 'actual_online_date', title: '实际上线时间', width: 115}
+                        , {field: 'remark', title: '备注'}
+                        , {fixed: 'right', title: '操作', toolbar: '#barDemo', width: 120}
+                    ]]
+                    , page: true
+
+                });
+
+
+                //头工具栏事件
+                table.on('toolbar(test)', function (obj) {
+                    var checkStatus = table.checkStatus(obj.config.id);
+                    switch (obj.event) {
+                        case 'getCheckData':
+                            var data = checkStatus.data;
+                            layer.alert(JSON.stringify(data));
+                            break;
+                        case 'getCheckLength':
+                            var data = checkStatus.data;
+                            layer.msg('选中了：' + data.length + ' 个');
+                            break;
+                        case 'isAll':
+                            layer.msg(checkStatus.isAll ? '全选' : '未全选');
+                            break;
+
+                        //自定义头工具栏右侧图标 - 提示
+                        case 'LAYTABLE_TIPS':
+                            layer.alert('这是工具栏右侧自定义的一个图标按钮');
+                            break;
+                        case 'add':
+                            layer.open({
+                                area: ["900px", "800px"],
+                                title: "添加任务",
+                                type: 2,
+                                content: '/add/taskData' //这里content是一个URL，如果你不想让iframe出现滚动条，你还可以content: ['http://sentsin.com', 'no']
+                            });
+                            break;
+
+                    }
+
+                });
+                //监听行工具事件
+                table.on('tool(test)', function (obj) {
+                    var data = obj.data;
+                    //console.log(obj)
+                    if (obj.event === 'del') {
+                        layer.confirm('确认删除？', function (index) {
+                                $.ajax({
+                                    url: "/del/task_data",
+                                    dataType: 'json',
+                                    type: "POST",
+                                    data: {"task_id": data.task_id},
+                                    success: function (data) {
+                                        if (data.code == 200) {
+                                            layer.msg('删除成功', {
+                                                icon: 1,
+                                                time: 700 //改成2秒（默认为3秒）
+                                            }, function () {
+                                                table.reload("test");//刷新table
+
+                                            });
+
+                                        } else if (data.code == 300000) {
+                                            layer.msg('删除成功', {
+                                                icon: 1,
+                                                time: 2000 //改成2秒（默认为3秒）
+                                            }, function () {
+                                                window.location.href = document.location;
+
+                                            });
+                                        }
+
+                                    },
+
+                                });
+                            }
+                        );
+                    } else if (obj.event === 'edit') {
+                        layer.open({
+                            title: "编辑任务",
+                            area: ["900px", "800px"],
+                            type: 2,
+                            content: '/edit/task_data?task_id=' + data.task_id //这里content是一个URL，如果你不想让iframe出现滚动条，你还可以content: ['http://sentsin.com', 'no']
+                        });
+                    }
+
+                })
+                ;
+
+                $("#searc").click(function () {
+                    var projects_name = $("#projects_name").val();
+                    var tester_name = $("#tester_name").val();
+                    var request_no = document.getElementById("request_no").value
+                    var status = $("#status").val();
+                    var s_date = document.getElementById("s_date").value
+                    table.reload('test', {
+                        url: '/search/task_data'
+                        ,
+                        where: {
+                            projects_name: projects_name,
+                            tester_name: tester_name,
+                            request_no: request_no,
+                            status: status,
+                            s_date: s_date
+                        } //设定异步数据接口的额外参数
+                        ,
+                        page: {
+                            curr: 1
+                        }
+                    });
+                })
+
+
+            });
+
+
+        </script>
+        <script>
+             layui.use('form', function () {
+                var form = layui.form;
+                form.on('select', function (data) {
+                if (data.value != "") {
+                    $(data.elem).siblings(".layui-form-select").children(".layui-select-title").children(".layui-edge").css("display", "none")
+                    $(data.elem).siblings(".layui-form-select").children(".layui-select-title").append('<i class="layui-icon layui-icon-close selectDelete"></i>')
+                } else {
+                    $(data.elem).siblings(".layui-form-select").children(".layui-select-title").children(".selectDelete").remove()
+                    $(data.elem).siblings(".layui-form-select").children(".layui-select-title").children(".layui-edge").css("display", "block")
+                }
+            });
+            // 点击删除选中的选项
+            $(document).on("click", ".selectDelete", function () {
+                $(this).parent(".layui-select-title").siblings("dl").children(".layui-select-tips").click()
+                $(this).siblings(".layui-edge").css("display", "block")
+                $(this).parent().children(".selectDelete").remove()
+            })});
+        </script>
+
+
+    </div>
+
+    <!-- Mainly scripts -->
+    <script src="../static/js/bootstrap.min.js"></script>
+    <script src="../static/js/jquery.metisMenu.js"></script>
+    <script src="../static/js/jquery.slimscroll.min.js"></script>
+
+    <!-- FooTable -->
+    <script src="../static/js/footable.all.min.js"></script>
+
+    <!-- Custom and plugin javascript -->
+    <script src="../static/js/inspinia.js"></script>
+    <script src="../static/js/pace.min.js"></script>
+
+    <!-- Page-Level Scripts -->
+
+    <script>
+        $(document).ready(function () {
+
+            $('.footable').footable();
+            $('.footable2').footable();
+
+        });
+
+    </script>
+
+    <script>
+        layui.use('element', function () {
+            var element = layui.element; //导航的hover效果、二级菜单等功能，需要依赖element模块
+            element.init();
+
+            // //监听导航点击
+            // element.on('nav(demo)', function (elem) {
+            //     //console.log(elem)
+            //     layer.msg(elem.text());
+            // });
+        });
+    </script>
+</body>
+
+</html>

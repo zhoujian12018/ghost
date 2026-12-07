@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Head -->
+<head>
+
+    <title>测试管理系统</title>
+    <link rel="shortcut icon" href="../static/images/favicon.ico">
+    <!-- Meta-Tags -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="keywords"
+          content="Techno Login Form Responsive, Login Form Web Template, Flat Pricing Tables, Flat Drop-Downs, Sign-Up Web Templates, Flat Web Templates, Login Sign-up Responsive Web Template, Smartphone Compatible Web Template, Free Web Designs for Nokia, Samsung, LG, Sony Ericsson, Motorola Web Design">
+    <script src="../static/js/jquery-3.4.1.min.js" type="text/javascript"></script>
+    <script src="../static/layui/layui.js" charset="utf-8"></script>
+    <link rel="stylesheet" href="../static/layui/css/layui.css" tppabs="http://layui/dist/css/layui.css" media="all">
+
+    <script>
+        $(document).keydown(function (event) {
+            if (event.keyCode == 13) {
+                document.getElementById("loginBtn").click();
+            }
+        });</script>
+    <script type="application/x-javascript"> addEventListener("load", function () {
+        setTimeout(hideURLbar, 0);
+    }, false);
+
+    function hideURLbar() {
+        window.scrollTo(0, 1);
+    } </script>
+    <!--//remember me功能实现-->
+    <script>
+        $(function () {
+
+            initView();
+
+            $("#loginBtn").click(function () {
+                login()
+            });
+            $("#img").click(function () {
+                changeCodeImg()
+            });
+        });
+
+        function initView() {
+            if (getCookie("cookie_account")) {
+                $("#Userame").val(getCookie("cookie_account"));
+            }
+            if (getCookie("cookie_password")) {
+                $("#Password").val(getCookie("cookie_password"));
+            }
+            $("#Userame").focus(function () {
+                this.select();
+            });
+            $("#Password").focus(function () {
+                this.select();
+            });
+        }
+
+        /**
+         * 写入cookie
+         * @param name  cookie 名
+         * @param value  cookie 值
+         */
+        function setCookie(name, value) {
+            var Days = 30; //此 cookie 将被保存 30 天
+            var exp = new Date();
+            exp.setTime(exp.getTime() + Days * 24 * 60 * 60 * 1000);
+            document.cookie = name + "=" + escape(value) + ";expires=" + exp.toGMTString();
+        }
+
+        /**
+         * 删除cookie
+         * @param name
+         */
+        function delCookie(name) {
+            var exp = new Date();
+            exp.setTime(exp.getTime() - 1);
+            var cval = getCookie(name);
+            if (cval != null) document.cookie = name + "=" + cval + ";expires=" + exp.toGMTString();
+        }
+
+        /**
+         * 读取cookie
+         * @param name
+         * @returns
+         */
+        function getCookie(name) {
+            var arr = document.cookie.match(new RegExp("(^| )" + name + "=([^;]*)(;|$)"));
+            if (arr != null)
+                return unescape(arr[2]);
+            return null;
+        }
+
+        window.alert = function (name) {
+            var iframe = document.createElement("IFRAME");
+            iframe.style.display = "none";
+            iframe.setAttribute("src", 'data:text/plain,');
+            document.documentElement.appendChild(iframe);
+            window.frames[0].window.alert(name);
+            iframe.parentNode.removeChild(iframe);
+        }
+
+        function changeCodeImg() {
+            var num = Math.ceil(Math.random() * 10000);//生成一个随机数（防止缓存）
+            $("#img").attr('src', "/code/");
+        }
+
+        function login() {
+            $.ajax({
+                url: "/login/check",
+                dataType: 'json',
+                type: "POST",
+                data: $('#login_form').serialize(),
+                success: function (data) {
+                    if (data.code == 200) {
+                        if ($("#brand1").is(":checked")) {
+                            setCookie("cookie_account", $("#Userame").val());
+                            setCookie("cookie_password", $("#Password").val());
+                            setCookie("rememberMe", true);
+
+                        } else {
+                            delCookie("cookie_account");
+                            delCookie("cookie_password");
+                            delCookie("rememberMe");
+                        }
+
+                        window.location.href = "/home/index?username=" + $("#Userame").val();
+                    } else if (data.code == 300000) {
+                        // var msg = document.getElementById("msg");
+                        // msg.innerHTML = "用户名或密码不一致";
+                        layer.msg(data.message, {
+                            icon: 1,
+                            time: 1500 //改成2秒（默认为3秒）
+                        })
+                        changeCodeImg()
+                    }
+                }
+            });
+        }
+
+    </script>
+
+    <!-- //Meta-Tags -->
+
+    <!-- Custom-Style-Sheet -->
+    <!-- Index-Page-CSS -->
+    <link rel="stylesheet" href="../static/layui/css/layui.css" tppabs="http://layui/dist/css/layui.css" media="all">
+    <link rel="stylesheet" href="../static/css/style.css" type="text/css" media="all">
+    <!-- //Custom-Style-Sheet -->
+
+</head>
+<!-- //Head -->
+
+
+<!-- Body -->
+<body>
+
+<h1>TECHNO LOGIN FORM</h1>
+
+<div class="containerw3layouts-agileits">
+
+    <div class="w3imageaits">
+        <img src="../static/images/web.jpg" alt="">
+    </div>
+
+    <div class="aitsloginwthree w3layouts agileits">
+        <h2>测试管理系统</h2>
+        <form action="#" method="post" id="login_form">
+
+            <input id="Userame" type="text" Name="Userame" placeholder="Username" required lay-verify="required">
+            <input id="Password" type="password" Name="Password" placeholder="Password" required lay-verify="required">
+            <div class="layui-form-item" style="margin-left: 17px">
+                <div class="layui-input-inline" style="width: 60%">
+                    <input type="text" name="code" id="L_vercode" required lay-verify="required"
+                           placeholder="Verify Code" autocomplete="off" class="layui-input" style="width: 100%">
+                </div>
+                <div class="layui-form-mid" style="padding: 0px 0!important">
+                    <span style="color: #c00;"><img id="img" src="/code/" onclick="this.src='/code/'" alt=""></span>
+                </div>
+            </div>
+            <ul style="text-align: left;margin-left: 17px">
+                <li>
+                    <input type="checkbox" id="brand1" value="">
+                    <label for="brand1"><span></span>Remember me</label>
+                </li>
+            </ul>
+
+                        <div class="send-button wthree agileits">
+                            <button id="loginBtn" type="button" name="sub">登录</button>
+                        </div>
+        </form>
+    </div>
+
+    <div class="clear"></div>
+
+</div>
+
+<div class="w3lsfooteragileits">
+    <p> &copy; 2022 Techno Login Form. All Rights Reserved | Design by 重庆富民银行-质量中心-大数据测试组
+    </p>
+</div>
+
+</body>
+
+</html>

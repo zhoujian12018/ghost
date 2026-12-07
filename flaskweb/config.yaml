@@ -1,0 +1,26 @@
+# config.yaml
+databases:
+  - name: "mongqi"
+    host: "10.1.48.203"
+    port: 3306
+    user: "root"
+    password: "Jtv4NE1l"
+#    # 可选：指定只抽取特定库，如果为空则抽取所有非系统库
+#    target_dbs: ["pluton_helios"]
+
+#  - name: "another_db_instance"
+#    host: "10.1.48.202"
+#    port: 3306
+#    user: "root"
+#    password: "Cqm4ycPb"
+#    target_dbs: ["pluton_helios"]
+
+# 目标存储库配置（用于存储抽取出的表结构信息）
+target_store:
+  host: "10.1.48.203"
+  port: 3306
+  user: "root"
+  password: "Jtv4NE1l"
+  database: "mongqi"
+  table_db_info: "db_info"
+  table_column_info: "column_info"

@@ -1,0 +1,53 @@
+import time
+from flask import Flask, render_template_string
+
+app = Flask(__name__)
+
+@app.route('/')
+def index():
+    initial_timestamp = int(time.time())  # 获取当前时间戳
+    return render_template_string('''
+        <!DOCTYPE html>
+        <html>
+        <head>
+          <meta charset="utf-8">
+          <title>Layui 实时时间戳</title>
+          <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/layui-v2.8.3/dist/css/layui.css">
+        </head>
+        <body>
+          <form class="layui-form" action="">
+            <div class="layui-form-item">
+              <label class="layui-form-label">Timestamp</label>
+              <div class="layui-input-block">
+                <input type="text" name="timestamp" id="timestamp" value="{{ initial_timestamp }}" lay-verify="required" autocomplete="off" class="layui-input">
+              </div>
+            </div>
+          </form>
+
+          <script src="https://cdn.jsdelivr.net/npm/layui-v2.8.3/dist/layui.js"></script>
+          <script>
+            layui.use(['form', 'util'], function () {
+              var form = layui.form;
+              var util = layui.util;
+
+              // 初始化时间戳
+              var timestampElement = document.getElementById('timestamp');
+
+              function updateTimestamp() {
+                var currentTimestamp = Math.floor(Date.now() / 1000); // 获取当前时间戳
+                var formattedDate = util.toDateString(new Date(currentTimestamp * 1000), 'yyyy-MM-dd HH:mm:ss');
+                timestampElement.value = `${currentTimestamp} (${formattedDate})`;
+              }
+
+              // 页面加载时更新一次时间戳
+              updateTimestamp();
+
+              // 设置定时器每秒更新一次时间戳
+              setInterval(updateTimestamp, 1000);
+            });
+          </script>
+        </body>
+        </html>
+
+if __name__ == '__main__':
+    app.run(debug=True)
