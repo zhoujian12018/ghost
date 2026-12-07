@@ -1,0 +1,46 @@
+# 登录测试数据 - YAML格式
+- test_id: "login_success_normal"
+  username: "test_user"
+  password: "correct_password"
+  expected_status: 200
+  expected_success: true
+  description: "正常登录成功"
+
+- test_id: "login_failure_wrong_password"
+  username: "test_user"
+  password: "wrong_password"
+  expected_status: 400
+  expected_success: false
+  expected_error: "密码错误"
+  description: "密码错误登录失败"
+
+- test_id: "login_failure_user_not_exist"
+  username: "non_existent_user"
+  password: "any_password"
+  expected_status: 400
+  expected_success: false
+  expected_error: "用户不存在"
+  description: "用户不存在登录失败"
+
+- test_id: "login_failure_empty_username"
+  username: ""
+  password: "correct_password"
+  expected_status: 400
+  expected_success: false
+  expected_error: "用户名不能为空"
+  description: "用户名为空登录失败"
+
+- test_id: "login_failure_empty_password"
+  username: "test_user"
+  password: ""
+  expected_status: 400
+  expected_success: false
+  expected_error: "密码不能为空"
+  description: "密码为空登录失败"
+
+- test_id: "login_success_admin"
+  username: "admin"
+  password: "admin123"
+  expected_status: 200
+  expected_success: true
+  description: "管理员登录成功"

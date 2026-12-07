@@ -1,0 +1,1 @@
+ERROR    automation_framework.utils.logger:db_utils.py:64 原生数据库连接失败: (2003, "Can't connect to MySQL server on 'localhost' ([WinError 10061] 由于目标计算机积极拒绝，无法连接。)")

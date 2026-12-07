@@ -1,0 +1,44 @@
+2026-04-22 17:27:32,676 - utils.logger - INFO - 执行命令: pytest -m smoke --env test
+2026-04-22 18:09:02,838 - utils.logger - INFO - 执行命令: pytest testcases/test_login.py --env test
+2026-04-22 18:09:02,845 - utils.logger - ERROR - 测试执行失败: [WinError 2] 系统找不到指定的文件。
+2026-04-22 18:19:03,667 - utils.logger - INFO - 执行命令: C:\Users\zhoujianren\AppData\Local\Programs\Python\Python313\python.exe -m pytest testcases/test_login.py --env test
+2026-04-22 18:21:17,332 - utils.logger - INFO - 执行命令: C:\Users\zhoujianren\AppData\Local\Programs\Python\Python313\python.exe -m pytest testcases/test_login.py --env test
+2026-04-22 18:24:36,007 - utils.logger - INFO - 执行命令: C:\Users\zhoujianren\AppData\Local\Programs\Python\Python313\python.exe -m pytest test_login.py --env test
+2026-04-22 18:47:29,881 - utils.logger - INFO - 执行命令: C:\Users\zhoujianren\AppData\Local\Programs\Python\Python313\python.exe -m pytest test_login.py --env test
+2026-04-22 18:48:16,564 - utils.logger - INFO - 执行命令: C:\Users\zhoujianren\AppData\Local\Programs\Python\Python313\python.exe -m pytest testcases/test_login.py --env test
+2026-04-22 18:48:40,738 - automation_framework.utils.logger - INFO - API请求: POST http://192.168.214.26:5051/api/login
+2026-04-22 18:48:40,738 - automation_framework.utils.logger - INFO - 请求体: {'username': 'testuser', 'password': 'password123'}
+2026-04-22 18:48:40,767 - automation_framework.utils.logger - INFO - 响应状态码: 404
+2026-04-22 18:48:40,767 - automation_framework.utils.logger - DEBUG - 响应内容: <!doctype html>
+<html lang=en>
+<title>404 Not Found</title>
+<h1>Not Found</h1>
+<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>
+
+2026-04-22 18:48:42,074 - automation_framework.utils.logger - INFO - API请求: POST http://192.168.214.26:5051/api/login
+2026-04-22 18:48:42,075 - automation_framework.utils.logger - INFO - 请求体: {'username': 'wronguser', 'password': 'password123'}
+2026-04-22 18:48:42,081 - automation_framework.utils.logger - INFO - 响应状态码: 404
+2026-04-22 18:48:42,081 - automation_framework.utils.logger - DEBUG - 响应内容: <!doctype html>
+<html lang=en>
+<title>404 Not Found</title>
+<h1>Not Found</h1>
+<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>
+
+2026-04-22 18:48:42,111 - automation_framework.utils.logger - INFO - API请求: POST http://192.168.214.26:5051/api/login
+2026-04-22 18:48:42,112 - automation_framework.utils.logger - INFO - 请求体: {'username': 'testuser', 'password': 'wrongpass'}
+2026-04-22 18:48:42,117 - automation_framework.utils.logger - INFO - 响应状态码: 404
+2026-04-22 18:48:42,118 - automation_framework.utils.logger - DEBUG - 响应内容: <!doctype html>
+<html lang=en>
+<title>404 Not Found</title>
+<h1>Not Found</h1>
+<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>
+
+2026-04-22 18:48:42,148 - automation_framework.utils.logger - INFO - API请求: POST http://192.168.214.26:5051/api/login
+2026-04-22 18:48:42,149 - automation_framework.utils.logger - INFO - 请求体: {'username': '', 'password': 'password123'}
+2026-04-22 18:48:42,165 - automation_framework.utils.logger - INFO - 响应状态码: 404
+2026-04-22 18:48:42,165 - automation_framework.utils.logger - DEBUG - 响应内容: <!doctype html>
+<html lang=en>
+<title>404 Not Found</title>
+<h1>Not Found</h1>
+<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>
+

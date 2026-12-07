@@ -1,0 +1,53 @@
+[32mINFO    [0m automation_framework.utils.logger:base_api.py:20 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+[32mINFO    [0m automation_framework.utils.logger:base_api.py:77 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+[32mINFO    [0m automation_framework.utils.logger:base_api.py:99 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+[32mINFO    [0m automation_framework.utils.logger:base_api.py:100 当前环境: dataquery, Base URL: https://fsuat.fbank.com
+[33mWARNING [0m automation_framework.utils.logger:base_api.py:36 SSL验证已禁用 - 环境: dataquery
+[32mINFO    [0m automation_framework.utils.logger:database_utils.py:258 db_name:fmrealtimedb
+[32mINFO    [0m automation_framework.utils.logger:database_utils.py:91 初始化连接池: 10.1.48.203:3306/fmrealtimedb, 最大连接数: 5
+[32mINFO    [0m automation_framework.utils.logger:database_utils.py:238 数据库管理器初始化完成 [fmrealtimedb]: 10.1.48.203:3306/fmrealtimedb
+[32mINFO    [0m automation_framework.utils.logger:test_dataquery.py:27 数据库连接初始化: fmrealtimedb
+[35mDEBUG   [0m automation_framework.utils.logger:database_utils.py:113 创建新连接: fmrealtimedb
+[35mDEBUG   [0m automation_framework.utils.logger:database_utils.py:337 执行SQL: DELETE FROM tmk_cust_intent_pool WHERE id_card_md5 = 'fe916fd306aa41109bb2a306d4e72d4e', 参数: None
+[35mDEBUG   [0m automation_framework.utils.logger:database_utils.py:145 连接归还池: fmrealtimedb
+[35mDEBUG   [0m automation_framework.utils.logger:database_utils.py:125 从池获取连接: fmrealtimedb
+[32mINFO    [0m automation_framework.utils.logger:database_utils.py:456 插入成功 [tmk_cust_intent_pool], ID: 199109
+[35mDEBUG   [0m automation_framework.utils.logger:database_utils.py:113 创建新连接: fmrealtimedb
+[35mDEBUG   [0m automation_framework.utils.logger:database_utils.py:337 执行SQL: SHOW KEYS FROM tmk_cust_intent_pool WHERE Key_name = 'PRIMARY', 参数: None
+[35mDEBUG   [0m automation_framework.utils.logger:database_utils.py:145 连接归还池: fmrealtimedb
+[35mDEBUG   [0m automation_framework.utils.logger:database_utils.py:125 从池获取连接: fmrealtimedb
+[35mDEBUG   [0m automation_framework.utils.logger:database_utils.py:337 执行SQL: SELECT * FROM tmk_cust_intent_pool WHERE id = %s, 参数: (199109,)
+[35mDEBUG   [0m automation_framework.utils.logger:database_utils.py:342 查询返回 1 条记录
+[35mDEBUG   [0m automation_framework.utils.logger:database_utils.py:145 连接归还池: fmrealtimedb
+[35mDEBUG   [0m automation_framework.utils.logger:database_utils.py:145 连接归还池: fmrealtimedb
+[32mINFO    [0m automation_framework.utils.logger:test_dataquery.py:46 插入成功，返回 ID: {'id': 199109, 'job_id': 'D1202506040011', 'batch_id': 'cc66fa7afa9731e06b6cba0c6d4774de', 'plan_id': '20250319001101', 'sale_id': None, 'sale_name': None, 'sale_org_id': None, 'mt_cust_id': None, 'mt_cust_name': None, 'id_card_md5': 'fe916fd306aa41109bb2a306d4e72d4e', 'scene_no': None, 'scene_name': '', 'product_name': '', 'product_no': None, 'cust_link': '', 'phone': '', 'intention_status': '1', 'job_status': '3', 'job_type': '', 'receive_status': '', 'receive_time': None, 'priority': 1, 'call_status': None, 'intention_degree': None, 'intention_comment': None, 'call_cust_exp': None, 'submit_time': None, 'last_call_time': None, 'last_remark': None, 'delay_data': None, 'create_user_id': None, 'modify_user_id': None, 'create_date': None, 'modify_date': None, 'data_date': None, 'discard_reason': None, 'is_click_outbound': '0', 'intention_already': None, 'call_node': None, 'job_status_res': None, 'last_call_type': 0, 'first_call_time': None, 'real_call_status': None, 'comment': None, 'phone_status': '0', 'data_source': '1', 'follow_up_type': None, 'follow_up_status': None, 'follow_up_next_time': None, 'sys_create_date': datetime.datetime(2026, 11, 6, 15, 35, 15), 'sys_modify_date': datetime.datetime(2026, 11, 6, 15, 35, 15), 'with_wx_crop': '未添加', 'crop_user_names': None, 'crop_user_ids': None, 'last_create_at': None, 'wx_event_time': None, 'cloud_with_wx_crop': '未添加', 'cloud_last_create_at': None, 'clue_apply_type': None, 'fst_loan_apply_date': None, 'fst_loan_result': None, 'fst_quota_apply_date': None, 'fst_quota_result': None, 'is_ent_wechat_cust': None, 'last_wechat_date': None}
+[32mINFO    [0m automation_framework.utils.logger:file_utils.py:42 数据文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.yaml
+[32mINFO    [0m automation_framework.utils.logger:test_dataquery.py:51 YAML加载了 3 条测试数据
+[32mINFO    [0m automation_framework.utils.logger:test_dataquery.py:128 测试用例: 基础数据查询测试
+[32mINFO    [0m automation_framework.utils.logger:test_dataquery.py:129 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+[32mINFO    [0m automation_framework.utils.logger:test_dataquery.py:144 请求报文：{"body": {"page": 1, "pageSize": 20, "filters": [{"columnName": "id_card_md5", "filterType": "eq", "values": ["fe916fd306aa41109bb2a306d4e72d4e"]}, {"columnName": "is_ent_wechat_cust", "filterType": "eq", "values": ["0"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_001", "tableCode": "cust_intent_pool"}}
+[32mINFO    [0m automation_framework.utils.logger:base_api.py:139 API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+[32mINFO    [0m automation_framework.utils.logger:base_api.py:143 响应状态码: 200
+[35mDEBUG   [0m automation_framework.utils.logger:base_api.py:148 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+[32mINFO    [0m automation_framework.utils.logger:dataquery_api.py:15 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+[1m[31mERROR   [0m automation_framework.utils.logger:test_dataquery.py:60 测试失败: 基础数据查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+[32mINFO    [0m automation_framework.utils.logger:test_dataquery.py:128 测试用例: 多条件复合查询测试
+[32mINFO    [0m automation_framework.utils.logger:test_dataquery.py:129 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+[32mINFO    [0m automation_framework.utils.logger:test_dataquery.py:144 请求报文：{"body": {"page": 1, "pageSize": 15, "filters": [{"columnName": "status", "filterType": "in", "values": ["active", "pending"]}, {"columnName": "create_time", "filterType": "gte", "values": ["2024-01-01"]}, {"columnName": "age", "filterType": "between", "values": ["18", "60"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_002", "tableCode": "cust_intent_pool"}}
+[32mINFO    [0m automation_framework.utils.logger:base_api.py:139 API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+[32mINFO    [0m automation_framework.utils.logger:base_api.py:143 响应状态码: 200
+[35mDEBUG   [0m automation_framework.utils.logger:base_api.py:148 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+[32mINFO    [0m automation_framework.utils.logger:dataquery_api.py:15 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+[1m[31mERROR   [0m automation_framework.utils.logger:test_dataquery.py:60 测试失败: 多条件复合查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+[32mINFO    [0m automation_framework.utils.logger:test_dataquery.py:128 测试用例: 无过滤器查询测试
+[32mINFO    [0m automation_framework.utils.logger:test_dataquery.py:129 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+[32mINFO    [0m automation_framework.utils.logger:test_dataquery.py:140 数据文件内测试数据，无过滤器参数设置！
+[32mINFO    [0m automation_framework.utils.logger:test_dataquery.py:144 请求报文：{"body": {"page": 1, "pageSize": 5, "filters": []}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_003", "tableCode": "cust_intent_pool"}}
+[32mINFO    [0m automation_framework.utils.logger:base_api.py:139 API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+[32mINFO    [0m automation_framework.utils.logger:base_api.py:143 响应状态码: 200
+[35mDEBUG   [0m automation_framework.utils.logger:base_api.py:148 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+[32mINFO    [0m automation_framework.utils.logger:dataquery_api.py:15 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+[1m[31mERROR   [0m automation_framework.utils.logger:test_dataquery.py:60 测试失败: 无过滤器查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'

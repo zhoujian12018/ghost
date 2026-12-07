@@ -1,0 +1,28 @@
+INFO     automation_framework.utils.logger:base_api.py:20 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+INFO     automation_framework.utils.logger:base_api.py:77 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+INFO     automation_framework.utils.logger:base_api.py:99 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+INFO     automation_framework.utils.logger:base_api.py:100 当前环境: dataquery, Base URL: https://fsuat.fbank.com
+WARNING  automation_framework.utils.logger:base_api.py:36 SSL验证已禁用 - 环境: dataquery
+INFO     automation_framework.utils.logger:test_dataquery.py:27 数据库连接初始化: fmrealtimedb
+INFO     automation_framework.utils.logger:file_utils.py:42 数据文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.xlsx
+INFO     automation_framework.utils.logger:file_utils.py:205 尝试使用引擎 openpyxl 加载 Excel 文件: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.xlsx
+INFO     automation_framework.utils.logger:file_utils.py:218 成功使用引擎 openpyxl 加载 Excel 文件
+INFO     automation_framework.utils.logger:file_utils.py:244 从Excel加载了 2 条测试数据
+INFO     automation_framework.utils.logger:test_dataquery.py:128 测试用例: 基础数据查询测试
+INFO     automation_framework.utils.logger:test_dataquery.py:129 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+INFO     automation_framework.utils.logger:test_dataquery.py:144 请求报文：{"body": {"page": 1, "pageSize": 10, "filters": [{"columnName": "id_card_md5", "filterType": "eq", "values": ["fe916fd306aa41109bb2a306d4e72d4e"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_001", "tableCode": "cust_intent_pool"}}
+INFO     automation_framework.utils.logger:base_api.py:139 API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+INFO     automation_framework.utils.logger:base_api.py:143 响应状态码: 200
+DEBUG    automation_framework.utils.logger:base_api.py:148 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+INFO     automation_framework.utils.logger:dataquery_api.py:15 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+ERROR    automation_framework.utils.logger:test_dataquery.py:86 测试失败: 基础数据查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+INFO     automation_framework.utils.logger:test_dataquery.py:128 测试用例: 数据查询测试002
+INFO     automation_framework.utils.logger:test_dataquery.py:129 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+INFO     automation_framework.utils.logger:test_dataquery.py:144 请求报文：{"body": {"page": 1, "pageSize": 10, "filters": [{"columnName": "id_card_md5", "filterType": "eq", "values": ["fe916fd306aa41109bb2a306d4e72d4e"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_002", "tableCode": "cust_intent_pool"}}
+INFO     automation_framework.utils.logger:base_api.py:139 API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+INFO     automation_framework.utils.logger:base_api.py:143 响应状态码: 200
+DEBUG    automation_framework.utils.logger:base_api.py:148 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+INFO     automation_framework.utils.logger:dataquery_api.py:15 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+ERROR    automation_framework.utils.logger:test_dataquery.py:86 测试失败: 数据查询测试002 - 期望状态码 000000, 实际 102
+assert 102 == '000000'

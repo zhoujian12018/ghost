@@ -1,0 +1,4 @@
+- description: 示例测试用例 - project_b
+  note: 这是一个自动生成的示例文件
+  project: project_b
+  test_id: sample_1

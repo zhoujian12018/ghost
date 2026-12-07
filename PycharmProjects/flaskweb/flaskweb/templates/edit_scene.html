@@ -1,0 +1,346 @@
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Layui</title>
+    <meta name="renderer" content="webkit">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <script src="../static/js/jquery-3.4.1.min.js" type="text/javascript"></script>
+    <link rel="stylesheet" href="../static/layui/css/layui.css" tppabs="http://layui/dist/css/layui.css" media="all">
+    <!-- 注意：如果你直接复制所有代码到本地，上述css路径需要改成你本地的 -->
+
+</head>
+<body>
+<form class="layui-form layui-form-pane" action="" id="update_info" lay-filter="update_info">
+    <div class="layui-form-item">
+        <input id="task_id" name="task_id" lay-verify="required" autocomplete="off" placeholder="请输入task_id"
+               class="layui-input"
+               value="{{data_dic.id}}" type="hidden">
+        <label class="layui-form-label"><span style="color: red;">* </span>名称:</label>
+        <div class="layui-input-block">
+            <input type="text" id="projects_name" name="projects_name" required lay-verify="required" autocomplete="off"
+                   placeholder="请输入任务名称"
+                   class="layui-input" maxlength="255" value="{{data_dic.project_name}}">
+        </div>
+    </div>
+    <div class="layui-form-item">
+        <div class="layui-inline" style="width: 40%">
+            <label class="layui-form-label required"><span style="color: red;">* </span>目标表名:</label>
+            <div class="layui-input-inline" style="width: 300px">
+                <select id="target_tb" name="target_tb" lay-search>
+                    <option name="target_tb_op" value="{{data_dic.target_tb}}" selected="">{{data_dic.target_tb}}
+                    </option>
+                    {% for option in data_list %}
+                    {% if data_dic.target_tb!=option %}
+                    <option name="request_type_op" value={{option}}>{{option}}</option>
+                    {% endif %}
+                    {% endfor %}
+                </select>
+            </div>
+        </div>
+
+        <div class="layui-inline">
+            <label class="layui-form-label" style="width: 120px"><span style="color: red;">* </span>清空目标表</label>
+            <div class="layui-input-inline">
+                <select id="do_truncate" name="do_truncate" lay-search>
+                    <option name="do_truncate_op" value="{{data_dic.do_truncate}}" selected="">{{data_dic.do_truncate}}
+                    </option>
+                    {% for option in do_truncate_list %}
+                    {% if data_dic.do_truncate!=option %}
+                    <option name="do_truncate_op" value={{option}}>{{option}}</option>
+                    {% endif %}
+                    {% endfor %}
+                </select>
+
+            </div>
+        </div>
+    </div>
+    <div class="layui-form-item">
+        <div class="layui-inline" style="width: 40%">
+            <label class="layui-form-label"><span style="color: red;">* </span>子任务名</label>
+            <div class="layui-input-inline">
+                <div class="layui-input-demo" id="demo1" style="width: 300px"></div>
+            </div>
+        </div>
+    </div>
+    <!--    <table class="layui-hide" id="demo"></table>-->
+
+    <div class="layui-form-item layui-form-text">
+        <label class="layui-form-label">备注</label>
+        <div class="layui-input-block">
+            <textarea id="remark" name="remark" placeholder="请输入备注" class="layui-textarea"></textarea>
+        </div>
+    </div>
+    <div class="layui-form-item" align="center">
+        <button type="button" class="layui-btn" lay-submit="" lay-filter="demo2">提交</button>
+        <button type="button" class="layui-btn" name="close" value="取消" onclick="closeWindow()">取消</button>
+    </div>
+
+</form>
+
+<!--<script src="../static/js/tableEdit.js" charset="utf-8"></script>-->
+<script src="../static/layui/layui.js" charset="utf-8"></script>
+<!-- 注意：如果你直接复制所有代码到本地，上述 JS 路径需要改成你本地的 -->
+<script src="../static/js/xm-select.js" type="text/javascript" charset="utf-8"></script>
+<!-- 渲染页面 -->
+<script>
+    // 多选下拉框获取数据并渲染
+    var items = document.getElementsByTagName('input');
+    for (var i = 0; i < items.length; i++) {
+        if (items[i].getAttribute('type') == 'hidden') {
+            var task_id = items[i].value;
+        }
+    }
+    $.ajax({
+        url: '/get/subtask_selected',//获取数据的url
+        type: "GET",
+        datatype: 'json',
+        async: false,
+        data: {'task_id': task_id},
+        success: function (ret) {
+            datalist = ret.subtask_name_list;
+
+            //如果不需要动态获取，直接使用这一部分就可以
+            demo1 = xmSelect.render({
+                el: '#demo1',
+                layVerify: 'required',
+                language: 'zn',
+                toolbar: {
+                    show: true,
+                },
+                //默认提示
+                tips: '请选择子任务',
+                //开启搜索
+                filterable: true,
+                // //搜索提示
+                // searchTips: '请输入XXXXXX',
+                data: datalist
+            });
+            var data = [];
+            var tester_name_select = ret.subtask_selected_list;
+            for (var i = 0; i < tester_name_select.length; i++) {
+                var obj_data = tester_name_select[i];
+                data.push({name: obj_data, value: obj_data, selected: true});
+            }
+            demo1.setValue(data)
+        },
+    });
+
+    function closeWindow() {//关闭弹出层事件
+        var index = parent.layer.getFrameIndex(window.name);
+        parent.layer.close(index);
+    }
+</script>
+
+<script>
+    //获取选中的值并传入后台
+    function sel_name(opt1) {
+        var selectArr = demo1.getValue();//获取全部选中信息
+        var opt1 = "";
+        for (var i = 0; i < selectArr.length - 1; i++) {
+            opt1 += selectArr[i].value + ",";
+        }
+        ;
+        opt1 = opt1 + selectArr[selectArr.length];//根据全部信息选择需要的name，value等数据
+        return opt1;
+    }
+</script>
+<script>
+    //传入从后台获取的数据
+    function sel_data(data) {
+        //对数据进行拆分，取出其中的name和value,变成初始的对象数组形式
+        var array = data.split(',');
+        var orgList = [];
+        for (var i = 0; i < array.length; i++) {
+            var obj = array[i].split('|');
+            orgList.push({name: obj[0], value: obj[1]});
+        }
+        sea_name31.setValue(orgList);//将对象数组赋给多选下拉框
+    }
+
+</script>
+<script>
+    layui.config({
+        base: 'static/'
+    }).extend({
+        tableEdit: 'js/tableEdit'
+    }).use('form', function () {
+        var form = layui.form;
+        form.verify({
+            type: function (value) {
+                if (value > 5000) {
+                    if (value % 20 !== 0) {
+                        return '大于5000,请输入20倍数';
+                    }
+                }
+
+            },
+            jsonSyntax: function (str) {
+                if (typeof str == 'string') {
+                    try {
+                        var obj = JSON.parse(str);
+                        if (typeof obj === 'object' && obj) {
+                            return false;
+                        } else if (str === '""') {// ""
+                            return '请输入非空字符串！';
+                        }
+                    } catch (e) {
+                        var group = ('' + e).match(/SyntaxError: Unexpected token (.+) in JSON at position ([0-9]+)/i);
+                        if (group && group[1] && group[2]) {
+                            return 'JSON语法错误：JSON字符串位置' + group[2] + '出现意外的字符' + group[1];
+                        } else if (('' + e) === 'SyntaxError: Unexpected end of JSON input') {
+                            if (!str.startsWith('"')) {
+                                return 'JSON语法错误：没有以}或者]结尾';
+                            }
+                        }
+                    }
+                }
+                return 'JSON语法错误，请检查！';
+            }
+        });
+
+        function closeWindow() {//关闭弹出层事件
+            var index = parent.layer.getFrameIndex(window.name);
+            parent.layer.close(index);
+        }
+
+        // 监听提交按钮
+        layui.use('form', function () {
+            var form = layui.form;
+            //监听提交
+            form.on('submit(demo2)', function (data) {
+                $.ajax({
+                    url: "/update/scene_data",
+                    dataType: 'json',
+                    type: "POST",
+                    data: $('#update_info').serialize(),
+                    success: function (data) {
+                        if (data.code == 200) {
+                            layer.msg('修改成功', {
+                                icon: 1,
+                                time: 500 //改成2秒（默认为3秒）
+                            }, function () {
+                                var index = parent.layer.getFrameIndex(window.name);
+                                //再执行关闭
+                                parent.layer.close(index);
+                                //关闭父级页面的表格
+                                parent.layui.table.reload('test');
+
+                            });
+
+                        } else {
+                            layer.msg('修改失败', {
+                                icon: 1,
+                                time: 500 //改成2秒（默认为3秒）
+                            }, function () {
+                                window.location.href = document.location;
+
+                            });
+                        }
+
+                    },
+                    error: function () {
+                        alert(data.message)
+                    }
+                });
+            })
+        })
+
+        layui.use(['form', 'layedit', 'laydate'], function () {
+            var form = layui.form
+                , layer = layui.layer
+                , layedit = layui.layedit
+                , laydate = layui.laydate;
+
+            //日期
+            laydate.render({
+                elem: '#date'
+            });
+            laydate.render({
+                elem: '#date1'
+            });
+
+            //创建一个编辑器
+            var editIndex = layedit.build('LAY_demo_editor');
+
+            //自定义验证规则
+            form.verify({
+                title: function (value) {
+                    if (value.length < 5) {
+                        return '标题至少得5个字符啊';
+                    }
+                }
+                , pass: [
+                    /^[\S]{6,12}$/
+                    , '密码必须6到12位，且不能出现空格'
+                ]
+                , content: function (value) {
+                    layedit.sync(editIndex);
+                }
+            });
+
+            //监听指定开关
+            form.on('switch(switchTest)', function (data) {
+                layer.msg('开关checked：' + (this.checked ? 'true' : 'false'), {
+                    offset: '6px'
+                });
+                layer.tips('温馨提示：请注意开关状态的文字可以随意定义，而不仅仅是ON|OFF', data.othis)
+            });
+
+            //监听提交
+            form.on('submit(demo1)', function (data) {
+                layer.alert(JSON.stringify(data.field), {
+                    title: '最终的提交信息'
+                })
+                return false;
+            });
+
+            //表单赋值
+            layui.$('#LAY-component-form-setval').on('click', function () {
+                form.val('example', {
+                    "username": "贤心" // "name": "value"
+                    , "password": "123456"
+                    , "interest": 1
+                    , "like[write]": true //复选框选中状态
+                    , "close": true //开关状态
+                    , "sex": "女"
+                    , "desc": "我爱 layui"
+                });
+            });
+
+            //表单取值
+            layui.$('#LAY-component-form-getval').on('click', function () {
+                var data = form.val('example');
+                alert(JSON.stringify(data));
+            });
+
+        });
+    });
+
+</script>
+<script>
+    layui.use('table', function () {
+        var table = layui.table;
+        table.on('edit(test)', function (obj) {
+            var value = obj.value,
+                data = obj.data,
+                field = obj.field;
+            if (data.data_value == '') {
+                layer.msg("值为必填项，不能为空")
+            }
+
+        })
+    })
+</script>
+<script>
+
+</script>
+<style>
+    td .layui-form-select {
+        margin-top: -10px;
+        margin-left: -15px;
+        margin-right: -15px;
+    }
+</style>
+</body>
+</html>

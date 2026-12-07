@@ -1,0 +1,374 @@
+2026-11-19 11:22:02,484 - utils.logger - INFO - 执行命令: C:\Users\zhoujianren\AppData\Local\Programs\Python\Python313\python.exe -m pytest testcases/project_a/ --env test --project project_a -v --html=reports/project_a/html/report.html --alluredir reports/project_a/allure-results
+2026-11-19 11:22:32,273 - automation_framework.utils.logger - ERROR - 加载配置文件失败: [Errno 2] No such file or directory: 'C:\\Users\\zhoujianren\\PycharmProjects\\exp_hive_info\\config\\config.yaml'
+2026-11-19 11:22:32,274 - automation_framework.utils.logger - INFO - 邮件发送功能已禁用
+2026-11-19 11:26:25,462 - utils.logger - INFO - 执行命令: C:\Users\zhoujianren\AppData\Local\Programs\Python\Python313\python.exe -m pytest testcases/project_a/ --env test --project project_a --html=reports/project_a/html/report.html --alluredir reports/project_a/allure-results
+2026-11-19 11:26:52,165 - automation_framework.utils.logger - ERROR - 加载配置文件失败: [Errno 2] No such file or directory: 'C:\\Users\\zhoujianren\\PycharmProjects\\exp_hive_info\\config\\config.yaml'
+2026-11-19 11:26:52,169 - automation_framework.utils.logger - INFO - 邮件发送功能已禁用
+2026-11-19 11:33:21,763 - utils.logger - INFO - 执行命令: C:\Users\zhoujianren\AppData\Local\Programs\Python\Python313\python.exe -m pytest testcases/project_a/test_login.py --env test --html=reports/html/report.html --alluredir reports/allure-results
+2026-11-19 11:33:45,583 - automation_framework.utils.logger - ERROR - 加载配置文件失败: [Errno 2] No such file or directory: 'C:\\Users\\zhoujianren\\PycharmProjects\\exp_hive_info\\config\\config.yaml'
+2026-11-19 11:33:45,584 - automation_framework.utils.logger - INFO - 邮件发送功能已禁用
+2026-11-19 11:33:46,116 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 11:33:46,118 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:33:46,131 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:33:46,132 - automation_framework.utils.logger - INFO - 当前环境: test, Base URL: https://authuat.fumin.com
+2026-11-19 11:33:46,133 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: test
+2026-11-19 11:33:46,134 - automation_framework.utils.logger - INFO - 已设置token获取函数
+2026-11-19 11:33:46,136 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 11:33:46,234 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:33:46,237 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":1002000000,"msg":"账号密码不正确","data":null}
+2026-11-19 11:33:46,238 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 1002000000, 'msg': '账号密码不正确', 'data': None}
+2026-11-19 11:33:46,239 - automation_framework.utils.logger - INFO - test_project_a_login 耗时: 0.103秒
+2026-11-19 11:33:46,240 - automation_framework.utils.logger - WARNING - test_project_a_login 第1次失败: assert 1002000000 in [0, 401]
+ +  where 1002000000 = <built-in method get of dict object at 0x000001D29F060EC0>('code')
+ +    where <built-in method get of dict object at 0x000001D29F060EC0> = {'code': 1002000000, 'data': None, 'msg': '账号密码不正确'}.get
+ +      where {'code': 1002000000, 'data': None, 'msg': '账号密码不正确'} = json()
+ +        where json = <Response [200]>.json, 1秒后重试...
+2026-11-19 11:33:47,243 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 11:33:47,266 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:33:47,271 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":1002000000,"msg":"账号密码不正确","data":null}
+2026-11-19 11:33:47,272 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 1002000000, 'msg': '账号密码不正确', 'data': None}
+2026-11-19 11:33:47,274 - automation_framework.utils.logger - INFO - test_project_a_login 耗时: 0.032秒
+2026-11-19 11:33:47,275 - automation_framework.utils.logger - WARNING - test_project_a_login 第2次失败: assert 1002000000 in [0, 401]
+ +  where 1002000000 = <built-in method get of dict object at 0x000001D29F07F940>('code')
+ +    where <built-in method get of dict object at 0x000001D29F07F940> = {'code': 1002000000, 'data': None, 'msg': '账号密码不正确'}.get
+ +      where {'code': 1002000000, 'data': None, 'msg': '账号密码不正确'} = json()
+ +        where json = <Response [200]>.json, 2秒后重试...
+2026-11-19 11:33:49,279 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 11:33:49,354 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:33:49,356 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":1002000000,"msg":"账号密码不正确","data":null}
+2026-11-19 11:33:49,356 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 1002000000, 'msg': '账号密码不正确', 'data': None}
+2026-11-19 11:33:49,357 - automation_framework.utils.logger - INFO - test_project_a_login 耗时: 0.079秒
+2026-11-19 11:33:49,358 - automation_framework.utils.logger - ERROR - test_project_a_login 重试3次后失败
+2026-11-19 11:33:50,737 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 11:33:50,738 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:33:50,748 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:33:50,749 - automation_framework.utils.logger - INFO - 当前环境: test, Base URL: https://authuat.fumin.com
+2026-11-19 11:33:50,750 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: test
+2026-11-19 11:33:50,755 - automation_framework.utils.logger - INFO - 已设置token获取函数
+2026-11-19 11:33:50,757 - automation_framework.utils.logger - INFO - 执行项目A登录流程...
+2026-11-19 11:33:50,758 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 11:33:50,831 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:33:50,832 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":1002000000,"msg":"账号密码不正确","data":null}
+2026-11-19 11:33:50,832 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 1002000000, 'msg': '账号密码不正确', 'data': None}
+2026-11-19 11:33:51,145 - automation_framework.utils.logger - INFO - 生成测试报告: reports\html\report.html
+2026-11-19 11:33:51,146 - automation_framework.utils.logger - INFO - 邮件发送已禁用，跳过发送
+2026-11-19 11:35:03,569 - utils.logger - INFO - 执行命令: C:\Users\zhoujianren\AppData\Local\Programs\Python\Python313\python.exe -m pytest testcases/project_a/test_login.py --env test --html=reports/html/report.html --alluredir reports/allure-results
+2026-11-19 11:35:26,870 - automation_framework.utils.logger - ERROR - 加载配置文件失败: [Errno 2] No such file or directory: 'C:\\Users\\zhoujianren\\PycharmProjects\\exp_hive_info\\config\\config.yaml'
+2026-11-19 11:35:26,873 - automation_framework.utils.logger - INFO - 邮件发送功能已禁用
+2026-11-19 11:35:27,450 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 11:35:27,451 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:35:27,467 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:35:27,467 - automation_framework.utils.logger - INFO - 当前环境: test, Base URL: https://authuat.fumin.com
+2026-11-19 11:35:27,469 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: test
+2026-11-19 11:35:27,470 - automation_framework.utils.logger - INFO - 已设置token获取函数
+2026-11-19 11:35:27,472 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 11:35:27,551 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:35:27,552 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":1002000000,"msg":"账号密码不正确","data":null}
+2026-11-19 11:35:27,553 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 1002000000, 'msg': '账号密码不正确', 'data': None}
+2026-11-19 11:35:27,554 - automation_framework.utils.logger - INFO - test_project_a_login 耗时: 0.082秒
+2026-11-19 11:35:27,555 - automation_framework.utils.logger - WARNING - test_project_a_login 第1次失败: assert 1002000000 in [0, 401]
+ +  where 1002000000 = <built-in method get of dict object at 0x0000020BF9DC3680>('code')
+ +    where <built-in method get of dict object at 0x0000020BF9DC3680> = {'code': 1002000000, 'data': None, 'msg': '账号密码不正确'}.get
+ +      where {'code': 1002000000, 'data': None, 'msg': '账号密码不正确'} = json()
+ +        where json = <Response [200]>.json, 1秒后重试...
+2026-11-19 11:35:28,558 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 11:35:28,578 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:35:28,580 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":1002000000,"msg":"账号密码不正确","data":null}
+2026-11-19 11:35:28,580 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 1002000000, 'msg': '账号密码不正确', 'data': None}
+2026-11-19 11:35:28,581 - automation_framework.utils.logger - INFO - test_project_a_login 耗时: 0.024秒
+2026-11-19 11:35:28,582 - automation_framework.utils.logger - WARNING - test_project_a_login 第2次失败: assert 1002000000 in [0, 401]
+ +  where 1002000000 = <built-in method get of dict object at 0x0000020BF9DC3280>('code')
+ +    where <built-in method get of dict object at 0x0000020BF9DC3280> = {'code': 1002000000, 'data': None, 'msg': '账号密码不正确'}.get
+ +      where {'code': 1002000000, 'data': None, 'msg': '账号密码不正确'} = json()
+ +        where json = <Response [200]>.json, 2秒后重试...
+2026-11-19 11:35:30,588 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 11:35:30,650 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:35:30,654 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":1002000000,"msg":"账号密码不正确","data":null}
+2026-11-19 11:35:30,655 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 1002000000, 'msg': '账号密码不正确', 'data': None}
+2026-11-19 11:35:30,656 - automation_framework.utils.logger - INFO - test_project_a_login 耗时: 0.070秒
+2026-11-19 11:35:30,657 - automation_framework.utils.logger - ERROR - test_project_a_login 重试3次后失败
+2026-11-19 11:35:32,162 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 11:35:32,162 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:35:32,176 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:35:32,177 - automation_framework.utils.logger - INFO - 当前环境: test, Base URL: https://authuat.fumin.com
+2026-11-19 11:35:32,177 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: test
+2026-11-19 11:35:32,178 - automation_framework.utils.logger - INFO - 已设置token获取函数
+2026-11-19 11:35:32,180 - automation_framework.utils.logger - INFO - 执行项目A登录流程...
+2026-11-19 11:35:32,182 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 11:35:35,829 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:35:35,830 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":0,"msg":null,"data":{"expireFlag":0,"fm_sso_sessionid":"1fef29233c3748e484a2bf198c32aa73"}}
+2026-11-19 11:35:35,830 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 0, 'msg': None, 'data': {'expireFlag': 0, 'fm_sso_sessionid': '1fef29233c3748e484a2bf198c32aa73'}}
+2026-11-19 11:35:35,831 - automation_framework.utils.logger - INFO - 获取到模拟token: 1fef29233c3748e484a2bf198c32aa73
+2026-11-19 11:35:36,135 - automation_framework.utils.logger - INFO - 生成测试报告: reports\html\report.html
+2026-11-19 11:35:36,137 - automation_framework.utils.logger - INFO - 邮件发送已禁用，跳过发送
+2026-11-19 11:37:23,362 - utils.logger - INFO - 执行命令: C:\Users\zhoujianren\AppData\Local\Programs\Python\Python313\python.exe -m pytest testcases/project_a/test_login.py --env test --html=reports/html/report.html --alluredir reports/allure-results
+2026-11-19 11:37:45,461 - automation_framework.utils.logger - ERROR - 加载配置文件失败: [Errno 2] No such file or directory: 'C:\\Users\\zhoujianren\\PycharmProjects\\exp_hive_info\\config\\config.yaml'
+2026-11-19 11:37:45,462 - automation_framework.utils.logger - INFO - 邮件发送功能已禁用
+2026-11-19 11:37:45,985 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 11:37:45,989 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:37:45,999 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:37:46,004 - automation_framework.utils.logger - INFO - 当前环境: test, Base URL: https://authuat.fumin.com
+2026-11-19 11:37:46,009 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: test
+2026-11-19 11:37:46,010 - automation_framework.utils.logger - INFO - 已设置token获取函数
+2026-11-19 11:37:46,022 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 11:37:49,155 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:37:49,157 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":0,"msg":null,"data":{"expireFlag":0,"fm_sso_sessionid":"5656cc2604484f81b17b99074f3a049e"}}
+2026-11-19 11:37:49,157 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 0, 'msg': None, 'data': {'expireFlag': 0, 'fm_sso_sessionid': '5656cc2604484f81b17b99074f3a049e'}}
+2026-11-19 11:37:49,158 - automation_framework.utils.logger - INFO - test_project_a_login 耗时: 3.143秒
+2026-11-19 11:37:49,179 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 11:37:49,180 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:37:49,190 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:37:49,191 - automation_framework.utils.logger - INFO - 当前环境: test, Base URL: https://authuat.fumin.com
+2026-11-19 11:37:49,192 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: test
+2026-11-19 11:37:49,193 - automation_framework.utils.logger - INFO - 已设置token获取函数
+2026-11-19 11:37:49,194 - automation_framework.utils.logger - INFO - 执行项目A登录流程...
+2026-11-19 11:37:49,195 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 11:37:52,317 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:37:52,319 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":0,"msg":null,"data":{"expireFlag":0,"fm_sso_sessionid":"56082dd6de214ca8ad90f9c1701f9159"}}
+2026-11-19 11:37:52,320 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 0, 'msg': None, 'data': {'expireFlag': 0, 'fm_sso_sessionid': '56082dd6de214ca8ad90f9c1701f9159'}}
+2026-11-19 11:37:52,326 - automation_framework.utils.logger - INFO - 获取到模拟token: 56082dd6de214ca8ad90f9c1701f9159
+2026-11-19 11:37:53,897 - automation_framework.utils.logger - INFO - 生成测试报告: reports\html\report.html
+2026-11-19 11:37:53,898 - automation_framework.utils.logger - INFO - 邮件发送已禁用，跳过发送
+2026-11-19 13:49:56,909 - automation_framework.utils.logger - ERROR - 加载配置文件失败: [Errno 2] No such file or directory: 'C:\\Users\\zhoujianren\\PycharmProjects\\exp_hive_info\\config\\config.yaml'
+2026-11-19 13:49:56,910 - automation_framework.utils.logger - INFO - 邮件发送功能已禁用
+2026-11-19 13:49:57,379 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 13:49:57,380 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 13:49:57,395 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 13:49:57,396 - automation_framework.utils.logger - INFO - 当前环境: test, Base URL: https://authuat.fumin.com
+2026-11-19 13:49:57,397 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: test
+2026-11-19 13:49:57,398 - automation_framework.utils.logger - INFO - 已设置token获取函数
+2026-11-19 13:49:57,400 - automation_framework.utils.logger - INFO - 执行项目A登录流程...
+2026-11-19 13:49:57,407 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 13:50:00,755 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 13:50:00,756 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":0,"msg":null,"data":{"expireFlag":0,"fm_sso_sessionid":"af07e312dbbb456ebcce02786f245d14"}}
+2026-11-19 13:50:00,757 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 0, 'msg': None, 'data': {'expireFlag': 0, 'fm_sso_sessionid': 'af07e312dbbb456ebcce02786f245d14'}}
+2026-11-19 13:50:00,757 - automation_framework.utils.logger - INFO - 获取到模拟token: af07e312dbbb456ebcce02786f245d14
+2026-11-19 13:50:00,758 - automation_framework.utils.logger - INFO - 通过token_func获取到token: af07e312db...
+2026-11-19 13:50:00,758 - automation_framework.utils.logger - INFO - 自动注入token到参数: token
+2026-11-19 13:50:00,759 - automation_framework.utils.logger - INFO - 访问项目A API，使用token: af07e312dbbb456ebcce02786f245d14
+2026-11-19 13:50:00,792 - automation_framework.utils.logger - INFO - 生成测试报告: reports\html\report.html
+2026-11-19 13:50:00,795 - automation_framework.utils.logger - INFO - 邮件发送已禁用，跳过发送
+2026-11-19 13:56:02,509 - automation_framework.utils.logger - ERROR - 加载配置文件失败: [Errno 2] No such file or directory: 'C:\\Users\\zhoujianren\\PycharmProjects\\exp_hive_info\\config\\config.yaml'
+2026-11-19 13:56:02,510 - automation_framework.utils.logger - INFO - 邮件发送功能已禁用
+2026-11-19 13:59:03,693 - automation_framework.utils.logger - ERROR - 加载配置文件失败: [Errno 2] No such file or directory: 'C:\\Users\\zhoujianren\\PycharmProjects\\exp_hive_info\\config\\config.yaml'
+2026-11-19 13:59:03,694 - automation_framework.utils.logger - INFO - 邮件发送功能已禁用
+2026-11-19 13:59:42,783 - automation_framework.utils.logger - ERROR - 加载配置文件失败: [Errno 2] No such file or directory: 'C:\\Users\\zhoujianren\\PycharmProjects\\exp_hive_info\\config\\config.yaml'
+2026-11-19 13:59:42,784 - automation_framework.utils.logger - INFO - 邮件发送功能已禁用
+2026-11-19 13:59:43,400 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 13:59:43,400 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 13:59:43,414 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 13:59:43,416 - automation_framework.utils.logger - INFO - 当前环境: test, Base URL: https://authuat.fumin.com
+2026-11-19 13:59:43,421 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: test
+2026-11-19 13:59:43,423 - automation_framework.utils.logger - INFO - 已设置token获取函数
+2026-11-19 13:59:43,425 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 13:59:46,708 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 13:59:46,709 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":0,"msg":null,"data":{"expireFlag":0,"fm_sso_sessionid":"2b0d7550bf5b4e97bf88313b9c875970"}}
+2026-11-19 13:59:46,709 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 0, 'msg': None, 'data': {'expireFlag': 0, 'fm_sso_sessionid': '2b0d7550bf5b4e97bf88313b9c875970'}}
+2026-11-19 13:59:46,710 - automation_framework.utils.logger - INFO - test_project_a_login 耗时: 3.285秒
+2026-11-19 13:59:46,720 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 13:59:46,721 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 13:59:46,731 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 13:59:46,732 - automation_framework.utils.logger - INFO - 当前环境: test, Base URL: https://authuat.fumin.com
+2026-11-19 13:59:46,732 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: test
+2026-11-19 13:59:46,733 - automation_framework.utils.logger - INFO - 已设置token获取函数
+2026-11-19 13:59:46,734 - automation_framework.utils.logger - INFO - 执行项目A登录流程...
+2026-11-19 13:59:46,735 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 13:59:49,923 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 13:59:49,925 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":0,"msg":null,"data":{"expireFlag":0,"fm_sso_sessionid":"ec655d1a97bc44beb5ae4878aa848811"}}
+2026-11-19 13:59:49,925 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 0, 'msg': None, 'data': {'expireFlag': 0, 'fm_sso_sessionid': 'ec655d1a97bc44beb5ae4878aa848811'}}
+2026-11-19 13:59:49,926 - automation_framework.utils.logger - INFO - 获取到模拟token: ec655d1a97bc44beb5ae4878aa848811
+2026-11-19 13:59:49,927 - automation_framework.utils.logger - INFO - 通过token_func获取到token: ec655d1a97...
+2026-11-19 13:59:49,927 - automation_framework.utils.logger - INFO - 自动注入token到参数: token
+2026-11-19 13:59:49,928 - automation_framework.utils.logger - INFO - 访问项目A API，使用token: ec655d1a97bc44beb5ae4878aa848811
+2026-11-19 13:59:49,948 - automation_framework.utils.logger - INFO - 生成测试报告: reports\html\report.html
+2026-11-19 13:59:49,948 - automation_framework.utils.logger - INFO - 邮件发送已禁用，跳过发送
+2026-11-19 14:06:52,444 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 14:06:52,445 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 14:06:52,455 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 14:06:52,456 - automation_framework.utils.logger - INFO - 当前环境: test, Base URL: https://authuat.fumin.com
+2026-11-19 14:06:52,457 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: test
+2026-11-19 14:06:52,458 - automation_framework.utils.logger - INFO - 已设置token获取函数
+2026-11-19 14:06:52,459 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 14:06:55,640 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 14:06:55,645 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":0,"msg":null,"data":{"expireFlag":0,"fm_sso_sessionid":"a3c170364d8644e489016af8d0b0579d"}}
+2026-11-19 14:06:55,645 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 0, 'msg': None, 'data': {'expireFlag': 0, 'fm_sso_sessionid': 'a3c170364d8644e489016af8d0b0579d'}}
+2026-11-19 14:06:55,646 - automation_framework.utils.logger - INFO - test_project_a_login 耗时: 3.187秒
+2026-11-19 14:06:55,669 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 14:06:55,680 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 14:06:55,694 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 14:06:55,695 - automation_framework.utils.logger - INFO - 当前环境: test, Base URL: https://authuat.fumin.com
+2026-11-19 14:06:55,707 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: test
+2026-11-19 14:06:55,714 - automation_framework.utils.logger - INFO - 已设置token获取函数
+2026-11-19 14:06:55,719 - automation_framework.utils.logger - INFO - 执行项目A登录流程...
+2026-11-19 14:06:55,761 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 14:06:59,216 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 14:06:59,217 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":0,"msg":null,"data":{"expireFlag":0,"fm_sso_sessionid":"45a914eedfe745d8adcce1f3c9ae12a2"}}
+2026-11-19 14:06:59,217 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 0, 'msg': None, 'data': {'expireFlag': 0, 'fm_sso_sessionid': '45a914eedfe745d8adcce1f3c9ae12a2'}}
+2026-11-19 14:06:59,218 - automation_framework.utils.logger - INFO - 获取到模拟token: 45a914eedfe745d8adcce1f3c9ae12a2
+2026-11-19 14:06:59,219 - automation_framework.utils.logger - INFO - 通过token_func获取到token: 45a914eedf...
+2026-11-19 14:06:59,220 - automation_framework.utils.logger - INFO - 自动注入token到参数: token
+2026-11-19 14:06:59,220 - automation_framework.utils.logger - INFO - 访问项目A API，使用token: 45a914eedfe745d8adcce1f3c9ae12a2
+2026-11-19 14:06:59,253 - automation_framework.utils.logger - INFO - 生成测试报告: reports\html\report.html
+2026-11-19 14:07:11,311 - automation_framework.utils.logger - ERROR - 邮件发送失败: [Errno 11002] getaddrinfo failed
+2026-11-19 15:10:44,407 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 15:10:44,411 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:10:44,424 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:10:44,431 - automation_framework.utils.logger - INFO - 当前环境: test, Base URL: https://authuat.fumin.com
+2026-11-19 15:10:44,432 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: test
+2026-11-19 15:10:44,434 - automation_framework.utils.logger - WARNING - login方法已废弃，请使用get_token(username, password)
+2026-11-19 15:10:44,434 - automation_framework.utils.logger - INFO - 调用登录接口获取token，用户: zhoujianren
+2026-11-19 15:10:44,435 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 15:10:48,012 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:10:48,013 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":0,"msg":null,"data":{"expireFlag":0,"fm_sso_sessionid":"36d817e0a8ff484a93e0c8a23b4fff4c"}}
+2026-11-19 15:10:48,013 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 0, 'msg': None, 'data': {'expireFlag': 0, 'fm_sso_sessionid': '36d817e0a8ff484a93e0c8a23b4fff4c'}}
+2026-11-19 15:10:48,014 - automation_framework.utils.logger - INFO - 成功获取token: 36d817e0a8ff484a93e0...
+2026-11-19 15:10:48,018 - automation_framework.utils.logger - INFO - test_project_a_login 耗时: 3.584秒
+2026-11-19 15:10:48,020 - automation_framework.utils.logger - WARNING - test_project_a_login 第1次失败: 'str' object has no attribute 'json', 1秒后重试...
+2026-11-19 15:10:49,022 - automation_framework.utils.logger - WARNING - login方法已废弃，请使用get_token(username, password)
+2026-11-19 15:10:49,023 - automation_framework.utils.logger - INFO - 调用登录接口获取token，用户: zhoujianren
+2026-11-19 15:10:49,024 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 15:10:52,208 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:10:52,209 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":0,"msg":null,"data":{"expireFlag":0,"fm_sso_sessionid":"62da3813fa394c62a1e2a3c690cf32a4"}}
+2026-11-19 15:10:52,210 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 0, 'msg': None, 'data': {'expireFlag': 0, 'fm_sso_sessionid': '62da3813fa394c62a1e2a3c690cf32a4'}}
+2026-11-19 15:10:52,210 - automation_framework.utils.logger - INFO - 成功获取token: 62da3813fa394c62a1e2...
+2026-11-19 15:10:52,211 - automation_framework.utils.logger - INFO - test_project_a_login 耗时: 3.190秒
+2026-11-19 15:10:52,212 - automation_framework.utils.logger - WARNING - test_project_a_login 第2次失败: 'str' object has no attribute 'json', 2秒后重试...
+2026-11-19 15:10:54,215 - automation_framework.utils.logger - WARNING - login方法已废弃，请使用get_token(username, password)
+2026-11-19 15:10:54,219 - automation_framework.utils.logger - INFO - 调用登录接口获取token，用户: zhoujianren
+2026-11-19 15:10:54,220 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 15:10:57,322 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:10:57,322 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":0,"msg":null,"data":{"expireFlag":0,"fm_sso_sessionid":"5c541d0bea9b454caf8e7a90a33ea0c8"}}
+2026-11-19 15:10:57,323 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 0, 'msg': None, 'data': {'expireFlag': 0, 'fm_sso_sessionid': '5c541d0bea9b454caf8e7a90a33ea0c8'}}
+2026-11-19 15:10:57,324 - automation_framework.utils.logger - INFO - 成功获取token: 5c541d0bea9b454caf8e...
+2026-11-19 15:10:57,324 - automation_framework.utils.logger - INFO - test_project_a_login 耗时: 3.110秒
+2026-11-19 15:10:57,325 - automation_framework.utils.logger - ERROR - test_project_a_login 重试3次后失败
+2026-11-19 15:10:58,610 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 15:10:58,613 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:10:58,624 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:10:58,625 - automation_framework.utils.logger - INFO - 当前环境: test, Base URL: https://authuat.fumin.com
+2026-11-19 15:10:58,630 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: test
+2026-11-19 15:10:58,895 - automation_framework.utils.logger - INFO - 生成测试报告: reports\html\report.html
+2026-11-19 15:11:11,090 - automation_framework.utils.logger - ERROR - 邮件发送失败: [Errno 11002] getaddrinfo failed
+2026-11-19 15:26:00,635 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 15:26:00,637 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:26:00,647 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:26:00,648 - automation_framework.utils.logger - INFO - 当前环境: dataquery, Base URL: https://fsuat.fbank.com
+2026-11-19 15:26:00,649 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: dataquery
+2026-11-19 15:26:00,653 - automation_framework.utils.logger - INFO - db_name:fmrealtimedb
+2026-11-19 15:26:00,665 - automation_framework.utils.logger - INFO - 初始化连接池: 10.1.48.203:3306/fmrealtimedb, 最大连接数: 5
+2026-11-19 15:26:00,666 - automation_framework.utils.logger - INFO - 数据库管理器初始化完成 [fmrealtimedb]: 10.1.48.203:3306/fmrealtimedb
+2026-11-19 15:26:00,667 - automation_framework.utils.logger - INFO - 数据库连接初始化: fmrealtimedb
+2026-11-19 15:26:00,679 - automation_framework.utils.logger - DEBUG - 创建新连接: fmrealtimedb
+2026-11-19 15:26:00,680 - automation_framework.utils.logger - DEBUG - 执行SQL: DELETE FROM tmk_cust_intent_pool WHERE id_card_md5 = 'fe916fd306aa41109bb2a306d4e72d4e', 参数: None
+2026-11-19 15:26:00,683 - automation_framework.utils.logger - DEBUG - 连接归还池: fmrealtimedb
+2026-11-19 15:26:00,685 - automation_framework.utils.logger - DEBUG - 从池获取连接: fmrealtimedb
+2026-11-19 15:26:00,687 - automation_framework.utils.logger - INFO - 插入成功 [tmk_cust_intent_pool], ID: 199115
+2026-11-19 15:26:00,693 - automation_framework.utils.logger - DEBUG - 创建新连接: fmrealtimedb
+2026-11-19 15:26:00,694 - automation_framework.utils.logger - DEBUG - 执行SQL: SHOW KEYS FROM tmk_cust_intent_pool WHERE Key_name = 'PRIMARY', 参数: None
+2026-11-19 15:26:00,696 - automation_framework.utils.logger - DEBUG - 连接归还池: fmrealtimedb
+2026-11-19 15:26:00,698 - automation_framework.utils.logger - DEBUG - 从池获取连接: fmrealtimedb
+2026-11-19 15:26:00,698 - automation_framework.utils.logger - DEBUG - 执行SQL: SELECT * FROM tmk_cust_intent_pool WHERE id = %s, 参数: (199115,)
+2026-11-19 15:26:00,704 - automation_framework.utils.logger - DEBUG - 查询返回 1 条记录
+2026-11-19 15:26:00,704 - automation_framework.utils.logger - DEBUG - 连接归还池: fmrealtimedb
+2026-11-19 15:26:00,705 - automation_framework.utils.logger - DEBUG - 连接归还池: fmrealtimedb
+2026-11-19 15:26:00,705 - automation_framework.utils.logger - INFO - 插入成功，返回 ID: {'id': 199115, 'job_id': 'D1202506040011', 'batch_id': 'cc66fa7afa9731e06b6cba0c6d4774de', 'plan_id': '20250319001101', 'sale_id': None, 'sale_name': None, 'sale_org_id': None, 'mt_cust_id': None, 'mt_cust_name': None, 'id_card_md5': 'fe916fd306aa41109bb2a306d4e72d4e', 'scene_no': None, 'scene_name': '', 'product_name': '', 'product_no': None, 'cust_link': '', 'phone': '', 'intention_status': '1', 'job_status': '3', 'job_type': '', 'receive_status': '', 'receive_time': None, 'priority': 1, 'call_status': None, 'intention_degree': None, 'intention_comment': None, 'call_cust_exp': None, 'submit_time': None, 'last_call_time': None, 'last_remark': None, 'delay_data': None, 'create_user_id': None, 'modify_user_id': None, 'create_date': None, 'modify_date': None, 'data_date': None, 'discard_reason': None, 'is_click_outbound': '0', 'intention_already': None, 'call_node': None, 'job_status_res': None, 'last_call_type': 0, 'first_call_time': None, 'real_call_status': None, 'comment': None, 'phone_status': '0', 'data_source': '1', 'follow_up_type': None, 'follow_up_status': None, 'follow_up_next_time': None, 'sys_create_date': datetime.datetime(2026, 11, 19, 15, 24, 55), 'sys_modify_date': datetime.datetime(2026, 11, 19, 15, 24, 55), 'with_wx_crop': '未添加', 'crop_user_names': None, 'crop_user_ids': None, 'last_create_at': None, 'wx_event_time': None, 'cloud_with_wx_crop': '未添加', 'cloud_last_create_at': None, 'clue_apply_type': None, 'fst_loan_apply_date': None, 'fst_loan_result': None, 'fst_quota_apply_date': None, 'fst_quota_result': None, 'is_ent_wechat_cust': None, 'last_wechat_date': None}
+2026-11-19 15:26:00,709 - automation_framework.utils.logger - INFO - 数据文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.yaml
+2026-11-19 15:26:00,724 - automation_framework.utils.logger - INFO - YAML加载了 3 条测试数据
+2026-11-19 15:26:00,725 - automation_framework.utils.logger - INFO - 测试用例: 基础数据查询测试
+2026-11-19 15:26:00,726 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 15:26:00,726 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": 1, "pageSize": 20, "filters": [{"columnName": "id_card_md5", "filterType": "eq", "values": ["fe916fd306aa41109bb2a306d4e72d4e"]}, {"columnName": "is_ent_wechat_cust", "filterType": "eq", "values": ["0"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_001", "tableCode": "cust_intent_pool"}}
+2026-11-19 15:26:00,727 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 15:26:00,838 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:26:00,839 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 15:26:00,839 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 15:26:00,843 - automation_framework.utils.logger - ERROR - 测试失败: 基础数据查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 15:26:00,843 - automation_framework.utils.logger - INFO - 测试用例: 多条件复合查询测试
+2026-11-19 15:26:00,844 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 15:26:00,845 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": 1, "pageSize": 15, "filters": [{"columnName": "status", "filterType": "in", "values": ["active", "pending"]}, {"columnName": "create_time", "filterType": "gte", "values": ["2024-01-01"]}, {"columnName": "age", "filterType": "between", "values": ["18", "60"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_002", "tableCode": "cust_intent_pool"}}
+2026-11-19 15:26:00,847 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 15:26:00,867 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:26:00,868 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 15:26:00,869 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 15:26:00,871 - automation_framework.utils.logger - ERROR - 测试失败: 多条件复合查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 15:26:00,872 - automation_framework.utils.logger - INFO - 测试用例: 无过滤器查询测试
+2026-11-19 15:26:00,873 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 15:26:00,873 - automation_framework.utils.logger - INFO - 数据文件内测试数据，无过滤器参数设置！
+2026-11-19 15:26:00,875 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": 1, "pageSize": 5, "filters": []}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_003", "tableCode": "cust_intent_pool"}}
+2026-11-19 15:26:00,876 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 15:26:00,896 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:26:00,898 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 15:26:00,898 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 15:26:00,900 - automation_framework.utils.logger - ERROR - 测试失败: 无过滤器查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 15:26:02,334 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 15:26:02,336 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:26:02,348 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:26:02,349 - automation_framework.utils.logger - INFO - 当前环境: dataquery, Base URL: https://fsuat.fbank.com
+2026-11-19 15:26:02,349 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: dataquery
+2026-11-19 15:26:02,350 - automation_framework.utils.logger - INFO - 数据库连接初始化: fmrealtimedb
+2026-11-19 15:26:02,352 - automation_framework.utils.logger - INFO - 数据文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.xlsx
+2026-11-19 15:26:02,353 - automation_framework.utils.logger - INFO - 尝试使用引擎 openpyxl 加载 Excel 文件: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.xlsx
+2026-11-19 15:26:03,198 - automation_framework.utils.logger - INFO - 成功使用引擎 openpyxl 加载 Excel 文件
+2026-11-19 15:26:03,208 - automation_framework.utils.logger - INFO - 从Excel加载了 2 条测试数据
+2026-11-19 15:26:03,209 - automation_framework.utils.logger - INFO - 测试用例: 基础数据查询测试
+2026-11-19 15:26:03,209 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 15:26:03,210 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": 1, "pageSize": 10, "filters": [{"columnName": "id_card_md5", "filterType": "eq", "values": ["fe916fd306aa41109bb2a306d4e72d4e"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_001", "tableCode": "cust_intent_pool"}}
+2026-11-19 15:26:03,211 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 15:26:03,268 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:26:03,277 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 15:26:03,277 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 15:26:03,279 - automation_framework.utils.logger - ERROR - 测试失败: 基础数据查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 15:26:03,284 - automation_framework.utils.logger - INFO - 测试用例: 数据查询测试002
+2026-11-19 15:26:03,285 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 15:26:03,286 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": 1, "pageSize": 10, "filters": [{"columnName": "id_card_md5", "filterType": "eq", "values": ["fe916fd306aa41109bb2a306d4e72d4e"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_002", "tableCode": "cust_intent_pool"}}
+2026-11-19 15:26:03,286 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 15:26:03,300 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:26:03,302 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 15:26:03,303 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 15:26:03,304 - automation_framework.utils.logger - ERROR - 测试失败: 数据查询测试002 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 15:26:03,334 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 15:26:03,335 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:26:03,348 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:26:03,356 - automation_framework.utils.logger - INFO - 当前环境: dataquery, Base URL: https://fsuat.fbank.com
+2026-11-19 15:26:03,357 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: dataquery
+2026-11-19 15:26:03,363 - automation_framework.utils.logger - INFO - 数据库连接初始化: fmrealtimedb
+2026-11-19 15:26:03,365 - automation_framework.utils.logger - INFO - 数据文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.csv
+2026-11-19 15:26:03,368 - automation_framework.utils.logger - INFO - 成功加载CSV文件: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.csv (编码: gbk, 记录数: 2)
+2026-11-19 15:26:03,370 - automation_framework.utils.logger - INFO - 测试用例: 基础数据查询测试
+2026-11-19 15:26:03,370 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 15:26:03,371 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": "1", "pageSize": "10", "filters": [{"columnName": "id_card_md5", "filterType": "eq", "values": ["fe916fd306aa41109bb2a306d4e72d4e"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_001", "tableCode": "cust_intent_pool"}}
+2026-11-19 15:26:03,372 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 15:26:03,440 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:26:03,446 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 15:26:03,447 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 15:26:03,449 - automation_framework.utils.logger - ERROR - 测试失败: 基础数据查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 15:26:03,494 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 15:26:03,495 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:26:03,515 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:26:03,515 - automation_framework.utils.logger - INFO - 当前环境: test, Base URL: https://authuat.fumin.com
+2026-11-19 15:26:03,516 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: test
+2026-11-19 15:26:03,519 - automation_framework.utils.logger - INFO - 调用登录接口获取token，用户: zhoujianren, 端点: /fm-auth-portal/user/login
+2026-11-19 15:26:03,521 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 15:26:06,962 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:26:06,965 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":0,"msg":null,"data":{"expireFlag":0,"fm_sso_sessionid":"45cdac1d85a944619dd5ebf3bd4f6c7b"}}
+2026-11-19 15:26:06,965 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 0, 'msg': None, 'data': {'expireFlag': 0, 'fm_sso_sessionid': '45cdac1d85a944619dd5ebf3bd4f6c7b'}}
+2026-11-19 15:26:06,966 - automation_framework.utils.logger - INFO - 成功获取token: 45cdac1d85a944619dd5...
+2026-11-19 15:26:06,968 - automation_framework.utils.logger - INFO - 使用token访问API: 45cdac1d85a944619dd5...
+2026-11-19 15:26:07,875 - automation_framework.utils.logger - INFO - 生成测试报告: reports\html\report.html
+2026-11-19 15:26:19,951 - automation_framework.utils.logger - ERROR - 邮件发送失败: [Errno 11002] getaddrinfo failed
+2026-11-19 15:31:00,308 - utils.logger - INFO - 执行命令: C:\Users\zhoujianren\AppData\Local\Programs\Python\Python313\python.exe -m pytest testcases/project_a/ --env test --project project_a --html=reports/project_a/html/report.html --alluredir reports/project_a/allure-results
+2026-11-19 15:33:04,094 - utils.logger - INFO - 执行命令: C:\Users\zhoujianren\AppData\Local\Programs\Python\Python313\python.exe -m pytest testcases/project_a/ --env test --project project_a --html=reports/project_a/html/report.html --alluredir reports/project_a/allure-results
+2026-11-19 15:35:28,293 - automation_framework.utils.logger - INFO - 生成测试报告: reports\html\report.html
+2026-11-19 15:35:40,377 - automation_framework.utils.logger - ERROR - 邮件发送失败: [Errno 11002] getaddrinfo failed
+2026-11-19 15:37:28,932 - automation_framework.utils.logger - INFO - 生成测试报告: reports\html\report.html
+2026-11-19 15:37:40,988 - automation_framework.utils.logger - ERROR - 邮件发送失败: [Errno 11001] getaddrinfo failed
+2026-11-19 15:39:01,605 - utils.logger - INFO - 执行命令: C:\Users\zhoujianren\AppData\Local\Programs\Python\Python313\python.exe -m pytest testcases/project_a/ --env test --project project_a --html=reports/project_a/html/report.html --alluredir reports/project_a/allure-results
+2026-11-19 15:40:13,990 - automation_framework.utils.logger - INFO - 生成测试报告: reports\html\report.html
+2026-11-19 15:40:26,056 - automation_framework.utils.logger - ERROR - 邮件发送失败: [Errno 11002] getaddrinfo failed
+2026-11-19 15:41:10,627 - automation_framework.utils.logger - INFO - 生成测试报告: reports\html\report.html
+2026-11-19 15:41:22,677 - automation_framework.utils.logger - ERROR - 邮件发送失败: [Errno 11002] getaddrinfo failed

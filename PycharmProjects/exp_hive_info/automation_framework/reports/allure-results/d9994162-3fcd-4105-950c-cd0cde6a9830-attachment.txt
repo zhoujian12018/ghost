@@ -1,0 +1,2 @@
+INFO     automation_framework.utils.logger:test_db_orm_operations.py:17 db_config_name:fmrealtimedb
+INFO     automation_framework.utils.logger:db_utils.py:31 配置文件路径：C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml

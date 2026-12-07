@@ -1,0 +1,5 @@
+- description: 项目A示例测试
+  expected_status: 0
+  password: project_a_pass
+  test_id: project_a_sample
+  username: project_a_user

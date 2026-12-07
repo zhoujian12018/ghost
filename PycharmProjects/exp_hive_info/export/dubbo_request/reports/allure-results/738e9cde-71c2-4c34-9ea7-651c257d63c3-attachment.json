@@ -1,0 +1,32 @@
+{
+  "name": "测试客群_sL16xH",
+  "crowdCode": "crowd_sL16xH",
+  "crowdName": "人群_sL16xH",
+  "pushIntervalType": 0,
+  "pushIntervalList": null,
+  "executeTime": "10:20",
+  "productNo": "product_sL16xH",
+  "sceneNo": "scene_sL16xH",
+  "sceneName": "场景_sL16xH",
+  "busiUser": "user_sL16xH",
+  "custKey": "cust_id_no",
+  "publicTableRelationTelField": "tel_no",
+  "relationFields": [
+    {
+      "field": "param1",
+      "relationDb": "cdp",
+      "relationTable": "test1",
+      "relationField": "field1",
+      "defaultValue": "11",
+      "type": "string",
+      "desc": "字段描述"
+    }
+  ],
+  "relationKeys": [
+    {
+      "relationDb": "cdp",
+      "relationTable": "test1",
+      "key": "id"
+    }
+  ]
+}

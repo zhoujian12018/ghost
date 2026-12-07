@@ -1,0 +1,3 @@
+test_id,description,seqNo,channelNo,tableCode,page,pageSize,expected_code,expected_msg,filters
+query_001,基础数据查询测试,test_sequence_001,cust_wecom_follow_users,cust_intent_pool,1,10,000000,Success,"[{""column_name"": ""id_card_md5"", ""filter_type"": ""eq"", ""values"": [""fe916fd306aa41109bb2a306d4e72d4e""]}]"
+query_002,数据查询测试002,test_sequence_002,cust_wecom_follow_users,cust_intent_pool,1,10,000000,Success,"[{""column_name"": ""id_card_md5"", ""filter_type"": ""eq"", ""values"": [""fe916fd306aa41109bb2a306d4e72d4e""]}]"

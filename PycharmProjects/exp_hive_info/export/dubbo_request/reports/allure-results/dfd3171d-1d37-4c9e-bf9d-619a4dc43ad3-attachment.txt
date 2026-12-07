@@ -1,0 +1,2 @@
+INFO     kazoo.client:connection.py:648 Closing connection to 10.1.48.164:2181
+INFO     kazoo.client:client.py:571 Zookeeper session closed, state: CLOSED

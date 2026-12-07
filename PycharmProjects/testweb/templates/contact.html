@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <!-- Basic -->
+    <meta charset="utf-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <!-- Mobile Metas -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/>
+    <!-- Site Metas -->
+    <link rel="icon" href="../static/favicon.png" type="image/gif"/>
+    <meta name="keywords" content=""/>
+    <meta name="description" content=""/>
+    <meta name="author" content=""/>
+
+    <title>富民银行|大数据测试</title>
+
+    <!-- bootstrap core css -->
+    <link rel="stylesheet" type="text/css" href="../static/bootstrap.css"/>
+    <!-- font awesome style -->
+    <link href="../static/font-awesome.min.css" rel="stylesheet"/>
+
+    <!-- Custom styles for this template -->
+    <link href="../static/style.css" rel="stylesheet"/>
+    <!-- responsive style -->
+    <link href="../static/responsive.css" rel="stylesheet"/>
+    <script src="../static/jquery-3.4.1.min.js" type="text/javascript"></script>
+    <script type="text/javascript">
+        window.alert = function (name) {
+            var iframe = document.createElement("IFRAME");
+            iframe.style.display = "none";
+            iframe.setAttribute("src", 'data:text/plain,');
+            document.documentElement.appendChild(iframe);
+            window.frames[0].window.alert(name);
+            iframe.parentNode.removeChild(iframe);
+        }
+
+        function SendAjax() {
+            $.ajax({
+                url: "/addinfo/mock",
+                dataType: 'json',
+                type: "POST",
+                data: $('#add_info').serialize(),
+                success: function (data) {
+                    alert(data.message);
+
+                },
+                error: function () {
+                    alert(data.message)
+                }
+            });
+        }
+
+        function DelAjax() {
+            $.ajax({
+                url: "/delinfo/mock",
+                dataType: 'json',
+                type: "POST",
+                data: $('#del_info').serialize(),
+                success: function (data) {
+                    alert(data.message);
+
+                },
+                error: function () {
+                    alert(data.message)
+                }
+            });
+        }
+    </script>
+</head>
+
+<body class="sub_page">
+
+<div class="hero_area">
+    <!-- header section strats -->
+    <header class="header_section">
+        <div class="container-fluid">
+            <nav class="navbar navbar-expand-lg custom_nav-container ">
+                <a class="navbar-brand" href="index.html">
+            <span>
+              富民银行|大数据测试
+            </span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-toggle="collapse"
+                        data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class=""> </span>
+                </button>
+    </header>
+    <!-- end header section -->
+</div>
+
+<!-- contact section -->
+
+<section class="contact_section layout_padding">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6 ">
+                <div class="heading_container ">
+                    <h2 class="">
+                        添加Mock节点信息
+                    </h2>
+                </div>
+                <form method="post" id="add_info">
+                    <div>
+                        <input type="text" placeholder="请输入group" name="group" required="required"/>
+                    </div>
+                    <div>
+                        <input type="text" placeholder="请输入InterfaceId" name="interfaceId" required="required"/>
+                    </div>
+                    <div>
+                        <input type="text" name="do_encript" placeholder="字段是否加密？(0：否，1：是)" required="required"/>
+                    </div>
+                    <div class="btn-box">
+                        <button id="add_click" type="button" name="sub" value="添加" size="100" onclick="SendAjax()">添加
+                        </button>
+                     <button id="reset" type="reset" name="res" value="重置" size="100"/>重置</button>
+                    </div>
+                </form>
+            </div>
+            <div class="col-md-6">
+                <div class="img-box">
+                    <div class="heading_container ">
+                        <h2 class="">
+                            删除Mock节点信息
+                        </h2>
+                    </div>
+                    <form action="#" method="post" id="del_info">
+                        <div>
+                            <input type="text" name="group_rm" placeholder="请输入group" required="required"/>
+                        </div>
+                        <div>
+                            <input type="text" name="interfaceId_rm" placeholder="请输入InterfaceId" required="required"/>
+                        </div>
+                        <br/><br/><br/>
+                        <div class="btn-box">
+                            <button id="del_click" type="button" name="sub_rm" value="删除" size="100" onclick="DelAjax()">
+                                删除
+                            </button>
+                            <button id="reset1" type="reset" name="res" value="重置" size="100"/>重置</button>
+
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- jQery -->
+<script src="../static/jquery-3.4.1.min.js"></script>
+<!-- bootstrap js -->
+<script src="../static/bootstrap.js"></script>
+
+</body>
+
+</html>

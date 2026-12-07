@@ -1,0 +1,33 @@
+# 数据驱动测试配置
+data_driven:
+  # 登录测试配置
+  login:
+    data_sources:
+      - type: "yaml"
+        path: "data/test_data/login_test_data.yaml"
+        description: "主要登录测试数据"
+      - type: "json" 
+        path: "data/test_data/login_test_data.json"
+        description: "特殊场景登录测试数据"
+    
+    # 测试配置
+    settings:
+      max_retries: 3
+      timeout: 30
+      enable_performance_test: true
+      enable_boundary_test: true
+  
+  # 订单测试配置
+  order:
+    data_sources:
+      - type: "yaml"
+        path: "data/test_data/order_test_data.yaml"
+    settings:
+      max_retries: 2
+      timeout: 60
+
+# 通用配置
+common:
+  test_data_dir: "data/test_data"
+  backup_dir: "data/backup"
+  report_dir: "reports/data_driven"

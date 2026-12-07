@@ -1,0 +1,2 @@
+INFO     automation_framework.utils.logger:test_db.py:29 数据库连接初始化: dataquery
+WARNING  automation_framework.utils.logger:test_db.py:265 清理测试数据失败: (2003, "Can't connect to MySQL server on 'localhost' ([WinError 10061] 由于目标计算机积极拒绝，无法连接。)")

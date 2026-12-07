@@ -1,0 +1,68 @@
+# 多环境配置
+environments:
+  dev:
+    base_url: "https://dev.example.com"
+    ssl_verify: false  # 开发环境不验证SSL
+
+  test:
+    base_url: "https://authuat.fumin.com"
+    ssl_verify: false  # 测试环境不验证SSL
+
+  dataquery:
+    base_url: "https://fsuat.fbank.com"
+    ssl_verify: false  # 测试环境不验证SSL
+
+  prod:
+    base_url: "https://prod.example.com"
+    ssl_verify: true  # 生产环境不验证SSL
+
+# 数据库配置（支持按名称引用）
+database_configs:
+  fmrealtimedb:
+    host: "10.1.48.203"
+    port: 3306
+    user: "root"
+    password: "Jtv4NE1l"
+    database: "fmrealtimedb"
+    charset: "utf8mb4"
+    autocommit: true
+    pool_size: 5
+
+  user_db:
+    host: "localhost"
+    port: 3306
+    user: "user_db_user"
+    password: "user_db_password"
+    database: "user_management"
+    charset: "utf8mb4"
+    autocommit: true
+    pool_size: 5
+
+  log_db:
+    host: "localhost"
+    port: 3306
+    user: "log_db_user"
+    password: "log_db_password"
+    database: "log_analysis"
+    charset: "utf8mb4"
+    autocommit: true
+    pool_size: 5
+
+# 邮件配置
+email_config:
+  enabled: true  # 是否启用邮件发送
+  smtp_server: "smtp.163.com"  # SMTP 服务器地址
+  smtp_port: 465  # SMTP 端口，通常 SSL 为 465，非 SSL 为 25
+  sender_email: "15810886003@163.com"  # 发件人邮箱
+  sender_password: "SBjK5CYXgGzRr6Yz"  # 发件人密码或授权码
+  use_ssl: true  # 是否使用 SSL
+  receivers:  # 收件人列表，支持多个
+    - "15810886003@163.com"
+#    - "qa2@example.com"
+  subject_prefix: "[自动化测试报告]"  # 邮件主题前缀
+
+# 通用配置
+common:
+  timeout: 30
+  headless: false
+  log_level: "INFO"

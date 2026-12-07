@@ -1,0 +1,37 @@
+# 多环境配置
+environments:
+  dev:
+    base_url: "https://authuat.fumin.com"
+    database:
+      host: "localhost"
+      port: 3306
+      user: "dev_user"
+      password: "dev_pass"
+      database: "test_db"
+    ssl_verify: false  # 开发环境不验证SSL
+    
+  test:
+    base_url: "https://authuat.fumin.com"
+    database:
+      host: "test-db.example.com"
+      port: 3306
+      user: "test_user"
+      password: "test_pass"
+      database: "test_db"
+    ssl_verify: false  # 测试环境不验证SSL
+      
+  prod:
+    base_url: "https://prod.example.com"
+    database:
+      host: "prod-db.example.com"
+      port: 3306
+      user: "prod_user"
+      password: "prod_pass"
+      database: "prod_db"
+    ssl_verify: true   # 生产环境验证SSL
+
+# 通用配置
+common:
+  timeout: 30
+  headless: false
+  log_level: "INFO"

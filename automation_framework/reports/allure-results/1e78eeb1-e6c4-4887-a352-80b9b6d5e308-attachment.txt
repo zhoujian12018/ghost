@@ -1,0 +1,32 @@
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 当前环境: test, Base URL: https://authuat.fumin.com
+[33mWARNING [0m automation_framework.utils.logger:logger.py:95 SSL验证已禁用 - 环境: test
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 已设置token获取函数
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 响应状态码: 200
+[35mDEBUG   [0m automation_framework.utils.logger:logger.py:91 响应内容: {"code":1002000000,"msg":"账号密码不正确","data":null}
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 登录请求返回报文：{'code': 1002000000, 'msg': '账号密码不正确', 'data': None}
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 test_project_a_login 耗时: 0.103秒
+[33mWARNING [0m automation_framework.utils.logger:logger.py:95 test_project_a_login 第1次失败: assert 1002000000 in [0, 401]
+ +  where 1002000000 = <built-in method get of dict object at 0x000001D29F060EC0>('code')
+ +    where <built-in method get of dict object at 0x000001D29F060EC0> = {'code': 1002000000, 'data': None, 'msg': '账号密码不正确'}.get
+ +      where {'code': 1002000000, 'data': None, 'msg': '账号密码不正确'} = json()
+ +        where json = <Response [200]>.json, 1秒后重试...
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 响应状态码: 200
+[35mDEBUG   [0m automation_framework.utils.logger:logger.py:91 响应内容: {"code":1002000000,"msg":"账号密码不正确","data":null}
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 登录请求返回报文：{'code': 1002000000, 'msg': '账号密码不正确', 'data': None}
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 test_project_a_login 耗时: 0.032秒
+[33mWARNING [0m automation_framework.utils.logger:logger.py:95 test_project_a_login 第2次失败: assert 1002000000 in [0, 401]
+ +  where 1002000000 = <built-in method get of dict object at 0x000001D29F07F940>('code')
+ +    where <built-in method get of dict object at 0x000001D29F07F940> = {'code': 1002000000, 'data': None, 'msg': '账号密码不正确'}.get
+ +      where {'code': 1002000000, 'data': None, 'msg': '账号密码不正确'} = json()
+ +        where json = <Response [200]>.json, 2秒后重试...
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 响应状态码: 200
+[35mDEBUG   [0m automation_framework.utils.logger:logger.py:91 响应内容: {"code":1002000000,"msg":"账号密码不正确","data":null}
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 登录请求返回报文：{'code': 1002000000, 'msg': '账号密码不正确', 'data': None}
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 test_project_a_login 耗时: 0.079秒
+[1m[31mERROR   [0m automation_framework.utils.logger:logger.py:99 test_project_a_login 重试3次后失败

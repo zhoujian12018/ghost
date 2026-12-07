@@ -1,0 +1,15 @@
+[32mINFO    [0m automation_framework.utils.logger:base_api.py:20 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+[32mINFO    [0m automation_framework.utils.logger:base_api.py:77 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+[32mINFO    [0m automation_framework.utils.logger:base_api.py:99 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+[32mINFO    [0m automation_framework.utils.logger:base_api.py:100 当前环境: dataquery, Base URL: https://fsuat.fbank.com
+[33mWARNING [0m automation_framework.utils.logger:base_api.py:36 SSL验证已禁用 - 环境: dataquery
+[32mINFO    [0m automation_framework.utils.logger:test_dataquery.py:27 数据库连接初始化: fmrealtimedb
+[32mINFO    [0m automation_framework.utils.logger:file_utils.py:42 数据文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.csv
+[32mINFO    [0m automation_framework.utils.logger:file_utils.py:313 成功加载CSV文件: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.csv (编码: gbk, 记录数: 2)
+[32mINFO    [0m automation_framework.utils.logger:test_dataquery.py:104 测试用例: 基础数据查询测试
+[32mINFO    [0m automation_framework.utils.logger:test_dataquery.py:105 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+[32mINFO    [0m automation_framework.utils.logger:test_dataquery.py:120 请求报文：{"body": {"page": "1", "pageSize": "10", "filters": [{"columnName": "id_card_md5", "filterType": "eq", "values": ["fe916fd306aa41109bb2a306d4e72d4e"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_001", "tableCode": "cust_intent_pool"}}
+[32mINFO    [0m automation_framework.utils.logger:base_api.py:139 API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+[32mINFO    [0m automation_framework.utils.logger:base_api.py:143 响应状态码: 200
+[35mDEBUG   [0m automation_framework.utils.logger:base_api.py:148 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+[32mINFO    [0m automation_framework.utils.logger:dataquery_api.py:15 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}

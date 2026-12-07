@@ -1,0 +1,32 @@
+{
+  "name": "测试客群_UsRs4j",
+  "crowdCode": "crowd_UsRs4j",
+  "crowdName": "人群_UsRs4j",
+  "pushIntervalType": 5,
+  "pushIntervalList": null,
+  "executeTime": "10:20",
+  "productNo": "product_UsRs4j",
+  "sceneNo": "scene_UsRs4j",
+  "sceneName": "场景_UsRs4j",
+  "busiUser": "user_UsRs4j",
+  "custKey": "cust_id_no",
+  "publicTableRelationTelField": "tel_no",
+  "relationFields": [
+    {
+      "field": "param1",
+      "relationDb": "cdp",
+      "relationTable": "test1",
+      "relationField": "field1",
+      "defaultValue": "11",
+      "type": "string",
+      "desc": "字段描述"
+    }
+  ],
+  "relationKeys": [
+    {
+      "relationDb": "cdp",
+      "relationTable": "test1",
+      "key": "id"
+    }
+  ]
+}

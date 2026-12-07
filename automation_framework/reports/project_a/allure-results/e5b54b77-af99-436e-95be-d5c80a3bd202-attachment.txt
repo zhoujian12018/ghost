@@ -1,0 +1,6 @@
+INFO     automation_framework.utils.logger:database_utils.py:258 db_name:dataquery
+WARNING  automation_framework.utils.logger:database_utils.py:267 从 YAML 加载配置失败: 未找到数据库配置: dataquery，使用默认配置或环境变量
+INFO     automation_framework.utils.logger:database_utils.py:91 初始化连接池: localhost:3306/, 最大连接数: 5
+INFO     automation_framework.utils.logger:database_utils.py:238 数据库管理器初始化完成 [dataquery]: localhost:3306/
+INFO     automation_framework.utils.logger:test_db.py:29 数据库连接初始化: dataquery
+WARNING  automation_framework.utils.logger:test_db.py:265 清理测试数据失败: (2003, "Can't connect to MySQL server on 'localhost' ([WinError 10061] 由于目标计算机积极拒绝，无法连接。)")

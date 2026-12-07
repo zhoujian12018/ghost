@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>测试管理系统</title>
+    <link rel="shortcut icon" href="../static/images/favicon.ico">
+    <meta name="renderer" content="webkit">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <link rel="stylesheet" href="../static/layui/css/layui.css" tppabs="http://layui/dist/css/layui.css" media="all">
+    <link href="../static/css/bootstrap.min.css" rel="stylesheet">
+    <link href="../static/css/font-awesome.css" rel="stylesheet">
+    <link href="../static/layui/css/layui.css" rel="stylesheet">
+    <!-- FooTable -->
+    <link href="../static/css/footable.core.css" rel="stylesheet">
+
+    <link href="../static/css/animate.css" rel="stylesheet">
+    <link href="../static/css/style_min.css" rel="stylesheet">
+    <script src="../static/js/jquery-3.4.1.min.js" type="text/javascript"></script>
+</head>
+
+<body>
+
+<div id="wrapper">
+
+    <nav class="navbar-default navbar-static-side" role="navigation" lay-filter="demo" style="margin-right: 10px;">
+        <div class="sidebar-collapse">
+            <ul class="nav metismenu layui-nav layui-nav-tree layui-bg-cyan layui-inline" id="side-menu"
+                lay-shrink="all">
+                <li class="nav-header">
+                    <div class="dropdown profile-element"> <span>
+                            <img alt="image" class="img-circle" src="../static/images/profile_small.jpg"/>
+                             </span>
+                        <a data-toggle="dropdown" class="dropdown-toggle" href="#">
+                            <span class="clear"> <span class="block m-t-xs"> <strong class="font-bold">{{username}}</strong>
+                            <span class="text-muted text-xs block">管理员 <b class="caret"></b></span> </span>
+                        </a>
+                        <ul class="dropdown-menu animated fadeInRight m-t-xs">
+                            <li><a href="/home/index" style="color:#000;">个人信息</a></li>
+                            <li class="divider"></li>
+                            <li><a href="/logout" style="color:#000;">登出</a></li>
+                        </ul>
+                    </div>
+                    <div class="logo-element">
+                        IN+
+                    </div>
+                </li>
+                <!--                <li>-->
+                <!--                    <a href="/home/index"> <span class="nav-label">测试任务信息</span></a>-->
+                <!--                </li>-->
+                <li class="layui-nav-item">
+                    <a href="javascript:;"><i class="layui-icon">&#xe705;</i>测试管理</a>
+                    <dl class="layui-nav-child">
+                        <dd><a href="../home/index">测试环境信息</a></dd>
+                        <dd><a href="../add/mock">Mock节点信息</a></dd>
+                        <dd><a href="../home/taskData">测试任务信息</a></dd>
+                    </dl>
+
+                </li>
+                <li class="layui-nav-item">
+                    <a href="javascript:;"><i class="layui-icon">&#xe628;</i>自动化管理</a>
+                    <dl class="layui-nav-child">
+                        <dd><a href="../interface/home">自动化造数</a></dd>
+                        <dd><a href="../scene_auto/home">场景自动化</a></dd>
+                        <dd><a href="../uploadFile/index">源表同步</a></dd>
+                        <dd><a href="../devtools/index">测试工具</a></dd>
+                    </dl>
+                </li>
+            </ul>
+
+        </div>
+    </nav>
+
+    <div id="page-wrapper" class="gray-bg">
+        <div class="row border-bottom">
+            <nav class="navbar navbar-static-top" role="navigation" style="margin-bottom: 0">
+                <!--                <div class="navbar-header">-->
+                <!--                    <a class="navbar-minimalize minimalize-styl-2 btn btn-primary " href="#"><i class="fa fa-bars"></i>-->
+                <!--                    </a>-->
+                <!--                    <form role="search" class="navbar-form-custom" action="search_results.html">-->
+                <!--                    </form>-->
+                <!--                </div>-->
+                <ul class="nav navbar-top-links navbar-right">
+                    <li>
+                        <span class="m-r-sm text-muted welcome-message">欢迎来到测试信息管理中心</span>
+                    </li>
+                    <li>
+                        <a href="/"><i class="layui-icon">&#xe682;</i>
+                            注销
+                        </a>
+                    </li>
+                </ul>
+
+            </nav>
+        </div>
+        <div class="row wrapper border-bottom white-bg page-heading">
+            <div class="col-lg-10">
+                <h3>测试任务管理</h3>
+                <ol class="breadcrumb">
+                    <li>
+                        <a>自动化管理</a>
+                    </li>
+                    <li class="active">
+                        <strong>源表同步</strong>
+                    </li>
+                </ol>
+            </div>
+            <div class="col-lg-2">
+
+            </div>
+        </div>
+        <fieldset class="layui-elem-field layui-field-title" style="margin-top: 1px;">
+        </fieldset>
+        <form class="layui-form layui-form-pane" action="" id="search_info">
+            <!--                        <div class="layuimini-container">-->
+            <!--                <div class="layuimini-main">-->
+            <!--                    <fieldset class="table-search-fieldset">-->
+            <!--                        &lt;!&ndash;			<legend>文件上传</legend>&ndash;&gt;-->
+            <!--                        <div style="margin: 10px 10px 10px 0px">-->
+            <!--                            <div class="layui-upload">-->
+
+            <!--                                    <button type="button" class="layui-btn layui-btn-primary layui-border-blue"-->
+            <!--                                        id="testList"><i class="layui-icon layui-icon-file"></i> 选择文件-->
+            <!--                                </button>-->
+            <!--                                <button type="button" class="layui-btn layui-btn-primary layui-border-green"-->
+            <!--                                        id="testListAction"><i class="layui-icon layui-icon-upload"></i> 开始上传-->
+            <!--                                </button>-->
+            <!--                            </div>-->
+            <!--                        </div>-->
+            <!--                    </fieldset>-->
+
+            <!--                </div>-->
+            <!--            </div>-->
+            <div class="layui-form-item">
+
+                <div class="layui-input-inline" style="width: 300px">
+                    <input type="text" readonly="readonly" name="title" required lay-verify="required"
+                           placeholder="请点击右侧添加文件" autocomplete="off" class="layui-input" id="name"
+                          >
+                </div>
+                <div class="layui-input-inline" style="width: 300px">
+
+                    <button type="button" class="layui-btn layui-btn-primary layui-border-blue"
+                            id="testList"><i class="layui-icon layui-icon-file"></i> 选择文件
+                    </button>
+                    <button type="button" class="layui-btn layui-btn-primary layui-border-green"
+                            id="testListAction"><i class="layui-icon layui-icon-upload"></i> 开始上传
+                    </button>
+
+                </div>
+<!--                <div class="layui-input-inline">-->
+
+<!--                    -->
+<!--                </div>-->
+                <label class="layui-form-label">文件名称</label>
+                <div class="layui-input-inline">
+                    <input id="file_name" type="text" name="file_name" autocomplete="off" placeholder="请输入文件名称"
+                           class="layui-input">
+                </div>
+                <label class="layui-form-label">执行状态</label>
+                <div class="layui-input-inline">
+                   <select id="status" name="status" lay-search>
+                        <option name="status_op" value="">请选择状态</option>
+                        <option name="status_op" value="3">未执行</option>
+                        <option name="status_op" value="2">执行中</option>
+                        <option name="status_op" value="1">成功</option>
+                        <option name="status_op" value="0">失败</option>
+                    </select>
+                </div>
+                <div class="layui-input-inline">
+                    <button type="button" class="layui-btn" id="searchBtn1" lay-filter="search" lay-event="searc">查询
+                    </button>
+                    <button type="reset" class="layui-btn" id="reset">重置
+                    </button>
+                </div>
+            </div>
+
+        </form>
+
+        <table class="layui-hide" id="test" lay-filter="test" lay-data="{id: 'idTest'}"></table>
+        <script type="text/html" id="barDemo">
+            <a class="layui-btn layui-btn-xs" lay-event="exec">执行</a>
+            <a class="layui-btn layui-btn-xs" lay-event="detail">详情</a>
+            <a class="layui-btn layui-btn-danger layui-btn-xs" lay-event="del">删除</a>
+        </script>
+
+
+        <!-- 注意：如果你直接复制所有代码到本地，上述 JS 路径需要改成你本地的 -->
+        <script src="../static/layui/layui.js" charset="utf-8"></script>
+        <script>
+            window.onload = function () {
+                url = window.location.pathname;
+                console.log(url);
+                $("a[href='.." + url + "']").parent().addClass('layui-this');
+                $("a[href='.." + url + "']").parent().parent().parent().addClass('layui-nav-itemed');
+            }
+        </script>
+        <script>
+            layui.use('table', function () {
+                var table = layui.table;
+
+                table.render({
+                    elem: '#test'
+                    , url: '/list/file_menu'/*tpa=http://test/table/demo1.json*/
+                    // , toolbar: '#toolbarDemo' //开启头部工具栏，并为其绑定左侧模板
+                    , defaultToolbar: ['filter', 'exports', 'print', { //自定义头部工具栏右侧图标。如无需自定义，去除该参数即可
+                        title: '提示'
+                        , layEvent: 'LAYTABLE_TIPS'
+                        , icon: 'layui-icon-tips'
+                    }]
+                    , title: '源表数据表'
+                    , cols: [[
+
+                        {type: 'checkbox', fixed: 'left'}
+
+                        , {
+                            field: 'id',
+                            title: 'ID',
+                            width: 80,
+                            fixed: 'left',
+                            unresize: true,
+                            sort: true,
+                            hide: true
+                        }, {field: 'file_name', title: '文件名称'}
+                        , {field: 'upload_status', title: '上传状态', width: 220}
+                        , {field: 'create_time', title: '创建时间', width: 220}
+                        , {field: 'update_time', title: '完成时间', width: 220}
+                        , {field: 'update_by', title: '创建人', width: 220}
+                        , {field: 'status', title: '执行状态', width: 120}
+                        , {fixed: 'right', title: '操作', toolbar: '#barDemo', width: 220}
+                    ]]
+                    , page: true
+                });
+
+                //头工具栏事件
+                table.on('toolbar(test)', function (obj) {
+                    var checkStatus = table.checkStatus(obj.config.id);
+                    switch (obj.event) {
+                        case 'getCheckData':
+                            var data = checkStatus.data;
+                            layer.alert(JSON.stringify(data));
+                            break;
+                        case 'getCheckLength':
+                            var data = checkStatus.data;
+                            layer.msg('选中了：' + data.length + ' 个');
+                            break;
+                        case 'isAll':
+                            layer.msg(checkStatus.isAll ? '全选' : '未全选');
+                            break;
+
+                        //自定义头工具栏右侧图标 - 提示
+                        case 'LAYTABLE_TIPS':
+                            layer.alert('这是工具栏右侧自定义的一个图标按钮');
+                            break;
+                        case 'add':
+                            //获取当前页面的高度
+                            var height = $(document.body).height();
+                            //获取当前页面的宽度
+                            var width = $(document.body).width();
+                            layer.open({
+                                type: 2,
+                                title: "添加任务",
+                                content: '/add/data_menu',
+                                //通过当前页面的高度宽度调节弹窗的大小
+                                area: [Number(width / 1.5) + "px", Number(height * 0.8) + "px"],
+                                skin: 'layui-layer-gray',
+                                yes: function (index, layero) {
+                                    layer.close(index);
+                                }
+                            })
+                            break;
+                    }
+
+                });
+
+                //监听行工具事件
+                table.on('tool(test)', function (obj) {
+                    var data = obj.data;
+                    //console.log(obj)
+                    if (obj.event === 'del') {
+                        layer.confirm('确认删除？', function (index) {
+                                $.ajax({
+                                    url: "/exec/del_file",
+                                    dataType: 'json',
+                                    type: "POST",
+                                    data: {"id": data.id},
+                                    success: function (data) {
+                                        if (data.code == 200) {
+                                            layer.msg('删除成功', {
+                                                icon: 1,
+                                                time: 700 //改成2秒（默认为3秒）
+                                            }, function () {
+                                                table.reload("test");//刷新table
+
+                                            });
+
+                                        }
+                                        if (data.code == 300000) {
+                                           layer.msg(data.message, {
+                                                icon: 1,
+                                                time: 2000 //改成2秒（默认为3秒）
+                                            }, function () {
+                                                window.location.href = document.location;
+
+                                            });
+                                        }
+
+                                    },
+
+                                });
+                            }
+                        );
+                    } else if (obj.event === 'detail') {
+                        //获取当前页面的高度
+                        var height = $(document.body).height();
+                        //获取当前页面的宽度
+                        var width = $(document.body).width();
+                        layer.open({
+                            type: 2,
+                            title: "详细日志",
+                            content: '/loginfo?id=' + data.id, //这里content是一个URL，如果你不想让iframe出现滚动条，你还可以content: ['http://sentsin.com', 'no']
+                            //通过当前页面的高度宽度调节弹窗的大小
+                            area: [Number(width / 1.5) + "px", Number(height * 0.8) + "px"],
+                            skin: 'layui-layer-gray',
+                            yes: function (index, layero) {
+                                layer.iframeAuto(index);
+                                layer.close(index);
+                            }
+                        })
+
+                    } else if (obj.event === 'exec') {
+                        layer.confirm('确认执行？', function (index) {
+                                $.ajax({
+                                    url: "/exec/file_list",
+                                    dataType: 'json',
+                                    type: "POST",
+                                    data: {
+                                        "id": data.id
+                                    },
+                                    success: function (data) {
+
+                                        if (data.code == 200) {
+                                            layer.msg(data.message, {
+                                                icon: 1,
+                                                time: 2000 //改成2秒（默认为3秒）
+                                            }, function () {
+                                                table.reload("test");//刷新table
+
+                                            });
+
+                                        } else if (data.code == 300000) {
+                                            layer.msg(data.message, {
+                                                icon: 1,
+                                                time: 3000 //改成2秒（默认为3秒）
+                                            }, function () {
+                                                table.reload("test");//刷新table
+
+                                            });
+                                        }
+
+                                    }, error: function (data) {
+                                        layer.msg('未知异常', {
+                                            icon: 1,
+                                            time: 3000 //改成2秒（默认为3秒）
+                                        }, function () {
+                                            table.reload("test");//刷新table
+
+                                        });
+
+                                    }
+
+                                });
+                            }
+                        );
+                    }
+                })
+                ;
+
+
+                $("#searchBtn1").click(function () {
+                    var file_name = document.getElementById("file_name").value
+                    var status = $("#status").val();
+                    table.reload('test', {
+                        url: '/search/file_menu'
+                        , where: {file_name: file_name, status: status} //设定异步数据接口的额外参数
+                        , page: {
+                            curr: 1
+                        }
+                    });
+                })
+            })
+            ;
+
+
+        </script>
+
+    </div>
+
+    <script>
+        layui.use(['upload', 'element', 'layer'], function () {
+            var $ = layui.jquery
+                , upload = layui.upload
+                , element = layui.element
+                , layer = layui.layer;
+
+            //清空文件列表
+            $('#clearList').click(function () {
+                $('#demoList').html('');
+            });
+
+
+            //多文件上传
+            var uploadListIns = upload.render({
+                elem: '#testList'     // 选择文件按钮
+                // ,elemList: $('#demoList') //列表元素对象
+                , url: '/file-upload' //此处用的是第三方的 http 请求演示，实际使用时改成您自己的上传接口即可。
+                , accept: 'file'  //指定允许上传时校验的文件类型，可选值有：images（图片）、file（所有文件）、video（视频）、audio（音频）
+                // ,multiple: false  //是否允许多文件上传。设置 true即可开启。不支持ie8/9
+                // ,number: 5   //设置同时可上传的文件数量，一般配合 multiple 参数出现; 0 不限制
+                , auto: false  //是否选完文件后自动上传。如果设定 false，那么需要设置 bindAction 参数来指向一个其它按钮提交上传
+                , bindAction: '#testListAction'  //指向一个按钮触发上传，一般配合 auto: false 来使用
+                , choose: function (obj) {   //选择文件后的回调函数。返回一个object参数
+                    var that = this;
+                    var files = this.files = obj.pushFile(); //将每次选择的文件追加到文件队列
+
+                    //读取本地文件
+                    obj.preview(function (index, file, result) {
+                        console.log(index);
+                        document.getElementById('name').value = file.name
+
+                    });
+                }
+                , done: function (res, index, upload) { //成功的回调
+                    var that = this;
+                    if (res.code == 0) { //上传成功
+                        layer.msg("上传成功", {
+                            icon: 1,
+                            time: 500 //改成2秒（默认为3秒）
+                        })
+                        document.getElementById('name').value =""
+                        $.ajax({
+                            url: "/insert/fileInfo",
+                            dataType: 'json',
+                            type: "POST",
+                            data: JSON.stringify({
+                                "file_name": res.file_name,
+                            }),
+                            success: function (data) {
+                                if (data.code == 200) {
+                                    //关闭父级页面的表格
+                                    layui.table.reload('test');
+                                }
+                            }
+                        });
+                        delete this.files[index];
+                        return;
+                    }
+                    this.error(index, upload);
+                }
+                , allDone: function (obj) { //多文件上传完毕后的状态回调
+                    console.log(obj)
+                }
+                , error: function (index, upload) { //错误回调
+                    layer.msg("上传失败", {
+                        icon: 1,
+                        time: 500 //改成2秒（默认为3秒）
+                    })
+                }
+                , progress: function (n, elem, e, index) { //注意：index 参数为 layui 2.6.6 新增
+                    element.progress('progress-demo-' + index, n + '%'); //执行进度条。n 即为返回的进度百分比
+                }
+            });
+        })
+    </script>
+    <!-- Mainly scripts -->
+    <script src="../static/js/bootstrap.min.js"></script>
+    <script src="../static/js/jquery.metisMenu.js"></script>
+    <script src="../static/js/jquery.slimscroll.min.js"></script>
+
+    <!-- FooTable -->
+    <script src="../static/js/footable.all.min.js"></script>
+
+    <!-- Custom and plugin javascript -->
+    <script src="../static/js/inspinia.js"></script>
+    <script src="../static/js/pace.min.js"></script>
+
+    <!-- Page-Level Scripts -->
+    <script>
+        $(document).ready(function () {
+
+            $('.footable').footable();
+            $('.footable2').footable();
+
+        });
+
+    </script>
+    <script>
+        layui.use('element', function () {
+            var element = layui.element; //导航的hover效果、二级菜单等功能，需要依赖element模块
+            element.init();
+            //监听导航点击
+            // element.on('nav(demo)', function (elem) {
+            //     //console.log(elem)
+            //     layer.msg(elem.text());
+            // });
+        });
+    </script>
+
+</body>
+
+</html>

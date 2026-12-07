@@ -1,0 +1,36 @@
+INFO     automation_framework.utils.logger:base_api.py:20 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+INFO     automation_framework.utils.logger:base_api.py:77 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+INFO     automation_framework.utils.logger:base_api.py:99 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+INFO     automation_framework.utils.logger:base_api.py:100 当前环境: dataquery, Base URL: https://fsuat.fbank.com
+WARNING  automation_framework.utils.logger:base_api.py:36 SSL验证已禁用 - 环境: dataquery
+INFO     automation_framework.utils.logger:test_dataquery.py:27 数据库连接初始化: fmrealtimedb
+INFO     automation_framework.utils.logger:file_utils.py:42 数据文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.csv
+INFO     automation_framework.utils.logger:file_utils.py:313 成功加载CSV文件: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.csv (编码: gbk, 记录数: 2)
+INFO     automation_framework.utils.logger:test_dataquery.py:104 测试用例: 基础数据查询测试
+INFO     automation_framework.utils.logger:test_dataquery.py:105 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+INFO     automation_framework.utils.logger:test_dataquery.py:120 请求报文：{"body": {"page": "1", "pageSize": "10", "filters": [{"columnName": "id_card_md5", "filterType": "eq", "values": ["fe916fd306aa41109bb2a306d4e72d4e"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_001", "tableCode": "cust_intent_pool"}}
+INFO     automation_framework.utils.logger:base_api.py:139 API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+INFO     automation_framework.utils.logger:base_api.py:143 响应状态码: 200
+DEBUG    automation_framework.utils.logger:base_api.py:148 响应内容: {"header":{"msg":"Success","code":"000000"},"body":{"total":1,"curPage":1,"pageSize":10,"rows":[{"job_type":"","sys_create_date":1777542286000,"batch_id":"cc66fa7afa9731e06b6cba0c6d4774de","intention_status":"1","cloud_with_wx_crop":"未添加","cust_link":"","is_click_outbound":"0","with_wx_crop":"未添加","priority":1,"product_name":"","data_source":"1","receive_status":"","job_status":"3","phone":"","phone_status":"0","job_id":"D1202506040011","id_card_md5":"fe916fd306aa41109bb2a306d4e72d4e","sys_modify_date":1777542286000,"id":5501737,"last_call_type":0,"scene_name":"","plan_id":"20250319001101"}]}}
+INFO     automation_framework.utils.logger:dataquery_api.py:15 请求返回报文：{'header': {'msg': 'Success', 'code': '000000'}, 'body': {'total': 1, 'curPage': 1, 'pageSize': 10, 'rows': [{'job_type': '', 'sys_create_date': 1777542286000, 'batch_id': 'cc66fa7afa9731e06b6cba0c6d4774de', 'intention_status': '1', 'cloud_with_wx_crop': '未添加', 'cust_link': '', 'is_click_outbound': '0', 'with_wx_crop': '未添加', 'priority': 1, 'product_name': '', 'data_source': '1', 'receive_status': '', 'job_status': '3', 'phone': '', 'phone_status': '0', 'job_id': 'D1202506040011', 'id_card_md5': 'fe916fd306aa41109bb2a306d4e72d4e', 'sys_modify_date': 1777542286000, 'id': 5501737, 'last_call_type': 0, 'scene_name': '', 'plan_id': '20250319001101'}]}}
+DEBUG    automation_framework.utils.logger:database_utils.py:125 从池获取连接: fmrealtimedb
+DEBUG    automation_framework.utils.logger:database_utils.py:337 执行SQL: SELECT id_card_md5,intention_status,job_status FROM tmk_cust_intent_pool WHERE id_card_md5 = %s, 参数: ('fe916fd306aa41109bb2a306d4e72d4e',)
+DEBUG    automation_framework.utils.logger:database_utils.py:342 查询返回 1 条记录
+DEBUG    automation_framework.utils.logger:database_utils.py:145 连接归还池: fmrealtimedb
+INFO     automation_framework.utils.logger:test_dataquery.py:132 数据库查询结果：[{'id_card_md5': 'fe916fd306aa41109bb2a306d4e72d4e', 'intention_status': '1', 'job_status': '3'}]
+INFO     automation_framework.utils.logger:test_dataquery.py:176 id_card_md5 'fe916fd306aa41109bb2a306d4e72d4e' 校验通过: intention_status=1, job_status=3
+INFO     automation_framework.utils.logger:test_dataquery.py:178 测试用例: 基础数据查询测试-执行完成！
+INFO     automation_framework.utils.logger:test_dataquery.py:104 测试用例: 数据查询测试002
+INFO     automation_framework.utils.logger:test_dataquery.py:105 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+INFO     automation_framework.utils.logger:test_dataquery.py:120 请求报文：{"body": {"page": "1", "pageSize": "10", "filters": [{"columnName": "id_card_md5", "filterType": "eq", "values": ["fe916fd306aa41109bb2a306d4e72d4e"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_002", "tableCode": "cust_intent_pool"}}
+INFO     automation_framework.utils.logger:base_api.py:139 API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+INFO     automation_framework.utils.logger:base_api.py:143 响应状态码: 200
+DEBUG    automation_framework.utils.logger:base_api.py:148 响应内容: {"header":{"msg":"Success","code":"000000"},"body":{"total":1,"curPage":1,"pageSize":10,"rows":[{"job_type":"","sys_create_date":1777542286000,"batch_id":"cc66fa7afa9731e06b6cba0c6d4774de","intention_status":"1","cloud_with_wx_crop":"未添加","cust_link":"","is_click_outbound":"0","with_wx_crop":"未添加","priority":1,"product_name":"","data_source":"1","receive_status":"","job_status":"3","phone":"","phone_status":"0","job_id":"D1202506040011","id_card_md5":"fe916fd306aa41109bb2a306d4e72d4e","sys_modify_date":1777542286000,"id":5501737,"last_call_type":0,"scene_name":"","plan_id":"20250319001101"}]}}
+INFO     automation_framework.utils.logger:dataquery_api.py:15 请求返回报文：{'header': {'msg': 'Success', 'code': '000000'}, 'body': {'total': 1, 'curPage': 1, 'pageSize': 10, 'rows': [{'job_type': '', 'sys_create_date': 1777542286000, 'batch_id': 'cc66fa7afa9731e06b6cba0c6d4774de', 'intention_status': '1', 'cloud_with_wx_crop': '未添加', 'cust_link': '', 'is_click_outbound': '0', 'with_wx_crop': '未添加', 'priority': 1, 'product_name': '', 'data_source': '1', 'receive_status': '', 'job_status': '3', 'phone': '', 'phone_status': '0', 'job_id': 'D1202506040011', 'id_card_md5': 'fe916fd306aa41109bb2a306d4e72d4e', 'sys_modify_date': 1777542286000, 'id': 5501737, 'last_call_type': 0, 'scene_name': '', 'plan_id': '20250319001101'}]}}
+DEBUG    automation_framework.utils.logger:database_utils.py:125 从池获取连接: fmrealtimedb
+DEBUG    automation_framework.utils.logger:database_utils.py:337 执行SQL: SELECT id_card_md5,intention_status,job_status FROM tmk_cust_intent_pool WHERE id_card_md5 = %s, 参数: ('fe916fd306aa41109bb2a306d4e72d4e',)
+DEBUG    automation_framework.utils.logger:database_utils.py:342 查询返回 1 条记录
+DEBUG    automation_framework.utils.logger:database_utils.py:145 连接归还池: fmrealtimedb
+INFO     automation_framework.utils.logger:test_dataquery.py:132 数据库查询结果：[{'id_card_md5': 'fe916fd306aa41109bb2a306d4e72d4e', 'intention_status': '1', 'job_status': '3'}]
+INFO     automation_framework.utils.logger:test_dataquery.py:176 id_card_md5 'fe916fd306aa41109bb2a306d4e72d4e' 校验通过: intention_status=1, job_status=3
+INFO     automation_framework.utils.logger:test_dataquery.py:178 测试用例: 数据查询测试002-执行完成！

@@ -1,0 +1,32 @@
+{
+  "name": "测试客群_F9ASB6",
+  "crowdCode": "crowd_F9ASB6",
+  "crowdName": "人群_F9ASB6",
+  "pushIntervalType": 0,
+  "pushIntervalList": null,
+  "executeTime": "10:20",
+  "productNo": "product_F9ASB6",
+  "sceneNo": "scene_F9ASB6",
+  "sceneName": "场景_F9ASB6",
+  "busiUser": "user_F9ASB6",
+  "custKey": "cust_id_no",
+  "publicTableRelationTelField": "tel_no",
+  "relationFields": [
+    {
+      "field": "param1",
+      "relationDb": "cdp",
+      "relationTable": "test1",
+      "relationField": "field1",
+      "defaultValue": "11",
+      "type": "string",
+      "desc": "字段描述"
+    }
+  ],
+  "relationKeys": [
+    {
+      "relationDb": "cdp",
+      "relationTable": "test1",
+      "key": "id"
+    }
+  ]
+}

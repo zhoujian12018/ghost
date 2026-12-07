@@ -1,0 +1,48 @@
+# 登录测试数据 - YAML格式
+- test_id: "query_001"
+  description: "基础数据查询测试"
+  seqNo: "test_sequence_001"
+  channelNo: "cust_wecom_follow_users"
+  tableCode: "cust_intent_pool"
+  page: 1
+  pageSize: 20
+  expected_code: "000000"
+  expected_msg: "Success"
+  filters:
+    - column_name: "id_card_md5"
+      filter_type: "eq"
+      values: ["fe916fd306aa41109bb2a306d4e72d4e"]
+    - column_name: "is_ent_wechat_cust"
+      filter_type: "eq"
+      values: ["0"]
+
+- test_id: "query_002"
+  description: "多条件复合查询测试"
+  seqNo: "test_sequence_002"
+  channelNo: "cust_wecom_follow_users"
+  tableCode: "cust_intent_pool"
+  page: 1
+  pageSize: 15
+  expected_code: "000000"
+  expected_msg: "Success"
+  filters:
+    - column_name: "status"
+      filter_type: "in"
+      values: ["active", "pending"]
+    - column_name: "create_time"
+      filter_type: "gte"
+      values: ["2024-01-01"]
+    - column_name: "age"
+      filter_type: "between"
+      values: ["18", "60"]
+
+- test_id: "query_003"
+  description: "无过滤器查询测试"
+  seqNo: "test_sequence_003"
+  channelNo: "cust_wecom_follow_users"
+  tableCode: "cust_intent_pool"
+  page: 1
+  pageSize: 5
+  expected_code: "000000"
+  expected_msg: "Success"
+  # 不包含filters键，将使用默认过滤器

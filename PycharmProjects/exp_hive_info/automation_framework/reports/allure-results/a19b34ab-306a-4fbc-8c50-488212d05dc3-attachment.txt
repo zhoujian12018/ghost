@@ -1,0 +1,9 @@
+INFO     automation_framework.utils.logger:db_utils.py:31 配置文件路径：C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+INFO     automation_framework.utils.logger:db_utils.py:38 db_configs：{'fmrealtimedb': {'host': '10.1.48.203', 'port': 3306, 'user': 'root', 'password': 'Jtv4NE1l', 'database': 'fmrealtimedb', 'charset': 'utf8mb4', 'autocommit': True, 'pool_size': 5}, 'user_db': {'host': 'localhost', 'port': 3306, 'user': 'user_db_user', 'password': 'user_db_password', 'database': 'user_management', 'charset': 'utf8mb4', 'autocommit': True, 'pool_size': 5}, 'log_db': {'host': 'localhost', 'port': 3306, 'user': 'log_db_user', 'password': 'log_db_password', 'database': 'log_analysis', 'charset': 'utf8mb4', 'autocommit': True, 'pool_size': 5}}
+INFO     automation_framework.utils.logger:db_utils.py:40 从 config.yaml 加载数据库配置: fmrealtimedb
+INFO     automation_framework.utils.logger:db_utils.py:67 原生数据库连接成功: fmrealtimedb
+INFO     automation_framework.utils.logger:db_utils.py:77 ORM数据库引擎连接成功: fmrealtimedb
+INFO     automation_framework.utils.logger:test_db_orm_operations.py:18 数据库连接初始化: fmrealtimedb
+INFO     automation_framework.utils.logger:test_db_orm_operations.py:123 开始测试删除借款申请记录
+INFO     automation_framework.utils.logger:db_utils.py:150 ORM插入成功: acct_loan_apply_info
+INFO     automation_framework.utils.logger:db_utils.py:130 原生数据库连接已关闭

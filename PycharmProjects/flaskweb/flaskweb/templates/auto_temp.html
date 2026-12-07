@@ -1,0 +1,330 @@
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Layui</title>
+    <meta name="renderer" content="webkit">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <script src="../static/js/jquery-3.4.1.min.js" type="text/javascript"></script>
+    <link rel="stylesheet" href="../static/layui/css/layui.css" tppabs="http://layui/dist/css/layui.css" media="all">
+    <!-- 注意：如果你直接复制所有代码到本地，上述css路径需要改成你本地的 -->
+
+</head>
+<body>
+<form class="layui-form layui-form-pane" action="" id="insert_info" lay-filter="insert_info">
+    <div class="layui-form-item">
+        <label class="layui-form-label"><span style="color: red;">* </span>名称:</label>
+        <div class="layui-input-block">
+            <input id="projects_name" type="text" name="projects_name" required lay-verify="required" autocomplete="off"
+                   placeholder="请输入任务名称"
+                   class="layui-input">
+        </div>
+    </div>
+    <div class="layui-form-item">
+        <div class="layui-inline">
+            <label class="layui-form-label required"><span style="color: red;">* </span>类型:</label>
+            <div class="layui-input-inline" style="width: 240px">
+                <select id="db_type_fil" name="db_type" lay-verify="required" lay-filter="db_filter">
+                    <option value="">请选择数据库类型</option>
+                    <option value="mysql">mysql</option>
+                    <option value="hive" disabled>hive</option>
+                    <option value="hbase" disabled>hbase</option>
+                </select>
+            </div>
+        </div>
+        <div class="layui-inline">
+            <label class="layui-form-label"><span style="color: red;">* </span>数量:</label>
+            <div class="layui-input-block">
+                <input id="num" type="text" name="num" required lay-verify="required" autocomplete="off" placeholder="请输入数量"
+                       class="layui-input" style="width: 240px">
+            </div>
+        </div>
+    </div>
+    <div class="layui-form-item">
+        <div class="layui-inline">
+            <label class="layui-form-label required"><span style="color: red;">* </span>库名:</label>
+            <div class="layui-input-inline" style="width: 240px">
+                <select id="db_name" name="db_name" lay-verify="required" lay-filter="db_name">
+                </select>
+            </div>
+        </div>
+        <div class="layui-inline">
+            <label class="layui-form-label required"><span style="color: red;">* </span>表名:</label>
+            <div class="layui-input-inline" style="width: 240px">
+                <select id="tb_name" name="tb_name" lay-verify="required" lay-filter="tb_name">
+                </select>
+            </div>
+        </div>
+    </div>
+<!--    <table class="layui-hide" id="test" name="data_table" lay-filter="test" lay-data="{id: 'idTest'}"></table>-->
+
+        <div class="layui-form-item ">
+            <div class="layui-inline">
+                <!--                       <label class="layui-form-label">字段配置:</label>-->
+
+                <!--            <div class="layui-input-block">-->
+                <table class="layui-table" name="data_tb" id="data_tb">
+                    <colgroup>
+                        <col width="150">
+                        <col width="150">
+                        <col width="200">
+                        <col width="200">
+                        <col width="150">
+                    </colgroup>
+                    <thead>
+                    <tr>
+                        <th>字段名</th>
+                        <th>字段类型</th>
+                        <th>备注</th>
+                        <th>构造方法</th>
+                        <th>值</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <td><input type="text" name="column_name"  autocomplete="off"  class="layui-input" value="report" readonly="true"/></td>
+                        <td><input type="text" name="data_type"  autocomplete="off"  class="layui-input" value="bigint" readonly="true"/></td>
+                        <td><input type="text" name="remark_column"  autocomplete="off"  class="layui-input" value="" readonly="true"/></td>
+                        <td><select name="method" lay-verify="required">
+                            <option value="">请选择构造方法</option>
+                            <option value="1">随机身份证</option>
+                            <option value="2">随机产品号</option>
+                            <option value="3">随机日期</option>
+                            <option value="4">自增数字</option>
+                            <option value="5">自定义</option>
+                        </select></td>
+                        <td><input type="text" name="data_value" required autocomplete="off"
+                                   class="layui-input"></td>
+                    </tr>
+                    </tbody>
+                </table>
+                <!--            </div>-->
+            </div>
+        </div>
+
+
+    <div class="layui-form-item layui-form-text">
+        <label class="layui-form-label">备注</label>
+        <div class="layui-input-block">
+            <textarea name="remark" placeholder="请输入备注" class="layui-textarea"></textarea>
+        </div>
+    </div>
+    <div class="layui-form-item" align="center">
+        <button type="button" class="layui-btn" lay-submit="" lay-filter="demo2">提交</button>
+        <button type="button" class="layui-btn" name="close" value="取消" onclick="closeWindow()">取消</button>
+    </div>
+</form>
+
+<script src="../static/layui/layui.js" charset="utf-8"></script>
+<!-- 注意：如果你直接复制所有代码到本地，上述 JS 路径需要改成你本地的 -->
+<script>
+
+    function closeWindow() {//关闭弹出层事件
+        var index = parent.layer.getFrameIndex(window.name);
+        parent.layer.close(index);
+    }
+
+    layui.use('form', function () {
+        var form = layui.form;
+        form.on('submit(demo2)', function (data) {
+            $.ajax({
+                url: "/insert/data_menu",
+                dataType: 'json',
+                type: "POST",
+                data: $('#insert_info').serialize(),
+                success: function (data) {
+                    if (data.code == 200) {
+                        layer.msg(data.message, {
+                            icon: 1,
+                            time: 500 //改成2秒（默认为3秒）
+                        }, function () {
+                            var index = parent.layer.getFrameIndex(window.name);
+                            //再执行关闭
+                            parent.layer.close(index);
+                            //关闭父级页面的表格
+                            parent.layui.table.reload('test');
+
+                        });
+
+                    }
+                    if (data.code == 300000) {
+                        alert(data.message)
+                    }
+
+                },
+                error: function () {
+                    alert(data.message)
+                }
+            });
+        });
+    });
+    layui.use(['form', 'layedit', 'laydate'], function () {
+        var form = layui.form
+            , layer = layui.layer
+            , layedit = layui.layedit
+            , laydate = layui.laydate;
+
+        //日期
+        laydate.render({
+            elem: '#date'
+        });
+        laydate.render({
+            elem: '#date1'
+        });
+
+        //创建一个编辑器
+        var editIndex = layedit.build('LAY_demo_editor');
+
+        //自定义验证规则
+        form.verify({
+            title: function (value) {
+                if (value.length < 5) {
+                    return '标题至少得5个字符啊';
+                }
+            }
+            , pass: [
+                /^[\S]{6,12}$/
+                , '密码必须6到12位，且不能出现空格'
+            ]
+            , content: function (value) {
+                layedit.sync(editIndex);
+            }
+        });
+
+        //监听指定开关
+        form.on('switch(switchTest)', function (data) {
+            layer.msg('开关checked：' + (this.checked ? 'true' : 'false'), {
+                offset: '6px'
+            });
+            layer.tips('温馨提示：请注意开关状态的文字可以随意定义，而不仅仅是ON|OFF', data.othis)
+        });
+
+        //监听提交
+        form.on('submit(demo1)', function (data) {
+            layer.alert(JSON.stringify(data.field), {
+                title: '最终的提交信息'
+            })
+            return false;
+        });
+
+        //表单赋值
+        layui.$('#LAY-component-form-setval').on('click', function () {
+            form.val('example', {
+                "username": "贤心" // "name": "value"
+                , "password": "123456"
+                , "interest": 1
+                , "like[write]": true //复选框选中状态
+                , "close": true //开关状态
+                , "sex": "女"
+                , "desc": "我爱 layui"
+            });
+        });
+
+        //表单取值
+        layui.$('#LAY-component-form-getval').on('click', function () {
+            var data = form.val('example');
+            alert(JSON.stringify(data));
+        });
+
+    });
+
+    layui.use('form', function () {
+        var form = layui.form;
+        form.on('select(db_filter)', function (data) {
+            var url = '/get/mysql_db?db_type=' + data.value;
+            $.get(url, function (data) {
+                $("#db_name").empty();
+                $("#db_name").append(new Option("请选择数据库", ""));
+                $.each(data, function (i) {
+                    $.each(data[i], function () {
+                        $("#db_name").append(new Option(this));
+                        console.log(this);
+                    });
+                });
+                layui.form.render("select");
+            });
+
+        });
+        form.on('select(db_name)', function (data) {
+            var url = '/get/mysql_tb?db_name=' + data.value;
+            $.get(url, function (data) {
+                $("#tb_name").empty();
+                $("#tb_name").append(new Option("请选择表", ""));
+                $.each(data, function (i) {
+                    $.each(data[i], function () {
+                        $("#tb_name").append(new Option(this));
+                        console.log(this);
+                    });
+                });
+                layui.form.render("select");
+            });
+
+        });
+
+        form.on('select(tb_name)', function (data) {
+            var tb_name = data.value
+            layui.use('table', function () {
+                var table = layui.table;
+
+                table.render({
+                    elem: '#test'
+                    , url: '/get/column_info?tb_name=' + tb_name
+                    , title: '字段数据表'
+                    , cols: [[
+                        {field: 'COLUMN_NAME', title: '字段名', width: 150}
+                        , {field: 'remark', title: '备注', width: 120}
+                        , {field: 'type_name', title: '字段类型', width: 120}
+                        , {field: 'COLUMN_KEY', title: 'key类型', width: 90}
+                        , {
+                            field: 'method', title: '构造方法', width: 180, templet: function (d) {
+                                return '<select id="method"  name="method" class="sel_xlk" lay-filter="stateSelect" lay-verify="required" data-state="' + d.logins + '" data-value="' + d.id + '" >' +
+                                    '        <option value="">请选择构造方法</option>' +
+                                    '         <option value="1">随机身份证号</option>' +
+                                    '         <option value="2">随机产品号</option>' +
+                                    '         <option value="3">随机日期</option>' +
+                                    '         <option value="4">自增数字</option>' +
+                                    '         <option value="5">自定义</option>' +
+                                    '    </select>';
+                        }
+                }
+                , {
+                            field: 'data_value', title: '值', templet: function (d) {
+                                return '<input type="text" name="data_value"  autocomplete="off"  class="layui-input"/>';
+                        }
+                }
+            ]] , done: function (res, curr, count) {
+        	  //设置下拉框样式在表格之上 不会遮挡下拉框
+        	  $(".layui-table-body").css('overflow','visible');
+        	  $(".layui-table-box").css('overflow','visible');
+        	  $(".layui-table-view").css('overflow','visible');
+
+              var tableElem = this.elem.next('.layui-table-view');
+              count || tableElem.find('.layui-table-header').css('overflow', 'auto');
+              layui.each(tableElem.find('select[name="method"]'), function (index, item) {
+                  var elem = $(item);
+                  elem.val(elem.data('state')).parents('div.layui-table-cell').css('overflow', 'visible');
+              });
+              form.render();//刷新表单
+          }
+            });
+
+        });
+    }); });
+    form.on('select(stateSelect)', function (data) {//修改类型
+           let id = data.elem.dataset.value; //当前数据的id
+           let logins = data.elem.value; //当前字段变化的值
+           //修改状态
+           //....这里省略一个ajax请求...
+          // 传值：表单变化后的值传递到后台数据库进行实时修改，例如，根据id修改这条数据的状态。
+       });
+
+
+</script>
+<style>
+        td .layui-form-select {
+            margin-top: -10px;
+            margin-left: -15px;
+            margin-right: -15px;}
+    </style>
+</body>
+</html>

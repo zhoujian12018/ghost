@@ -1,0 +1,32 @@
+{
+  "name": "测试客群_Y2jLuc",
+  "crowdCode": "crowd_Y2jLuc",
+  "crowdName": "人群_Y2jLuc",
+  "pushIntervalType": 5,
+  "pushIntervalList": null,
+  "executeTime": "10:20",
+  "productNo": "product_Y2jLuc",
+  "sceneNo": "scene_Y2jLuc",
+  "sceneName": "场景_Y2jLuc",
+  "busiUser": "user_Y2jLuc",
+  "custKey": "cust_id_no",
+  "publicTableRelationTelField": "tel_no",
+  "relationFields": [
+    {
+      "field": "param1",
+      "relationDb": "cdp",
+      "relationTable": "test1",
+      "relationField": "field1",
+      "defaultValue": "11",
+      "type": "string",
+      "desc": "字段描述"
+    }
+  ],
+  "relationKeys": [
+    {
+      "relationDb": "cdp",
+      "relationTable": "test1",
+      "key": "id"
+    }
+  ]
+}

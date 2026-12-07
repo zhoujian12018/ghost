@@ -1,0 +1,23 @@
+# 登录测试数据 - YAML格式
+- test_id: "login_success_normal"
+  username: "huxiaoling"
+  password: "b2082e85980214236595d423ff24991c"
+  expected_status: 0
+  expected_success: true
+  description: "正常登录成功"
+
+- test_id: "login_failure_wrong_password"
+  username: "test_user"
+  password: "wrong_password"
+  expected_status: 1002000000
+  expected_success: false
+  expected_error: "账号密码不正确"
+  description: "密码错误登录失败"
+
+- test_id: "login_failure_user_not_exist"
+  username: "non_existent_user"
+  password: "any_password"
+  expected_status: 1002000000
+  expected_success: false
+  expected_error: "账号密码不正确"
+  description: "用户不存在登录失败"

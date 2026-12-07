@@ -1,0 +1,11 @@
+INFO     automation_framework.utils.logger:base_api.py:20 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+INFO     automation_framework.utils.logger:base_api.py:77 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+INFO     automation_framework.utils.logger:base_api.py:99 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+INFO     automation_framework.utils.logger:base_api.py:100 当前环境: dataquery, Base URL: https://fsuat.fbank.com
+WARNING  automation_framework.utils.logger:base_api.py:36 SSL验证已禁用 - 环境: dataquery
+INFO     automation_framework.utils.logger:file_utils.py:42 数据文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.xlsx
+INFO     automation_framework.utils.logger:file_utils.py:203 尝试使用引擎 openpyxl 加载 Excel 文件: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.xlsx
+WARNING  automation_framework.utils.logger:file_utils.py:211 使用引擎 openpyxl 加载失败: File is not a zip file
+INFO     automation_framework.utils.logger:file_utils.py:203 尝试使用引擎 xlrd 加载 Excel 文件: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.xlsx
+WARNING  automation_framework.utils.logger:file_utils.py:211 使用引擎 xlrd 加载失败: Missing optional dependency 'xlrd'. Install xlrd >= 2.0.1 for xls Excel support Use pip or conda to install xlrd.
+ERROR    automation_framework.utils.logger:file_utils.py:238 加载Excel文件失败: 所有引擎都尝试失败，无法加载 Excel 文件: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.xlsx

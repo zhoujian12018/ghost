@@ -1,0 +1,11 @@
+INFO     automation_framework.utils.logger:base_api.py:20 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+INFO     automation_framework.utils.logger:base_api.py:77 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+INFO     automation_framework.utils.logger:base_api.py:99 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+INFO     automation_framework.utils.logger:base_api.py:100 当前环境: dataquery, Base URL: https://fsuat.fbank.com
+WARNING  automation_framework.utils.logger:base_api.py:36 SSL验证已禁用 - 环境: dataquery
+INFO     automation_framework.utils.logger:test_dataquery.py:23 db_config_name:fmrealtimedb
+INFO     automation_framework.utils.logger:database_utils.py:258 db_name:None
+WARNING  automation_framework.utils.logger:database_utils.py:267 从 YAML 加载配置失败: 环境中没有找到数据库配置: test，使用默认配置或环境变量
+INFO     automation_framework.utils.logger:database_utils.py:91 初始化连接池: localhost:3306/, 最大连接数: 5
+INFO     automation_framework.utils.logger:database_utils.py:238 数据库管理器初始化完成 [fmrealtimedb]: localhost:3306/
+INFO     automation_framework.utils.logger:test_dataquery.py:28 数据库连接初始化: fmrealtimedb

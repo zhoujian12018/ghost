@@ -1,0 +1,136 @@
+2026-04-23 09:10:08,366 - utils.logger - INFO - 执行命令: C:\Users\zhoujianren\AppData\Local\Programs\Python\Python313\python.exe -m pytest testcases/test_login.py --env test
+2026-04-23 09:10:35,086 - automation_framework.utils.logger - INFO - API请求: POST http://192.168.214.26:5051/
+2026-04-23 09:10:35,086 - automation_framework.utils.logger - INFO - 请求体: {'username': 'zhoujian', 'password': 'qiujiahtj1'}
+2026-04-23 09:10:35,175 - automation_framework.utils.logger - INFO - 响应状态码: 500
+2026-04-23 09:10:35,176 - automation_framework.utils.logger - DEBUG - 响应内容: <!doctype html>
+<html lang=en>
+<title>500 Internal Server Error</title>
+<h1>Internal Server Error</h1>
+<p>The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.</p>
+
+2026-04-23 09:10:36,617 - automation_framework.utils.logger - INFO - API请求: POST http://192.168.214.26:5051/
+2026-04-23 09:10:36,617 - automation_framework.utils.logger - INFO - 请求体: {'username': 'wronguser', 'password': 'password123'}
+2026-04-23 09:10:36,636 - automation_framework.utils.logger - INFO - 响应状态码: 500
+2026-04-23 09:10:36,637 - automation_framework.utils.logger - DEBUG - 响应内容: <!doctype html>
+<html lang=en>
+<title>500 Internal Server Error</title>
+<h1>Internal Server Error</h1>
+<p>The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.</p>
+
+2026-04-23 09:10:36,677 - automation_framework.utils.logger - INFO - API请求: POST http://192.168.214.26:5051/
+2026-04-23 09:10:36,677 - automation_framework.utils.logger - INFO - 请求体: {'username': 'testuser', 'password': 'wrongpass'}
+2026-04-23 09:10:36,701 - automation_framework.utils.logger - INFO - 响应状态码: 500
+2026-04-23 09:10:36,701 - automation_framework.utils.logger - DEBUG - 响应内容: <!doctype html>
+<html lang=en>
+<title>500 Internal Server Error</title>
+<h1>Internal Server Error</h1>
+<p>The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.</p>
+
+2026-04-23 09:10:36,742 - automation_framework.utils.logger - INFO - API请求: POST http://192.168.214.26:5051/
+2026-04-23 09:10:36,742 - automation_framework.utils.logger - INFO - 请求体: {'username': '', 'password': 'password123'}
+2026-04-23 09:10:36,747 - automation_framework.utils.logger - INFO - 响应状态码: 500
+2026-04-23 09:10:36,748 - automation_framework.utils.logger - DEBUG - 响应内容: <!doctype html>
+<html lang=en>
+<title>500 Internal Server Error</title>
+<h1>Internal Server Error</h1>
+<p>The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.</p>
+
+2026-04-23 11:28:52,676 - utils.logger - INFO - 执行命令: C:\Users\zhoujianren\AppData\Local\Programs\Python\Python313\python.exe -m pytest testcases/project_a/test_login.py --env test --html=reports/html/report.html
+2026-04-23 11:30:54,979 - utils.logger - INFO - 执行命令: C:\Users\zhoujianren\AppData\Local\Programs\Python\Python313\python.exe -m pytest testcases/project_a/test_login.py --env test --html=reports/html/report.html
+2026-04-23 11:42:54,140 - utils.logger - INFO - 执行命令: C:\Users\zhoujianren\AppData\Local\Programs\Python\Python313\python.exe -m pytest testcases/project_a/test_login.py --env test --html=reports/html/report.html
+2026-04-23 11:44:37,386 - utils.logger - INFO - 执行命令: C:\Users\zhoujianren\AppData\Local\Programs\Python\Python313\python.exe -m pytest testcases/project_a/test_login.py --env test --html=C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\reports\html\report.html
+2026-04-23 13:37:48,743 - utils.logger - INFO - 执行命令: C:\Users\zhoujianren\AppData\Local\Programs\Python\Python313\python.exe -m pytest testcases/project_a/ --env test --html=reports/html/report.html
+2026-04-23 13:43:19,117 - utils.logger - INFO - 执行命令: C:\Users\zhoujianren\AppData\Local\Programs\Python\Python313\python.exe -m pytest testcases/project_a/ --env test --html=reports/html/report.html
+2026-04-23 13:43:42,462 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-04-23 13:43:42,462 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-04-23 13:43:42,471 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-04-23 13:43:42,471 - automation_framework.utils.logger - INFO - 当前环境: test, Base URL: https://authuat.fumin.com
+2026-04-23 13:43:42,472 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: test
+2026-04-23 13:43:42,472 - automation_framework.utils.logger - INFO - 已设置token获取函数
+2026-04-23 13:43:42,474 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-04-23 13:43:45,332 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-04-23 13:43:45,332 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":0,"msg":null,"data":{"expireFlag":0,"fm_sso_sessionid":"0b98e3f75fd54a2eab284a35f9371ba7"}}
+2026-04-23 13:43:45,332 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 0, 'msg': None, 'data': {'expireFlag': 0, 'fm_sso_sessionid': '0b98e3f75fd54a2eab284a35f9371ba7'}}
+2026-04-23 13:43:45,332 - automation_framework.utils.logger - INFO - test_project_a_login 耗时: 2.859秒
+2026-04-23 13:43:45,332 - automation_framework.utils.logger - WARNING - test_project_a_login 第1次失败: 'Response' object has no attribute 'code', 1秒后重试...
+2026-04-23 13:43:46,335 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-04-23 13:43:47,481 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-04-23 13:43:47,482 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":0,"msg":null,"data":{"expireFlag":0,"fm_sso_sessionid":"b66780eb406b439d9a7f14185793fb51"}}
+2026-04-23 13:43:47,482 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 0, 'msg': None, 'data': {'expireFlag': 0, 'fm_sso_sessionid': 'b66780eb406b439d9a7f14185793fb51'}}
+2026-04-23 13:43:47,482 - automation_framework.utils.logger - INFO - test_project_a_login 耗时: 1.148秒
+2026-04-23 13:43:47,482 - automation_framework.utils.logger - WARNING - test_project_a_login 第2次失败: 'Response' object has no attribute 'code', 2秒后重试...
+2026-04-23 13:43:49,485 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-04-23 13:43:50,675 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-04-23 13:43:50,675 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":0,"msg":null,"data":{"expireFlag":0,"fm_sso_sessionid":"efbc08b0aa024e6d9a14478e530b5f50"}}
+2026-04-23 13:43:50,676 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 0, 'msg': None, 'data': {'expireFlag': 0, 'fm_sso_sessionid': 'efbc08b0aa024e6d9a14478e530b5f50'}}
+2026-04-23 13:43:50,676 - automation_framework.utils.logger - INFO - test_project_a_login 耗时: 1.191秒
+2026-04-23 13:43:50,676 - automation_framework.utils.logger - ERROR - test_project_a_login 重试3次后失败
+2026-04-23 13:43:52,037 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-04-23 13:43:52,037 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-04-23 13:43:52,042 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-04-23 13:43:52,043 - automation_framework.utils.logger - INFO - 当前环境: test, Base URL: https://authuat.fumin.com
+2026-04-23 13:43:52,043 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: test
+2026-04-23 13:43:52,043 - automation_framework.utils.logger - INFO - 已设置token获取函数
+2026-04-23 13:43:52,044 - automation_framework.utils.logger - INFO - 执行项目A登录流程...
+2026-04-23 13:43:52,044 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-04-23 13:43:53,069 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-04-23 13:43:53,069 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":0,"msg":null,"data":{"expireFlag":0,"fm_sso_sessionid":"35e71b27c9f44cfa8ad91f0f3c97f7ce"}}
+2026-04-23 13:43:53,069 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 0, 'msg': None, 'data': {'expireFlag': 0, 'fm_sso_sessionid': '35e71b27c9f44cfa8ad91f0f3c97f7ce'}}
+2026-04-23 13:43:53,069 - automation_framework.utils.logger - INFO - 获取到模拟token: 35e71b27c9f44cfa8ad91f0f3c97f7ce
+2026-04-23 13:46:14,007 - utils.logger - INFO - 执行命令: C:\Users\zhoujianren\AppData\Local\Programs\Python\Python313\python.exe -m pytest testcases/project_a/ --env test --html=reports/html/report.html
+2026-04-23 13:46:37,920 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-04-23 13:46:37,920 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-04-23 13:46:37,929 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-04-23 13:46:37,929 - automation_framework.utils.logger - INFO - 当前环境: test, Base URL: https://authuat.fumin.com
+2026-04-23 13:46:37,930 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: test
+2026-04-23 13:46:37,930 - automation_framework.utils.logger - INFO - 已设置token获取函数
+2026-04-23 13:46:37,932 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-04-23 13:46:39,959 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-04-23 13:46:39,959 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":0,"msg":null,"data":{"expireFlag":0,"fm_sso_sessionid":"ec8afb78c5c748ad9339425e3a0da6ce"}}
+2026-04-23 13:46:39,959 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 0, 'msg': None, 'data': {'expireFlag': 0, 'fm_sso_sessionid': 'ec8afb78c5c748ad9339425e3a0da6ce'}}
+2026-04-23 13:46:39,960 - automation_framework.utils.logger - INFO - test_project_a_login 耗时: 2.028秒
+2026-04-23 13:46:39,970 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-04-23 13:46:39,971 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-04-23 13:46:39,976 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-04-23 13:46:39,976 - automation_framework.utils.logger - INFO - 当前环境: test, Base URL: https://authuat.fumin.com
+2026-04-23 13:46:39,976 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: test
+2026-04-23 13:46:39,976 - automation_framework.utils.logger - INFO - 已设置token获取函数
+2026-04-23 13:46:39,977 - automation_framework.utils.logger - INFO - 执行项目A登录流程...
+2026-04-23 13:46:39,978 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-04-23 13:46:41,191 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-04-23 13:46:41,192 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":0,"msg":null,"data":{"expireFlag":0,"fm_sso_sessionid":"0f44c88184dd4944be4ae7de4b1c6b1f"}}
+2026-04-23 13:46:41,192 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 0, 'msg': None, 'data': {'expireFlag': 0, 'fm_sso_sessionid': '0f44c88184dd4944be4ae7de4b1c6b1f'}}
+2026-04-23 13:46:41,192 - automation_framework.utils.logger - INFO - 获取到模拟token: 0f44c88184dd4944be4ae7de4b1c6b1f
+2026-04-23 17:00:17,118 - automation_framework.utils.logger - ERROR - 加载测试数据失败: data/test_data/login_test_data.yaml, 错误: 不支持的数据格式: yml
+2026-04-23 17:03:41,486 - utils.logger - INFO - 执行命令: C:\Users\zhoujianren\AppData\Local\Programs\Python\Python313\python.exe -m pytest testcases/project_a/test.py --env test --html=reports/html/report.html
+2026-04-23 17:04:48,842 - utils.logger - INFO - 执行命令: C:\Users\zhoujianren\AppData\Local\Programs\Python\Python313\python.exe -m pytest testcases/project_a/test.py --env test --html=reports/html/report.html
+2026-04-23 17:07:10,061 - utils.logger - INFO - 执行命令: C:\Users\zhoujianren\AppData\Local\Programs\Python\Python313\python.exe -m pytest testcases/project_a/test.py --env test --html=reports/html/report.html
+2026-04-23 17:50:27,350 - utils.logger - ERROR - 找不到测试模块: test_login/test.py
+2026-04-23 17:50:46,902 - utils.logger - ERROR - 找不到测试模块: project_a/project_a.py
+2026-04-23 17:50:56,168 - utils.logger - INFO - 执行命令: C:\Users\zhoujianren\AppData\Local\Programs\Python\Python313\python.exe -m pytest testcases/project_a/test_login.py --env test --html=reports/html/report.html
+2026-04-23 17:51:19,035 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-04-23 17:51:19,036 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-04-23 17:51:19,053 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-04-23 17:51:19,053 - automation_framework.utils.logger - INFO - 当前环境: test, Base URL: https://authuat.fumin.com
+2026-04-23 17:51:19,053 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: test
+2026-04-23 17:51:19,054 - automation_framework.utils.logger - INFO - 已设置token获取函数
+2026-04-23 17:51:19,056 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-04-23 17:51:20,983 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-04-23 17:51:20,984 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":0,"msg":null,"data":{"expireFlag":0,"fm_sso_sessionid":"e42db79cd2a340878d7f277ecc2629e9"}}
+2026-04-23 17:51:20,984 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 0, 'msg': None, 'data': {'expireFlag': 0, 'fm_sso_sessionid': 'e42db79cd2a340878d7f277ecc2629e9'}}
+2026-04-23 17:51:20,985 - automation_framework.utils.logger - INFO - test_project_a_login 耗时: 1.929秒
+2026-04-23 17:51:20,996 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-04-23 17:51:20,996 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-04-23 17:51:21,002 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-04-23 17:51:21,003 - automation_framework.utils.logger - INFO - 当前环境: test, Base URL: https://authuat.fumin.com
+2026-04-23 17:51:21,003 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: test
+2026-04-23 17:51:21,003 - automation_framework.utils.logger - INFO - 已设置token获取函数
+2026-04-23 17:51:21,004 - automation_framework.utils.logger - INFO - 执行项目A登录流程...
+2026-04-23 17:51:21,005 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-04-23 17:51:21,896 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-04-23 17:51:21,896 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":0,"msg":null,"data":{"expireFlag":0,"fm_sso_sessionid":"16b468137a45450e95a055f89e0f87e8"}}
+2026-04-23 17:51:21,896 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 0, 'msg': None, 'data': {'expireFlag': 0, 'fm_sso_sessionid': '16b468137a45450e95a055f89e0f87e8'}}
+2026-04-23 17:51:21,896 - automation_framework.utils.logger - INFO - 获取到模拟token: 16b468137a45450e95a055f89e0f87e8
+2026-04-23 17:54:06,100 - utils.logger - INFO - 执行命令: C:\Users\zhoujianren\AppData\Local\Programs\Python\Python313\python.exe -m pytest testcases/project_a/test.py --env test --html=reports/html/report.html
+2026-04-23 18:08:50,143 - utils.logger - INFO - 执行命令: C:\Users\zhoujianren\AppData\Local\Programs\Python\Python313\python.exe -m pytest testcases/project_a/test.py --env test --html=reports/html/report.html
+2026-04-23 18:09:42,633 - utils.logger - INFO - 执行命令: C:\Users\zhoujianren\AppData\Local\Programs\Python\Python313\python.exe -m pytest testcases/project_a/test.py --env test --html=reports/html/report.html

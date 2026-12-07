@@ -1,0 +1,32 @@
+{
+  "name": "测试客群_TQJOZy",
+  "crowdCode": "crowd_TQJOZy",
+  "crowdName": "人群_TQJOZy",
+  "pushIntervalType": 0,
+  "pushIntervalList": null,
+  "executeTime": "10:20",
+  "productNo": "product_TQJOZy",
+  "sceneNo": "scene_TQJOZy",
+  "sceneName": "场景_TQJOZy",
+  "busiUser": "user_TQJOZy",
+  "custKey": "cust_id_no",
+  "publicTableRelationTelField": "tel_no",
+  "relationFields": [
+    {
+      "field": "param1",
+      "relationDb": "cdp",
+      "relationTable": "test1",
+      "relationField": "field1",
+      "defaultValue": "11",
+      "type": "string",
+      "desc": "字段描述"
+    }
+  ],
+  "relationKeys": [
+    {
+      "relationDb": "cdp",
+      "relationTable": "test1",
+      "key": "id"
+    }
+  ]
+}

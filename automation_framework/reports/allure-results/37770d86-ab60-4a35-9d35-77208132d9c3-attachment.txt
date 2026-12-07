@@ -1,0 +1,32 @@
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 当前环境: test, Base URL: https://authuat.fumin.com
+[33mWARNING [0m automation_framework.utils.logger:logger.py:95 SSL验证已禁用 - 环境: test
+[33mWARNING [0m automation_framework.utils.logger:logger.py:95 login方法已废弃，请使用get_token(username, password)
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 调用登录接口获取token，用户: zhoujianren
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 响应状态码: 200
+[35mDEBUG   [0m automation_framework.utils.logger:logger.py:91 响应内容: {"code":0,"msg":null,"data":{"expireFlag":0,"fm_sso_sessionid":"36d817e0a8ff484a93e0c8a23b4fff4c"}}
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 登录请求返回报文：{'code': 0, 'msg': None, 'data': {'expireFlag': 0, 'fm_sso_sessionid': '36d817e0a8ff484a93e0c8a23b4fff4c'}}
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 成功获取token: 36d817e0a8ff484a93e0...
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 test_project_a_login 耗时: 3.584秒
+[33mWARNING [0m automation_framework.utils.logger:logger.py:95 test_project_a_login 第1次失败: 'str' object has no attribute 'json', 1秒后重试...
+[33mWARNING [0m automation_framework.utils.logger:logger.py:95 login方法已废弃，请使用get_token(username, password)
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 调用登录接口获取token，用户: zhoujianren
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 响应状态码: 200
+[35mDEBUG   [0m automation_framework.utils.logger:logger.py:91 响应内容: {"code":0,"msg":null,"data":{"expireFlag":0,"fm_sso_sessionid":"62da3813fa394c62a1e2a3c690cf32a4"}}
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 登录请求返回报文：{'code': 0, 'msg': None, 'data': {'expireFlag': 0, 'fm_sso_sessionid': '62da3813fa394c62a1e2a3c690cf32a4'}}
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 成功获取token: 62da3813fa394c62a1e2...
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 test_project_a_login 耗时: 3.190秒
+[33mWARNING [0m automation_framework.utils.logger:logger.py:95 test_project_a_login 第2次失败: 'str' object has no attribute 'json', 2秒后重试...
+[33mWARNING [0m automation_framework.utils.logger:logger.py:95 login方法已废弃，请使用get_token(username, password)
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 调用登录接口获取token，用户: zhoujianren
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 响应状态码: 200
+[35mDEBUG   [0m automation_framework.utils.logger:logger.py:91 响应内容: {"code":0,"msg":null,"data":{"expireFlag":0,"fm_sso_sessionid":"5c541d0bea9b454caf8e7a90a33ea0c8"}}
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 登录请求返回报文：{'code': 0, 'msg': None, 'data': {'expireFlag': 0, 'fm_sso_sessionid': '5c541d0bea9b454caf8e7a90a33ea0c8'}}
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 成功获取token: 5c541d0bea9b454caf8e...
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 test_project_a_login 耗时: 3.110秒
+[1m[31mERROR   [0m automation_framework.utils.logger:logger.py:99 test_project_a_login 重试3次后失败

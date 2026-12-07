@@ -1,0 +1,11 @@
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 当前环境: test, Base URL: https://authuat.fumin.com
+[33mWARNING [0m automation_framework.utils.logger:logger.py:95 SSL验证已禁用 - 环境: test
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 已设置token获取函数
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 响应状态码: 200
+[35mDEBUG   [0m automation_framework.utils.logger:logger.py:91 响应内容: {"code":0,"msg":null,"data":{"expireFlag":0,"fm_sso_sessionid":"5656cc2604484f81b17b99074f3a049e"}}
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 登录请求返回报文：{'code': 0, 'msg': None, 'data': {'expireFlag': 0, 'fm_sso_sessionid': '5656cc2604484f81b17b99074f3a049e'}}
+[32mINFO    [0m automation_framework.utils.logger:logger.py:87 test_project_a_login 耗时: 3.143秒

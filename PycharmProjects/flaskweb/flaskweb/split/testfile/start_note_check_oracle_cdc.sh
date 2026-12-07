@@ -1,0 +1,1 @@
+/opt/flink-1.13.3/bin/flink run --allowNonRestoredState -m yarn-cluster -yjm 1024 -ytm 2048 -ys 6 -ynm flink_note_check_oracle_cdc_utfdb -c com.fbank.bigdata.realtime.oracdc4unifiedaccount.CdcOracleMQStreamingJob .././ora-cdc4unified-account-1.0.0.jar --param.config.path /home/realtime/debug/oracle_warehouse_rt/note_check_oracle_cdc_utfdb/conf/

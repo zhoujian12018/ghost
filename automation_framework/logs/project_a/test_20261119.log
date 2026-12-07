@@ -1,0 +1,589 @@
+2026-11-19 11:22:34,238 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 11:22:34,239 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:22:34,257 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:22:34,258 - automation_framework.utils.logger - INFO - 当前环境: dataquery, Base URL: https://fsuat.fbank.com
+2026-11-19 11:22:34,259 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: dataquery
+2026-11-19 11:22:34,260 - automation_framework.utils.logger - INFO - db_name:fmrealtimedb
+2026-11-19 11:22:34,275 - automation_framework.utils.logger - INFO - 初始化连接池: 10.1.48.203:3306/fmrealtimedb, 最大连接数: 5
+2026-11-19 11:22:34,276 - automation_framework.utils.logger - INFO - 数据库管理器初始化完成 [fmrealtimedb]: 10.1.48.203:3306/fmrealtimedb
+2026-11-19 11:22:34,277 - automation_framework.utils.logger - INFO - 数据库连接初始化: fmrealtimedb
+2026-11-19 11:22:34,289 - automation_framework.utils.logger - DEBUG - 创建新连接: fmrealtimedb
+2026-11-19 11:22:34,289 - automation_framework.utils.logger - DEBUG - 执行SQL: DELETE FROM tmk_cust_intent_pool WHERE id_card_md5 = 'fe916fd306aa41109bb2a306d4e72d4e', 参数: None
+2026-11-19 11:22:34,295 - automation_framework.utils.logger - DEBUG - 连接归还池: fmrealtimedb
+2026-11-19 11:22:34,298 - automation_framework.utils.logger - DEBUG - 从池获取连接: fmrealtimedb
+2026-11-19 11:22:34,301 - automation_framework.utils.logger - INFO - 插入成功 [tmk_cust_intent_pool], ID: 199113
+2026-11-19 11:22:34,328 - automation_framework.utils.logger - DEBUG - 创建新连接: fmrealtimedb
+2026-11-19 11:22:34,329 - automation_framework.utils.logger - DEBUG - 执行SQL: SHOW KEYS FROM tmk_cust_intent_pool WHERE Key_name = 'PRIMARY', 参数: None
+2026-11-19 11:22:34,332 - automation_framework.utils.logger - DEBUG - 连接归还池: fmrealtimedb
+2026-11-19 11:22:34,335 - automation_framework.utils.logger - DEBUG - 从池获取连接: fmrealtimedb
+2026-11-19 11:22:34,335 - automation_framework.utils.logger - DEBUG - 执行SQL: SELECT * FROM tmk_cust_intent_pool WHERE id = %s, 参数: (199113,)
+2026-11-19 11:22:34,340 - automation_framework.utils.logger - DEBUG - 查询返回 1 条记录
+2026-11-19 11:22:34,341 - automation_framework.utils.logger - DEBUG - 连接归还池: fmrealtimedb
+2026-11-19 11:22:34,341 - automation_framework.utils.logger - DEBUG - 连接归还池: fmrealtimedb
+2026-11-19 11:22:34,342 - automation_framework.utils.logger - INFO - 插入成功，返回 ID: {'id': 199113, 'job_id': 'D1202506040011', 'batch_id': 'cc66fa7afa9731e06b6cba0c6d4774de', 'plan_id': '20250319001101', 'sale_id': None, 'sale_name': None, 'sale_org_id': None, 'mt_cust_id': None, 'mt_cust_name': None, 'id_card_md5': 'fe916fd306aa41109bb2a306d4e72d4e', 'scene_no': None, 'scene_name': '', 'product_name': '', 'product_no': None, 'cust_link': '', 'phone': '', 'intention_status': '1', 'job_status': '3', 'job_type': '', 'receive_status': '', 'receive_time': None, 'priority': 1, 'call_status': None, 'intention_degree': None, 'intention_comment': None, 'call_cust_exp': None, 'submit_time': None, 'last_call_time': None, 'last_remark': None, 'delay_data': None, 'create_user_id': None, 'modify_user_id': None, 'create_date': None, 'modify_date': None, 'data_date': None, 'discard_reason': None, 'is_click_outbound': '0', 'intention_already': None, 'call_node': None, 'job_status_res': None, 'last_call_type': 0, 'first_call_time': None, 'real_call_status': None, 'comment': None, 'phone_status': '0', 'data_source': '1', 'follow_up_type': None, 'follow_up_status': None, 'follow_up_next_time': None, 'sys_create_date': datetime.datetime(2026, 11, 19, 11, 21, 29), 'sys_modify_date': datetime.datetime(2026, 11, 19, 11, 21, 29), 'with_wx_crop': '未添加', 'crop_user_names': None, 'crop_user_ids': None, 'last_create_at': None, 'wx_event_time': None, 'cloud_with_wx_crop': '未添加', 'cloud_last_create_at': None, 'clue_apply_type': None, 'fst_loan_apply_date': None, 'fst_loan_result': None, 'fst_quota_apply_date': None, 'fst_quota_result': None, 'is_ent_wechat_cust': None, 'last_wechat_date': None}
+2026-11-19 11:22:34,343 - automation_framework.utils.logger - INFO - 数据文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.yaml
+2026-11-19 11:22:34,353 - automation_framework.utils.logger - INFO - YAML加载了 3 条测试数据
+2026-11-19 11:22:34,353 - automation_framework.utils.logger - INFO - 测试用例: 基础数据查询测试
+2026-11-19 11:22:34,354 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 11:22:34,354 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": 1, "pageSize": 20, "filters": [{"columnName": "id_card_md5", "filterType": "eq", "values": ["fe916fd306aa41109bb2a306d4e72d4e"]}, {"columnName": "is_ent_wechat_cust", "filterType": "eq", "values": ["0"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_001", "tableCode": "cust_intent_pool"}}
+2026-11-19 11:22:34,355 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 11:22:34,443 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:22:34,444 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 11:22:34,444 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 11:22:34,447 - automation_framework.utils.logger - ERROR - 测试失败: 基础数据查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 11:22:34,448 - automation_framework.utils.logger - INFO - 测试用例: 多条件复合查询测试
+2026-11-19 11:22:34,448 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 11:22:34,449 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": 1, "pageSize": 15, "filters": [{"columnName": "status", "filterType": "in", "values": ["active", "pending"]}, {"columnName": "create_time", "filterType": "gte", "values": ["2024-01-01"]}, {"columnName": "age", "filterType": "between", "values": ["18", "60"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_002", "tableCode": "cust_intent_pool"}}
+2026-11-19 11:22:34,449 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 11:22:34,468 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:22:34,469 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 11:22:34,469 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 11:22:34,471 - automation_framework.utils.logger - ERROR - 测试失败: 多条件复合查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 11:22:34,471 - automation_framework.utils.logger - INFO - 测试用例: 无过滤器查询测试
+2026-11-19 11:22:34,472 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 11:22:34,473 - automation_framework.utils.logger - INFO - 数据文件内测试数据，无过滤器参数设置！
+2026-11-19 11:22:34,473 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": 1, "pageSize": 5, "filters": []}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_003", "tableCode": "cust_intent_pool"}}
+2026-11-19 11:22:34,475 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 11:22:34,494 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:22:34,495 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 11:22:34,495 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 11:22:34,497 - automation_framework.utils.logger - ERROR - 测试失败: 无过滤器查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 11:22:36,147 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 11:22:36,147 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:22:36,162 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:22:36,163 - automation_framework.utils.logger - INFO - 当前环境: dataquery, Base URL: https://fsuat.fbank.com
+2026-11-19 11:22:36,163 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: dataquery
+2026-11-19 11:22:36,164 - automation_framework.utils.logger - INFO - 数据库连接初始化: fmrealtimedb
+2026-11-19 11:22:36,168 - automation_framework.utils.logger - INFO - 数据文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.xlsx
+2026-11-19 11:22:36,168 - automation_framework.utils.logger - INFO - 尝试使用引擎 openpyxl 加载 Excel 文件: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.xlsx
+2026-11-19 11:22:36,849 - automation_framework.utils.logger - INFO - 成功使用引擎 openpyxl 加载 Excel 文件
+2026-11-19 11:22:36,854 - automation_framework.utils.logger - INFO - 从Excel加载了 2 条测试数据
+2026-11-19 11:22:36,855 - automation_framework.utils.logger - INFO - 测试用例: 基础数据查询测试
+2026-11-19 11:22:36,855 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 11:22:36,855 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": 1, "pageSize": 10, "filters": [{"columnName": "id_card_md5", "filterType": "eq", "values": ["fe916fd306aa41109bb2a306d4e72d4e"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_001", "tableCode": "cust_intent_pool"}}
+2026-11-19 11:22:36,856 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 11:22:36,980 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:22:36,981 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 11:22:36,981 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 11:22:36,983 - automation_framework.utils.logger - ERROR - 测试失败: 基础数据查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 11:22:36,983 - automation_framework.utils.logger - INFO - 测试用例: 数据查询测试002
+2026-11-19 11:22:36,984 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 11:22:36,984 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": 1, "pageSize": 10, "filters": [{"columnName": "id_card_md5", "filterType": "eq", "values": ["fe916fd306aa41109bb2a306d4e72d4e"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_002", "tableCode": "cust_intent_pool"}}
+2026-11-19 11:22:36,985 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 11:22:36,998 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:22:36,999 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 11:22:36,999 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 11:22:37,001 - automation_framework.utils.logger - ERROR - 测试失败: 数据查询测试002 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 11:22:37,095 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 11:22:37,095 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:22:37,149 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:22:37,150 - automation_framework.utils.logger - INFO - 当前环境: dataquery, Base URL: https://fsuat.fbank.com
+2026-11-19 11:22:37,150 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: dataquery
+2026-11-19 11:22:37,151 - automation_framework.utils.logger - INFO - 数据库连接初始化: fmrealtimedb
+2026-11-19 11:22:37,152 - automation_framework.utils.logger - INFO - 数据文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.csv
+2026-11-19 11:22:37,153 - automation_framework.utils.logger - INFO - 成功加载CSV文件: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.csv (编码: gbk, 记录数: 2)
+2026-11-19 11:22:37,154 - automation_framework.utils.logger - INFO - 测试用例: 基础数据查询测试
+2026-11-19 11:22:37,156 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 11:22:37,156 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": "1", "pageSize": "10", "filters": [{"columnName": "id_card_md5", "filterType": "eq", "values": ["fe916fd306aa41109bb2a306d4e72d4e"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_001", "tableCode": "cust_intent_pool"}}
+2026-11-19 11:22:37,157 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 11:22:37,300 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:22:37,301 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 11:22:37,301 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 11:22:37,303 - automation_framework.utils.logger - ERROR - 测试失败: 基础数据查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 11:22:37,413 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 11:22:37,414 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:22:37,423 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:22:37,423 - automation_framework.utils.logger - INFO - 当前环境: test, Base URL: https://authuat.fumin.com
+2026-11-19 11:22:37,424 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: test
+2026-11-19 11:22:37,424 - automation_framework.utils.logger - INFO - 已设置token获取函数
+2026-11-19 11:22:37,426 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 11:22:37,506 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:22:37,506 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":1002000000,"msg":"账号密码不正确","data":null}
+2026-11-19 11:22:37,507 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 1002000000, 'msg': '账号密码不正确', 'data': None}
+2026-11-19 11:22:37,507 - automation_framework.utils.logger - INFO - test_project_a_login 耗时: 0.082秒
+2026-11-19 11:22:37,508 - automation_framework.utils.logger - WARNING - test_project_a_login 第1次失败: assert 1002000000 in [0, 401]
+ +  where 1002000000 = <built-in method get of dict object at 0x00000268BC688780>('code')
+ +    where <built-in method get of dict object at 0x00000268BC688780> = {'code': 1002000000, 'data': None, 'msg': '账号密码不正确'}.get
+ +      where {'code': 1002000000, 'data': None, 'msg': '账号密码不正确'} = json()
+ +        where json = <Response [200]>.json, 1秒后重试...
+2026-11-19 11:22:38,514 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 11:22:38,534 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:22:38,534 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":1002000000,"msg":"账号密码不正确","data":null}
+2026-11-19 11:22:38,534 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 1002000000, 'msg': '账号密码不正确', 'data': None}
+2026-11-19 11:22:38,535 - automation_framework.utils.logger - INFO - test_project_a_login 耗时: 0.022秒
+2026-11-19 11:22:38,535 - automation_framework.utils.logger - WARNING - test_project_a_login 第2次失败: assert 1002000000 in [0, 401]
+ +  where 1002000000 = <built-in method get of dict object at 0x00000268BC688340>('code')
+ +    where <built-in method get of dict object at 0x00000268BC688340> = {'code': 1002000000, 'data': None, 'msg': '账号密码不正确'}.get
+ +      where {'code': 1002000000, 'data': None, 'msg': '账号密码不正确'} = json()
+ +        where json = <Response [200]>.json, 2秒后重试...
+2026-11-19 11:22:40,537 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 11:22:40,595 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:22:40,595 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":1002000000,"msg":"账号密码不正确","data":null}
+2026-11-19 11:22:40,596 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 1002000000, 'msg': '账号密码不正确', 'data': None}
+2026-11-19 11:22:40,597 - automation_framework.utils.logger - INFO - test_project_a_login 耗时: 0.060秒
+2026-11-19 11:22:40,599 - automation_framework.utils.logger - ERROR - test_project_a_login 重试3次后失败
+2026-11-19 11:22:40,626 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 11:22:40,627 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:22:40,642 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:22:40,643 - automation_framework.utils.logger - INFO - 当前环境: test, Base URL: https://authuat.fumin.com
+2026-11-19 11:22:40,644 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: test
+2026-11-19 11:22:40,645 - automation_framework.utils.logger - INFO - 已设置token获取函数
+2026-11-19 11:22:40,657 - automation_framework.utils.logger - INFO - 执行项目A登录流程...
+2026-11-19 11:22:40,658 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 11:22:40,727 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:22:40,728 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":1002000000,"msg":"账号密码不正确","data":null}
+2026-11-19 11:22:40,728 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 1002000000, 'msg': '账号密码不正确', 'data': None}
+2026-11-19 11:22:40,830 - project_project_a - INFO - 生成测试报告: reports\project_a\html\report.html
+2026-11-19 11:22:40,831 - automation_framework.utils.logger - INFO - 邮件发送已禁用，跳过发送
+2026-11-19 11:26:54,012 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 11:26:54,018 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:26:54,034 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:26:54,034 - automation_framework.utils.logger - INFO - 当前环境: dataquery, Base URL: https://fsuat.fbank.com
+2026-11-19 11:26:54,035 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: dataquery
+2026-11-19 11:26:54,036 - automation_framework.utils.logger - INFO - db_name:fmrealtimedb
+2026-11-19 11:26:54,049 - automation_framework.utils.logger - INFO - 初始化连接池: 10.1.48.203:3306/fmrealtimedb, 最大连接数: 5
+2026-11-19 11:26:54,050 - automation_framework.utils.logger - INFO - 数据库管理器初始化完成 [fmrealtimedb]: 10.1.48.203:3306/fmrealtimedb
+2026-11-19 11:26:54,050 - automation_framework.utils.logger - INFO - 数据库连接初始化: fmrealtimedb
+2026-11-19 11:26:54,058 - automation_framework.utils.logger - DEBUG - 创建新连接: fmrealtimedb
+2026-11-19 11:26:54,058 - automation_framework.utils.logger - DEBUG - 执行SQL: DELETE FROM tmk_cust_intent_pool WHERE id_card_md5 = 'fe916fd306aa41109bb2a306d4e72d4e', 参数: None
+2026-11-19 11:26:54,063 - automation_framework.utils.logger - DEBUG - 连接归还池: fmrealtimedb
+2026-11-19 11:26:54,066 - automation_framework.utils.logger - DEBUG - 从池获取连接: fmrealtimedb
+2026-11-19 11:26:54,071 - automation_framework.utils.logger - INFO - 插入成功 [tmk_cust_intent_pool], ID: 199114
+2026-11-19 11:26:54,096 - automation_framework.utils.logger - DEBUG - 创建新连接: fmrealtimedb
+2026-11-19 11:26:54,097 - automation_framework.utils.logger - DEBUG - 执行SQL: SHOW KEYS FROM tmk_cust_intent_pool WHERE Key_name = 'PRIMARY', 参数: None
+2026-11-19 11:26:54,099 - automation_framework.utils.logger - DEBUG - 连接归还池: fmrealtimedb
+2026-11-19 11:26:54,101 - automation_framework.utils.logger - DEBUG - 从池获取连接: fmrealtimedb
+2026-11-19 11:26:54,101 - automation_framework.utils.logger - DEBUG - 执行SQL: SELECT * FROM tmk_cust_intent_pool WHERE id = %s, 参数: (199114,)
+2026-11-19 11:26:54,105 - automation_framework.utils.logger - DEBUG - 查询返回 1 条记录
+2026-11-19 11:26:54,106 - automation_framework.utils.logger - DEBUG - 连接归还池: fmrealtimedb
+2026-11-19 11:26:54,106 - automation_framework.utils.logger - DEBUG - 连接归还池: fmrealtimedb
+2026-11-19 11:26:54,106 - automation_framework.utils.logger - INFO - 插入成功，返回 ID: {'id': 199114, 'job_id': 'D1202506040011', 'batch_id': 'cc66fa7afa9731e06b6cba0c6d4774de', 'plan_id': '20250319001101', 'sale_id': None, 'sale_name': None, 'sale_org_id': None, 'mt_cust_id': None, 'mt_cust_name': None, 'id_card_md5': 'fe916fd306aa41109bb2a306d4e72d4e', 'scene_no': None, 'scene_name': '', 'product_name': '', 'product_no': None, 'cust_link': '', 'phone': '', 'intention_status': '1', 'job_status': '3', 'job_type': '', 'receive_status': '', 'receive_time': None, 'priority': 1, 'call_status': None, 'intention_degree': None, 'intention_comment': None, 'call_cust_exp': None, 'submit_time': None, 'last_call_time': None, 'last_remark': None, 'delay_data': None, 'create_user_id': None, 'modify_user_id': None, 'create_date': None, 'modify_date': None, 'data_date': None, 'discard_reason': None, 'is_click_outbound': '0', 'intention_already': None, 'call_node': None, 'job_status_res': None, 'last_call_type': 0, 'first_call_time': None, 'real_call_status': None, 'comment': None, 'phone_status': '0', 'data_source': '1', 'follow_up_type': None, 'follow_up_status': None, 'follow_up_next_time': None, 'sys_create_date': datetime.datetime(2026, 11, 19, 11, 25, 49), 'sys_modify_date': datetime.datetime(2026, 11, 19, 11, 25, 49), 'with_wx_crop': '未添加', 'crop_user_names': None, 'crop_user_ids': None, 'last_create_at': None, 'wx_event_time': None, 'cloud_with_wx_crop': '未添加', 'cloud_last_create_at': None, 'clue_apply_type': None, 'fst_loan_apply_date': None, 'fst_loan_result': None, 'fst_quota_apply_date': None, 'fst_quota_result': None, 'is_ent_wechat_cust': None, 'last_wechat_date': None}
+2026-11-19 11:26:54,109 - automation_framework.utils.logger - INFO - 数据文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.yaml
+2026-11-19 11:26:54,129 - automation_framework.utils.logger - INFO - YAML加载了 3 条测试数据
+2026-11-19 11:26:54,132 - automation_framework.utils.logger - INFO - 测试用例: 基础数据查询测试
+2026-11-19 11:26:54,133 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 11:26:54,133 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": 1, "pageSize": 20, "filters": [{"columnName": "id_card_md5", "filterType": "eq", "values": ["fe916fd306aa41109bb2a306d4e72d4e"]}, {"columnName": "is_ent_wechat_cust", "filterType": "eq", "values": ["0"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_001", "tableCode": "cust_intent_pool"}}
+2026-11-19 11:26:54,134 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 11:26:54,218 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:26:54,219 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 11:26:54,220 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 11:26:54,224 - automation_framework.utils.logger - ERROR - 测试失败: 基础数据查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 11:26:54,227 - automation_framework.utils.logger - INFO - 测试用例: 多条件复合查询测试
+2026-11-19 11:26:54,228 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 11:26:54,229 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": 1, "pageSize": 15, "filters": [{"columnName": "status", "filterType": "in", "values": ["active", "pending"]}, {"columnName": "create_time", "filterType": "gte", "values": ["2024-01-01"]}, {"columnName": "age", "filterType": "between", "values": ["18", "60"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_002", "tableCode": "cust_intent_pool"}}
+2026-11-19 11:26:54,230 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 11:26:54,258 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:26:54,259 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 11:26:54,259 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 11:26:54,261 - automation_framework.utils.logger - ERROR - 测试失败: 多条件复合查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 11:26:54,262 - automation_framework.utils.logger - INFO - 测试用例: 无过滤器查询测试
+2026-11-19 11:26:54,263 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 11:26:54,263 - automation_framework.utils.logger - INFO - 数据文件内测试数据，无过滤器参数设置！
+2026-11-19 11:26:54,264 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": 1, "pageSize": 5, "filters": []}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_003", "tableCode": "cust_intent_pool"}}
+2026-11-19 11:26:54,265 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 11:26:54,281 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:26:54,282 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 11:26:54,282 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 11:26:54,285 - automation_framework.utils.logger - ERROR - 测试失败: 无过滤器查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 11:26:55,866 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 11:26:55,873 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:26:55,889 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:26:55,890 - automation_framework.utils.logger - INFO - 当前环境: dataquery, Base URL: https://fsuat.fbank.com
+2026-11-19 11:26:55,891 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: dataquery
+2026-11-19 11:26:55,891 - automation_framework.utils.logger - INFO - 数据库连接初始化: fmrealtimedb
+2026-11-19 11:26:55,893 - automation_framework.utils.logger - INFO - 数据文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.xlsx
+2026-11-19 11:26:55,894 - automation_framework.utils.logger - INFO - 尝试使用引擎 openpyxl 加载 Excel 文件: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.xlsx
+2026-11-19 11:26:56,498 - automation_framework.utils.logger - INFO - 成功使用引擎 openpyxl 加载 Excel 文件
+2026-11-19 11:26:56,503 - automation_framework.utils.logger - INFO - 从Excel加载了 2 条测试数据
+2026-11-19 11:26:56,504 - automation_framework.utils.logger - INFO - 测试用例: 基础数据查询测试
+2026-11-19 11:26:56,505 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 11:26:56,505 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": 1, "pageSize": 10, "filters": [{"columnName": "id_card_md5", "filterType": "eq", "values": ["fe916fd306aa41109bb2a306d4e72d4e"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_001", "tableCode": "cust_intent_pool"}}
+2026-11-19 11:26:56,506 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 11:26:56,593 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:26:56,594 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 11:26:56,595 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 11:26:56,597 - automation_framework.utils.logger - ERROR - 测试失败: 基础数据查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 11:26:56,598 - automation_framework.utils.logger - INFO - 测试用例: 数据查询测试002
+2026-11-19 11:26:56,598 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 11:26:56,599 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": 1, "pageSize": 10, "filters": [{"columnName": "id_card_md5", "filterType": "eq", "values": ["fe916fd306aa41109bb2a306d4e72d4e"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_002", "tableCode": "cust_intent_pool"}}
+2026-11-19 11:26:56,600 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 11:26:56,617 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:26:56,618 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 11:26:56,619 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 11:26:56,621 - automation_framework.utils.logger - ERROR - 测试失败: 数据查询测试002 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 11:26:56,661 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 11:26:56,662 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:26:56,675 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:26:56,675 - automation_framework.utils.logger - INFO - 当前环境: dataquery, Base URL: https://fsuat.fbank.com
+2026-11-19 11:26:56,678 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: dataquery
+2026-11-19 11:26:56,678 - automation_framework.utils.logger - INFO - 数据库连接初始化: fmrealtimedb
+2026-11-19 11:26:56,680 - automation_framework.utils.logger - INFO - 数据文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.csv
+2026-11-19 11:26:56,681 - automation_framework.utils.logger - INFO - 成功加载CSV文件: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.csv (编码: gbk, 记录数: 2)
+2026-11-19 11:26:56,683 - automation_framework.utils.logger - INFO - 测试用例: 基础数据查询测试
+2026-11-19 11:26:56,691 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 11:26:56,692 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": "1", "pageSize": "10", "filters": [{"columnName": "id_card_md5", "filterType": "eq", "values": ["fe916fd306aa41109bb2a306d4e72d4e"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_001", "tableCode": "cust_intent_pool"}}
+2026-11-19 11:26:56,693 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 11:26:56,775 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:26:56,776 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 11:26:56,776 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 11:26:56,778 - automation_framework.utils.logger - ERROR - 测试失败: 基础数据查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 11:26:56,850 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 11:26:56,858 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:26:56,889 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:26:56,890 - automation_framework.utils.logger - INFO - 当前环境: test, Base URL: https://authuat.fumin.com
+2026-11-19 11:26:56,890 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: test
+2026-11-19 11:26:56,891 - automation_framework.utils.logger - INFO - 已设置token获取函数
+2026-11-19 11:26:56,893 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 11:26:56,972 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:26:56,974 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":1002000000,"msg":"账号密码不正确","data":null}
+2026-11-19 11:26:56,975 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 1002000000, 'msg': '账号密码不正确', 'data': None}
+2026-11-19 11:26:56,976 - automation_framework.utils.logger - INFO - test_project_a_login 耗时: 0.083秒
+2026-11-19 11:26:56,977 - automation_framework.utils.logger - WARNING - test_project_a_login 第1次失败: assert 1002000000 in [0, 401]
+ +  where 1002000000 = <built-in method get of dict object at 0x0000021D85884780>('code')
+ +    where <built-in method get of dict object at 0x0000021D85884780> = {'code': 1002000000, 'data': None, 'msg': '账号密码不正确'}.get
+ +      where {'code': 1002000000, 'data': None, 'msg': '账号密码不正确'} = json()
+ +        where json = <Response [200]>.json, 1秒后重试...
+2026-11-19 11:26:57,985 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 11:26:58,006 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:26:58,010 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":1002000000,"msg":"账号密码不正确","data":null}
+2026-11-19 11:26:58,010 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 1002000000, 'msg': '账号密码不正确', 'data': None}
+2026-11-19 11:26:58,011 - automation_framework.utils.logger - INFO - test_project_a_login 耗时: 0.026秒
+2026-11-19 11:26:58,013 - automation_framework.utils.logger - WARNING - test_project_a_login 第2次失败: assert 1002000000 in [0, 401]
+ +  where 1002000000 = <built-in method get of dict object at 0x0000021D85884340>('code')
+ +    where <built-in method get of dict object at 0x0000021D85884340> = {'code': 1002000000, 'data': None, 'msg': '账号密码不正确'}.get
+ +      where {'code': 1002000000, 'data': None, 'msg': '账号密码不正确'} = json()
+ +        where json = <Response [200]>.json, 2秒后重试...
+2026-11-19 11:27:00,016 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 11:27:00,077 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:27:00,078 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":1002000000,"msg":"账号密码不正确","data":null}
+2026-11-19 11:27:00,079 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 1002000000, 'msg': '账号密码不正确', 'data': None}
+2026-11-19 11:27:00,080 - automation_framework.utils.logger - INFO - test_project_a_login 耗时: 0.064秒
+2026-11-19 11:27:00,081 - automation_framework.utils.logger - ERROR - test_project_a_login 重试3次后失败
+2026-11-19 11:27:00,124 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 11:27:00,126 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:27:00,144 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 11:27:00,145 - automation_framework.utils.logger - INFO - 当前环境: test, Base URL: https://authuat.fumin.com
+2026-11-19 11:27:00,146 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: test
+2026-11-19 11:27:00,148 - automation_framework.utils.logger - INFO - 已设置token获取函数
+2026-11-19 11:27:00,153 - automation_framework.utils.logger - INFO - 执行项目A登录流程...
+2026-11-19 11:27:00,154 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 11:27:00,215 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 11:27:00,216 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":1002000000,"msg":"账号密码不正确","data":null}
+2026-11-19 11:27:00,217 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 1002000000, 'msg': '账号密码不正确', 'data': None}
+2026-11-19 11:27:00,897 - project_project_a - INFO - 生成测试报告: reports\project_a\html\report.html
+2026-11-19 11:27:00,898 - automation_framework.utils.logger - INFO - 邮件发送已禁用，跳过发送
+2026-11-19 15:31:24,457 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 15:31:24,459 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:31:24,480 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:31:24,481 - automation_framework.utils.logger - INFO - 当前环境: dataquery, Base URL: https://fsuat.fbank.com
+2026-11-19 15:31:24,482 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: dataquery
+2026-11-19 15:31:24,485 - automation_framework.utils.logger - INFO - db_name:fmrealtimedb
+2026-11-19 15:31:24,496 - automation_framework.utils.logger - INFO - 初始化连接池: 10.1.48.203:3306/fmrealtimedb, 最大连接数: 5
+2026-11-19 15:31:24,497 - automation_framework.utils.logger - INFO - 数据库管理器初始化完成 [fmrealtimedb]: 10.1.48.203:3306/fmrealtimedb
+2026-11-19 15:31:24,498 - automation_framework.utils.logger - INFO - 数据库连接初始化: fmrealtimedb
+2026-11-19 15:31:24,508 - automation_framework.utils.logger - DEBUG - 创建新连接: fmrealtimedb
+2026-11-19 15:31:24,508 - automation_framework.utils.logger - DEBUG - 执行SQL: DELETE FROM tmk_cust_intent_pool WHERE id_card_md5 = 'fe916fd306aa41109bb2a306d4e72d4e', 参数: None
+2026-11-19 15:31:24,513 - automation_framework.utils.logger - DEBUG - 连接归还池: fmrealtimedb
+2026-11-19 15:31:24,515 - automation_framework.utils.logger - DEBUG - 从池获取连接: fmrealtimedb
+2026-11-19 15:31:24,519 - automation_framework.utils.logger - INFO - 插入成功 [tmk_cust_intent_pool], ID: 199116
+2026-11-19 15:31:24,559 - automation_framework.utils.logger - DEBUG - 创建新连接: fmrealtimedb
+2026-11-19 15:31:24,560 - automation_framework.utils.logger - DEBUG - 执行SQL: SHOW KEYS FROM tmk_cust_intent_pool WHERE Key_name = 'PRIMARY', 参数: None
+2026-11-19 15:31:24,562 - automation_framework.utils.logger - DEBUG - 连接归还池: fmrealtimedb
+2026-11-19 15:31:24,564 - automation_framework.utils.logger - DEBUG - 从池获取连接: fmrealtimedb
+2026-11-19 15:31:24,564 - automation_framework.utils.logger - DEBUG - 执行SQL: SELECT * FROM tmk_cust_intent_pool WHERE id = %s, 参数: (199116,)
+2026-11-19 15:31:24,568 - automation_framework.utils.logger - DEBUG - 查询返回 1 条记录
+2026-11-19 15:31:24,568 - automation_framework.utils.logger - DEBUG - 连接归还池: fmrealtimedb
+2026-11-19 15:31:24,569 - automation_framework.utils.logger - DEBUG - 连接归还池: fmrealtimedb
+2026-11-19 15:31:24,569 - automation_framework.utils.logger - INFO - 插入成功，返回 ID: {'id': 199116, 'job_id': 'D1202506040011', 'batch_id': 'cc66fa7afa9731e06b6cba0c6d4774de', 'plan_id': '20250319001101', 'sale_id': None, 'sale_name': None, 'sale_org_id': None, 'mt_cust_id': None, 'mt_cust_name': None, 'id_card_md5': 'fe916fd306aa41109bb2a306d4e72d4e', 'scene_no': None, 'scene_name': '', 'product_name': '', 'product_no': None, 'cust_link': '', 'phone': '', 'intention_status': '1', 'job_status': '3', 'job_type': '', 'receive_status': '', 'receive_time': None, 'priority': 1, 'call_status': None, 'intention_degree': None, 'intention_comment': None, 'call_cust_exp': None, 'submit_time': None, 'last_call_time': None, 'last_remark': None, 'delay_data': None, 'create_user_id': None, 'modify_user_id': None, 'create_date': None, 'modify_date': None, 'data_date': None, 'discard_reason': None, 'is_click_outbound': '0', 'intention_already': None, 'call_node': None, 'job_status_res': None, 'last_call_type': 0, 'first_call_time': None, 'real_call_status': None, 'comment': None, 'phone_status': '0', 'data_source': '1', 'follow_up_type': None, 'follow_up_status': None, 'follow_up_next_time': None, 'sys_create_date': datetime.datetime(2026, 11, 19, 15, 30, 19), 'sys_modify_date': datetime.datetime(2026, 11, 19, 15, 30, 19), 'with_wx_crop': '未添加', 'crop_user_names': None, 'crop_user_ids': None, 'last_create_at': None, 'wx_event_time': None, 'cloud_with_wx_crop': '未添加', 'cloud_last_create_at': None, 'clue_apply_type': None, 'fst_loan_apply_date': None, 'fst_loan_result': None, 'fst_quota_apply_date': None, 'fst_quota_result': None, 'is_ent_wechat_cust': None, 'last_wechat_date': None}
+2026-11-19 15:31:24,571 - automation_framework.utils.logger - INFO - 数据文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.yaml
+2026-11-19 15:31:24,584 - automation_framework.utils.logger - INFO - YAML加载了 3 条测试数据
+2026-11-19 15:31:24,588 - automation_framework.utils.logger - INFO - 测试用例: 基础数据查询测试
+2026-11-19 15:31:24,589 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 15:31:24,589 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": 1, "pageSize": 20, "filters": [{"columnName": "id_card_md5", "filterType": "eq", "values": ["fe916fd306aa41109bb2a306d4e72d4e"]}, {"columnName": "is_ent_wechat_cust", "filterType": "eq", "values": ["0"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_001", "tableCode": "cust_intent_pool"}}
+2026-11-19 15:31:24,590 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 15:31:24,680 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:31:24,681 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 15:31:24,682 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 15:31:24,686 - automation_framework.utils.logger - ERROR - 测试失败: 基础数据查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 15:31:24,688 - automation_framework.utils.logger - INFO - 测试用例: 多条件复合查询测试
+2026-11-19 15:31:24,688 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 15:31:24,689 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": 1, "pageSize": 15, "filters": [{"columnName": "status", "filterType": "in", "values": ["active", "pending"]}, {"columnName": "create_time", "filterType": "gte", "values": ["2024-01-01"]}, {"columnName": "age", "filterType": "between", "values": ["18", "60"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_002", "tableCode": "cust_intent_pool"}}
+2026-11-19 15:31:24,689 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 15:31:24,707 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:31:24,708 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 15:31:24,708 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 15:31:24,710 - automation_framework.utils.logger - ERROR - 测试失败: 多条件复合查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 15:31:24,711 - automation_framework.utils.logger - INFO - 测试用例: 无过滤器查询测试
+2026-11-19 15:31:24,715 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 15:31:24,716 - automation_framework.utils.logger - INFO - 数据文件内测试数据，无过滤器参数设置！
+2026-11-19 15:31:24,717 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": 1, "pageSize": 5, "filters": []}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_003", "tableCode": "cust_intent_pool"}}
+2026-11-19 15:31:24,718 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 15:31:24,739 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:31:24,740 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 15:31:24,740 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 15:31:24,742 - automation_framework.utils.logger - ERROR - 测试失败: 无过滤器查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 15:31:26,127 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 15:31:26,128 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:31:26,141 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:31:26,142 - automation_framework.utils.logger - INFO - 当前环境: dataquery, Base URL: https://fsuat.fbank.com
+2026-11-19 15:31:26,143 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: dataquery
+2026-11-19 15:31:26,143 - automation_framework.utils.logger - INFO - 数据库连接初始化: fmrealtimedb
+2026-11-19 15:31:26,148 - automation_framework.utils.logger - INFO - 数据文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.xlsx
+2026-11-19 15:31:26,150 - automation_framework.utils.logger - INFO - 尝试使用引擎 openpyxl 加载 Excel 文件: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.xlsx
+2026-11-19 15:31:26,782 - automation_framework.utils.logger - INFO - 成功使用引擎 openpyxl 加载 Excel 文件
+2026-11-19 15:31:26,787 - automation_framework.utils.logger - INFO - 从Excel加载了 2 条测试数据
+2026-11-19 15:31:26,788 - automation_framework.utils.logger - INFO - 测试用例: 基础数据查询测试
+2026-11-19 15:31:26,790 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 15:31:26,793 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": 1, "pageSize": 10, "filters": [{"columnName": "id_card_md5", "filterType": "eq", "values": ["fe916fd306aa41109bb2a306d4e72d4e"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_001", "tableCode": "cust_intent_pool"}}
+2026-11-19 15:31:26,795 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 15:31:26,853 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:31:26,858 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 15:31:26,859 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 15:31:26,861 - automation_framework.utils.logger - ERROR - 测试失败: 基础数据查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 15:31:26,862 - automation_framework.utils.logger - INFO - 测试用例: 数据查询测试002
+2026-11-19 15:31:26,862 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 15:31:26,863 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": 1, "pageSize": 10, "filters": [{"columnName": "id_card_md5", "filterType": "eq", "values": ["fe916fd306aa41109bb2a306d4e72d4e"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_002", "tableCode": "cust_intent_pool"}}
+2026-11-19 15:31:26,864 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 15:31:26,877 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:31:26,878 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 15:31:26,879 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 15:31:26,881 - automation_framework.utils.logger - ERROR - 测试失败: 数据查询测试002 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 15:31:26,913 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 15:31:26,917 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:31:26,939 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:31:26,940 - automation_framework.utils.logger - INFO - 当前环境: dataquery, Base URL: https://fsuat.fbank.com
+2026-11-19 15:31:26,941 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: dataquery
+2026-11-19 15:31:26,941 - automation_framework.utils.logger - INFO - 数据库连接初始化: fmrealtimedb
+2026-11-19 15:31:26,943 - automation_framework.utils.logger - INFO - 数据文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.csv
+2026-11-19 15:31:26,948 - automation_framework.utils.logger - INFO - 成功加载CSV文件: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.csv (编码: gbk, 记录数: 2)
+2026-11-19 15:31:26,956 - automation_framework.utils.logger - INFO - 测试用例: 基础数据查询测试
+2026-11-19 15:31:26,957 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 15:31:26,958 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": "1", "pageSize": "10", "filters": [{"columnName": "id_card_md5", "filterType": "eq", "values": ["fe916fd306aa41109bb2a306d4e72d4e"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_001", "tableCode": "cust_intent_pool"}}
+2026-11-19 15:31:26,959 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 15:31:27,020 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:31:27,021 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 15:31:27,022 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 15:31:27,024 - automation_framework.utils.logger - ERROR - 测试失败: 基础数据查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 15:31:27,078 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 15:31:27,079 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:31:27,101 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:31:27,101 - automation_framework.utils.logger - INFO - 当前环境: test, Base URL: https://authuat.fumin.com
+2026-11-19 15:31:27,102 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: test
+2026-11-19 15:31:27,103 - automation_framework.utils.logger - INFO - 调用登录接口获取token，用户: zhoujianren, 端点: /fm-auth-portal/user/login
+2026-11-19 15:31:27,104 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 15:31:30,250 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:31:30,251 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":0,"msg":null,"data":{"expireFlag":0,"fm_sso_sessionid":"95d56f3e88074cbe9eaad83783ee2e0c"}}
+2026-11-19 15:31:30,252 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 0, 'msg': None, 'data': {'expireFlag': 0, 'fm_sso_sessionid': '95d56f3e88074cbe9eaad83783ee2e0c'}}
+2026-11-19 15:31:30,252 - automation_framework.utils.logger - INFO - 成功获取token: 95d56f3e88074cbe9eaa...
+2026-11-19 15:31:30,254 - automation_framework.utils.logger - INFO - 使用token访问API: 95d56f3e88074cbe9eaa...
+2026-11-19 15:31:31,018 - project_project_a - INFO - 生成测试报告: reports\project_a\html\report.html
+2026-11-19 15:31:43,199 - automation_framework.utils.logger - ERROR - 邮件发送失败: [Errno 11002] getaddrinfo failed
+2026-11-19 15:33:27,813 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 15:33:27,814 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:33:27,833 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:33:27,833 - automation_framework.utils.logger - INFO - 当前环境: dataquery, Base URL: https://fsuat.fbank.com
+2026-11-19 15:33:27,835 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: dataquery
+2026-11-19 15:33:27,835 - automation_framework.utils.logger - INFO - db_name:fmrealtimedb
+2026-11-19 15:33:27,846 - automation_framework.utils.logger - INFO - 初始化连接池: 10.1.48.203:3306/fmrealtimedb, 最大连接数: 5
+2026-11-19 15:33:27,847 - automation_framework.utils.logger - INFO - 数据库管理器初始化完成 [fmrealtimedb]: 10.1.48.203:3306/fmrealtimedb
+2026-11-19 15:33:27,848 - automation_framework.utils.logger - INFO - 数据库连接初始化: fmrealtimedb
+2026-11-19 15:33:27,873 - automation_framework.utils.logger - DEBUG - 创建新连接: fmrealtimedb
+2026-11-19 15:33:27,874 - automation_framework.utils.logger - DEBUG - 执行SQL: DELETE FROM tmk_cust_intent_pool WHERE id_card_md5 = 'fe916fd306aa41109bb2a306d4e72d4e', 参数: None
+2026-11-19 15:33:27,878 - automation_framework.utils.logger - DEBUG - 连接归还池: fmrealtimedb
+2026-11-19 15:33:27,880 - automation_framework.utils.logger - DEBUG - 从池获取连接: fmrealtimedb
+2026-11-19 15:33:27,883 - automation_framework.utils.logger - INFO - 插入成功 [tmk_cust_intent_pool], ID: 199117
+2026-11-19 15:33:27,908 - automation_framework.utils.logger - DEBUG - 创建新连接: fmrealtimedb
+2026-11-19 15:33:27,908 - automation_framework.utils.logger - DEBUG - 执行SQL: SHOW KEYS FROM tmk_cust_intent_pool WHERE Key_name = 'PRIMARY', 参数: None
+2026-11-19 15:33:27,912 - automation_framework.utils.logger - DEBUG - 连接归还池: fmrealtimedb
+2026-11-19 15:33:27,914 - automation_framework.utils.logger - DEBUG - 从池获取连接: fmrealtimedb
+2026-11-19 15:33:27,914 - automation_framework.utils.logger - DEBUG - 执行SQL: SELECT * FROM tmk_cust_intent_pool WHERE id = %s, 参数: (199117,)
+2026-11-19 15:33:27,919 - automation_framework.utils.logger - DEBUG - 查询返回 1 条记录
+2026-11-19 15:33:27,919 - automation_framework.utils.logger - DEBUG - 连接归还池: fmrealtimedb
+2026-11-19 15:33:27,919 - automation_framework.utils.logger - DEBUG - 连接归还池: fmrealtimedb
+2026-11-19 15:33:27,920 - automation_framework.utils.logger - INFO - 插入成功，返回 ID: {'id': 199117, 'job_id': 'D1202506040011', 'batch_id': 'cc66fa7afa9731e06b6cba0c6d4774de', 'plan_id': '20250319001101', 'sale_id': None, 'sale_name': None, 'sale_org_id': None, 'mt_cust_id': None, 'mt_cust_name': None, 'id_card_md5': 'fe916fd306aa41109bb2a306d4e72d4e', 'scene_no': None, 'scene_name': '', 'product_name': '', 'product_no': None, 'cust_link': '', 'phone': '', 'intention_status': '1', 'job_status': '3', 'job_type': '', 'receive_status': '', 'receive_time': None, 'priority': 1, 'call_status': None, 'intention_degree': None, 'intention_comment': None, 'call_cust_exp': None, 'submit_time': None, 'last_call_time': None, 'last_remark': None, 'delay_data': None, 'create_user_id': None, 'modify_user_id': None, 'create_date': None, 'modify_date': None, 'data_date': None, 'discard_reason': None, 'is_click_outbound': '0', 'intention_already': None, 'call_node': None, 'job_status_res': None, 'last_call_type': 0, 'first_call_time': None, 'real_call_status': None, 'comment': None, 'phone_status': '0', 'data_source': '1', 'follow_up_type': None, 'follow_up_status': None, 'follow_up_next_time': None, 'sys_create_date': datetime.datetime(2026, 11, 19, 15, 32, 22), 'sys_modify_date': datetime.datetime(2026, 11, 19, 15, 32, 22), 'with_wx_crop': '未添加', 'crop_user_names': None, 'crop_user_ids': None, 'last_create_at': None, 'wx_event_time': None, 'cloud_with_wx_crop': '未添加', 'cloud_last_create_at': None, 'clue_apply_type': None, 'fst_loan_apply_date': None, 'fst_loan_result': None, 'fst_quota_apply_date': None, 'fst_quota_result': None, 'is_ent_wechat_cust': None, 'last_wechat_date': None}
+2026-11-19 15:33:27,926 - automation_framework.utils.logger - INFO - 数据文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.yaml
+2026-11-19 15:33:27,936 - automation_framework.utils.logger - INFO - YAML加载了 3 条测试数据
+2026-11-19 15:33:27,938 - automation_framework.utils.logger - INFO - 测试用例: 基础数据查询测试
+2026-11-19 15:33:27,939 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 15:33:27,940 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": 1, "pageSize": 20, "filters": [{"columnName": "id_card_md5", "filterType": "eq", "values": ["fe916fd306aa41109bb2a306d4e72d4e"]}, {"columnName": "is_ent_wechat_cust", "filterType": "eq", "values": ["0"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_001", "tableCode": "cust_intent_pool"}}
+2026-11-19 15:33:27,941 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 15:33:28,007 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:33:28,008 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 15:33:28,008 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 15:33:28,011 - automation_framework.utils.logger - ERROR - 测试失败: 基础数据查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 15:33:28,012 - automation_framework.utils.logger - INFO - 测试用例: 多条件复合查询测试
+2026-11-19 15:33:28,013 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 15:33:28,014 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": 1, "pageSize": 15, "filters": [{"columnName": "status", "filterType": "in", "values": ["active", "pending"]}, {"columnName": "create_time", "filterType": "gte", "values": ["2024-01-01"]}, {"columnName": "age", "filterType": "between", "values": ["18", "60"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_002", "tableCode": "cust_intent_pool"}}
+2026-11-19 15:33:28,014 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 15:33:28,027 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:33:28,028 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 15:33:28,028 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 15:33:28,031 - automation_framework.utils.logger - ERROR - 测试失败: 多条件复合查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 15:33:28,032 - automation_framework.utils.logger - INFO - 测试用例: 无过滤器查询测试
+2026-11-19 15:33:28,032 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 15:33:28,033 - automation_framework.utils.logger - INFO - 数据文件内测试数据，无过滤器参数设置！
+2026-11-19 15:33:28,038 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": 1, "pageSize": 5, "filters": []}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_003", "tableCode": "cust_intent_pool"}}
+2026-11-19 15:33:28,039 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 15:33:28,058 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:33:28,058 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 15:33:28,059 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 15:33:28,062 - automation_framework.utils.logger - ERROR - 测试失败: 无过滤器查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 15:33:29,512 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 15:33:29,513 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:33:29,526 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:33:29,528 - automation_framework.utils.logger - INFO - 当前环境: dataquery, Base URL: https://fsuat.fbank.com
+2026-11-19 15:33:29,528 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: dataquery
+2026-11-19 15:33:29,529 - automation_framework.utils.logger - INFO - 数据库连接初始化: fmrealtimedb
+2026-11-19 15:33:29,531 - automation_framework.utils.logger - INFO - 数据文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.xlsx
+2026-11-19 15:33:29,532 - automation_framework.utils.logger - INFO - 尝试使用引擎 openpyxl 加载 Excel 文件: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.xlsx
+2026-11-19 15:33:30,135 - automation_framework.utils.logger - INFO - 成功使用引擎 openpyxl 加载 Excel 文件
+2026-11-19 15:33:30,144 - automation_framework.utils.logger - INFO - 从Excel加载了 2 条测试数据
+2026-11-19 15:33:30,146 - automation_framework.utils.logger - INFO - 测试用例: 基础数据查询测试
+2026-11-19 15:33:30,147 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 15:33:30,148 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": 1, "pageSize": 10, "filters": [{"columnName": "id_card_md5", "filterType": "eq", "values": ["fe916fd306aa41109bb2a306d4e72d4e"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_001", "tableCode": "cust_intent_pool"}}
+2026-11-19 15:33:30,149 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 15:33:30,271 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:33:30,276 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 15:33:30,276 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 15:33:30,280 - automation_framework.utils.logger - ERROR - 测试失败: 基础数据查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 15:33:30,281 - automation_framework.utils.logger - INFO - 测试用例: 数据查询测试002
+2026-11-19 15:33:30,281 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 15:33:30,282 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": 1, "pageSize": 10, "filters": [{"columnName": "id_card_md5", "filterType": "eq", "values": ["fe916fd306aa41109bb2a306d4e72d4e"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_002", "tableCode": "cust_intent_pool"}}
+2026-11-19 15:33:30,282 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 15:33:30,296 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:33:30,296 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 15:33:30,297 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 15:33:30,298 - automation_framework.utils.logger - ERROR - 测试失败: 数据查询测试002 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 15:33:30,336 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 15:33:30,337 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:33:30,348 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:33:30,349 - automation_framework.utils.logger - INFO - 当前环境: dataquery, Base URL: https://fsuat.fbank.com
+2026-11-19 15:33:30,350 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: dataquery
+2026-11-19 15:33:30,351 - automation_framework.utils.logger - INFO - 数据库连接初始化: fmrealtimedb
+2026-11-19 15:33:30,353 - automation_framework.utils.logger - INFO - 数据文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.csv
+2026-11-19 15:33:30,354 - automation_framework.utils.logger - INFO - 成功加载CSV文件: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.csv (编码: gbk, 记录数: 2)
+2026-11-19 15:33:30,356 - automation_framework.utils.logger - INFO - 测试用例: 基础数据查询测试
+2026-11-19 15:33:30,365 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 15:33:30,366 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": "1", "pageSize": "10", "filters": [{"columnName": "id_card_md5", "filterType": "eq", "values": ["fe916fd306aa41109bb2a306d4e72d4e"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_001", "tableCode": "cust_intent_pool"}}
+2026-11-19 15:33:30,366 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 15:33:30,437 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:33:30,438 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 15:33:30,439 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 15:33:30,443 - automation_framework.utils.logger - ERROR - 测试失败: 基础数据查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 15:33:30,507 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 15:33:30,508 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:33:30,530 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:33:30,531 - automation_framework.utils.logger - INFO - 当前环境: test, Base URL: https://authuat.fumin.com
+2026-11-19 15:33:30,535 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: test
+2026-11-19 15:33:30,536 - automation_framework.utils.logger - INFO - 调用登录接口获取token，用户: zhoujianren, 端点: /fm-auth-portal/user/login
+2026-11-19 15:33:30,537 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 15:33:33,711 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:33:33,711 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":0,"msg":null,"data":{"expireFlag":0,"fm_sso_sessionid":"bd3b08683f3d46e8ba48279a3b509697"}}
+2026-11-19 15:33:33,712 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 0, 'msg': None, 'data': {'expireFlag': 0, 'fm_sso_sessionid': 'bd3b08683f3d46e8ba48279a3b509697'}}
+2026-11-19 15:33:33,712 - automation_framework.utils.logger - INFO - 成功获取token: bd3b08683f3d46e8ba48...
+2026-11-19 15:33:33,714 - automation_framework.utils.logger - INFO - 使用token访问API: bd3b08683f3d46e8ba48...
+2026-11-19 15:33:34,245 - project_project_a - INFO - 生成测试报告: reports\project_a\html\report.html
+2026-11-19 15:33:46,373 - automation_framework.utils.logger - ERROR - 邮件发送失败: [Errno 11002] getaddrinfo failed
+2026-11-19 15:39:30,976 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 15:39:30,978 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:39:30,994 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:39:30,995 - automation_framework.utils.logger - INFO - 当前环境: dataquery, Base URL: https://fsuat.fbank.com
+2026-11-19 15:39:30,996 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: dataquery
+2026-11-19 15:39:30,996 - automation_framework.utils.logger - INFO - db_name:fmrealtimedb
+2026-11-19 15:39:31,010 - automation_framework.utils.logger - INFO - 初始化连接池: 10.1.48.203:3306/fmrealtimedb, 最大连接数: 5
+2026-11-19 15:39:31,011 - automation_framework.utils.logger - INFO - 数据库管理器初始化完成 [fmrealtimedb]: 10.1.48.203:3306/fmrealtimedb
+2026-11-19 15:39:31,012 - automation_framework.utils.logger - INFO - 数据库连接初始化: fmrealtimedb
+2026-11-19 15:39:31,038 - automation_framework.utils.logger - DEBUG - 创建新连接: fmrealtimedb
+2026-11-19 15:39:31,040 - automation_framework.utils.logger - DEBUG - 执行SQL: DELETE FROM tmk_cust_intent_pool WHERE id_card_md5 = 'fe916fd306aa41109bb2a306d4e72d4e', 参数: None
+2026-11-19 15:39:31,045 - automation_framework.utils.logger - DEBUG - 连接归还池: fmrealtimedb
+2026-11-19 15:39:31,047 - automation_framework.utils.logger - DEBUG - 从池获取连接: fmrealtimedb
+2026-11-19 15:39:31,049 - automation_framework.utils.logger - INFO - 插入成功 [tmk_cust_intent_pool], ID: 199118
+2026-11-19 15:39:31,054 - automation_framework.utils.logger - DEBUG - 创建新连接: fmrealtimedb
+2026-11-19 15:39:31,054 - automation_framework.utils.logger - DEBUG - 执行SQL: SHOW KEYS FROM tmk_cust_intent_pool WHERE Key_name = 'PRIMARY', 参数: None
+2026-11-19 15:39:31,057 - automation_framework.utils.logger - DEBUG - 连接归还池: fmrealtimedb
+2026-11-19 15:39:31,058 - automation_framework.utils.logger - DEBUG - 从池获取连接: fmrealtimedb
+2026-11-19 15:39:31,059 - automation_framework.utils.logger - DEBUG - 执行SQL: SELECT * FROM tmk_cust_intent_pool WHERE id = %s, 参数: (199118,)
+2026-11-19 15:39:31,063 - automation_framework.utils.logger - DEBUG - 查询返回 1 条记录
+2026-11-19 15:39:31,063 - automation_framework.utils.logger - DEBUG - 连接归还池: fmrealtimedb
+2026-11-19 15:39:31,063 - automation_framework.utils.logger - DEBUG - 连接归还池: fmrealtimedb
+2026-11-19 15:39:31,064 - automation_framework.utils.logger - INFO - 插入成功，返回 ID: {'id': 199118, 'job_id': 'D1202506040011', 'batch_id': 'cc66fa7afa9731e06b6cba0c6d4774de', 'plan_id': '20250319001101', 'sale_id': None, 'sale_name': None, 'sale_org_id': None, 'mt_cust_id': None, 'mt_cust_name': None, 'id_card_md5': 'fe916fd306aa41109bb2a306d4e72d4e', 'scene_no': None, 'scene_name': '', 'product_name': '', 'product_no': None, 'cust_link': '', 'phone': '', 'intention_status': '1', 'job_status': '3', 'job_type': '', 'receive_status': '', 'receive_time': None, 'priority': 1, 'call_status': None, 'intention_degree': None, 'intention_comment': None, 'call_cust_exp': None, 'submit_time': None, 'last_call_time': None, 'last_remark': None, 'delay_data': None, 'create_user_id': None, 'modify_user_id': None, 'create_date': None, 'modify_date': None, 'data_date': None, 'discard_reason': None, 'is_click_outbound': '0', 'intention_already': None, 'call_node': None, 'job_status_res': None, 'last_call_type': 0, 'first_call_time': None, 'real_call_status': None, 'comment': None, 'phone_status': '0', 'data_source': '1', 'follow_up_type': None, 'follow_up_status': None, 'follow_up_next_time': None, 'sys_create_date': datetime.datetime(2026, 11, 19, 15, 38, 26), 'sys_modify_date': datetime.datetime(2026, 11, 19, 15, 38, 26), 'with_wx_crop': '未添加', 'crop_user_names': None, 'crop_user_ids': None, 'last_create_at': None, 'wx_event_time': None, 'cloud_with_wx_crop': '未添加', 'cloud_last_create_at': None, 'clue_apply_type': None, 'fst_loan_apply_date': None, 'fst_loan_result': None, 'fst_quota_apply_date': None, 'fst_quota_result': None, 'is_ent_wechat_cust': None, 'last_wechat_date': None}
+2026-11-19 15:39:31,065 - automation_framework.utils.logger - INFO - 数据文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\data\project_a\test_data\dataquery_test_data.yaml
+2026-11-19 15:39:31,082 - automation_framework.utils.logger - INFO - YAML加载了 3 条测试数据
+2026-11-19 15:39:31,087 - automation_framework.utils.logger - INFO - 测试用例: 基础数据查询测试
+2026-11-19 15:39:31,089 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 15:39:31,090 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": 1, "pageSize": 20, "filters": [{"columnName": "id_card_md5", "filterType": "eq", "values": ["fe916fd306aa41109bb2a306d4e72d4e"]}, {"columnName": "is_ent_wechat_cust", "filterType": "eq", "values": ["0"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_001", "tableCode": "cust_intent_pool"}}
+2026-11-19 15:39:31,092 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 15:39:31,175 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:39:31,176 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 15:39:31,176 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 15:39:31,179 - automation_framework.utils.logger - ERROR - 测试失败: 基础数据查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 15:39:31,180 - automation_framework.utils.logger - INFO - 测试用例: 多条件复合查询测试
+2026-11-19 15:39:31,182 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 15:39:31,184 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": 1, "pageSize": 15, "filters": [{"columnName": "status", "filterType": "in", "values": ["active", "pending"]}, {"columnName": "create_time", "filterType": "gte", "values": ["2024-01-01"]}, {"columnName": "age", "filterType": "between", "values": ["18", "60"]}]}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_002", "tableCode": "cust_intent_pool"}}
+2026-11-19 15:39:31,185 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 15:39:31,205 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:39:31,205 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 15:39:31,206 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 15:39:31,208 - automation_framework.utils.logger - ERROR - 测试失败: 多条件复合查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 15:39:31,209 - automation_framework.utils.logger - INFO - 测试用例: 无过滤器查询测试
+2026-11-19 15:39:31,209 - automation_framework.utils.logger - INFO - 测试接口: cust_intent_pool, 期望状态码: 000000, 期望msg: Success
+2026-11-19 15:39:31,210 - automation_framework.utils.logger - INFO - 数据文件内测试数据，无过滤器参数设置！
+2026-11-19 15:39:31,211 - automation_framework.utils.logger - INFO - 请求报文：{"body": {"page": 1, "pageSize": 5, "filters": []}, "header": {"channelNo": "cust_wecom_follow_users", "seqNo": "test_sequence_003", "tableCode": "cust_intent_pool"}}
+2026-11-19 15:39:31,212 - automation_framework.utils.logger - INFO - API请求: POST https://fsuat.fbank.com/data-mart-api/dataquery/data/query
+2026-11-19 15:39:31,227 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:39:31,229 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":102,"msg":"传入的用户名为空!","status":false,"success":false}
+2026-11-19 15:39:31,229 - automation_framework.utils.logger - INFO - 请求返回报文：{'code': 102, 'msg': '传入的用户名为空!', 'status': False, 'success': False}
+2026-11-19 15:39:31,232 - automation_framework.utils.logger - ERROR - 测试失败: 无过滤器查询测试 - 期望状态码 000000, 实际 102
+assert 102 == '000000'
+2026-11-19 15:39:32,757 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 15:39:32,758 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:39:32,773 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:39:32,776 - automation_framework.utils.logger - INFO - 当前环境: test, Base URL: https://authuat.fumin.com
+2026-11-19 15:39:32,778 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: test
+2026-11-19 15:39:32,779 - automation_framework.utils.logger - INFO - 调用登录接口获取token，用户: zhoujianren, 端点: /fm-auth-portal/user/login
+2026-11-19 15:39:32,781 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 15:39:36,061 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:39:36,062 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":0,"msg":null,"data":{"expireFlag":0,"fm_sso_sessionid":"33bb6c00de284898bbf641a5edb0855c"}}
+2026-11-19 15:39:36,062 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 0, 'msg': None, 'data': {'expireFlag': 0, 'fm_sso_sessionid': '33bb6c00de284898bbf641a5edb0855c'}}
+2026-11-19 15:39:36,063 - automation_framework.utils.logger - INFO - 成功获取token: 33bb6c00de284898bbf6...
+2026-11-19 15:39:36,064 - automation_framework.utils.logger - INFO - test_project_a_login 耗时: 3.284秒
+2026-11-19 15:39:36,076 - automation_framework.utils.logger - INFO - 项目根目录: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework
+2026-11-19 15:39:36,079 - automation_framework.utils.logger - INFO - 配置文件路径: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:39:36,088 - automation_framework.utils.logger - INFO - 配置文件加载成功: C:\Users\zhoujianren\PycharmProjects\exp_hive_info\automation_framework\config\config.yaml
+2026-11-19 15:39:36,093 - automation_framework.utils.logger - INFO - 当前环境: test, Base URL: https://authuat.fumin.com
+2026-11-19 15:39:36,093 - automation_framework.utils.logger - WARNING - SSL验证已禁用 - 环境: test
+2026-11-19 15:39:36,094 - automation_framework.utils.logger - INFO - 调用登录接口获取token，用户: zhoujianren, 端点: /fm-auth-portal/user/login
+2026-11-19 15:39:36,095 - automation_framework.utils.logger - INFO - API请求: POST https://authuat.fumin.com/fm-auth-portal/user/login
+2026-11-19 15:39:39,263 - automation_framework.utils.logger - INFO - 响应状态码: 200
+2026-11-19 15:39:39,264 - automation_framework.utils.logger - DEBUG - 响应内容: {"code":0,"msg":null,"data":{"expireFlag":0,"fm_sso_sessionid":"926a0a9499814985a41d0b0bb95ef22d"}}
+2026-11-19 15:39:39,264 - automation_framework.utils.logger - INFO - 登录请求返回报文：{'code': 0, 'msg': None, 'data': {'expireFlag': 0, 'fm_sso_sessionid': '926a0a9499814985a41d0b0bb95ef22d'}}
+2026-11-19 15:39:39,265 - automation_framework.utils.logger - INFO - 成功获取token: 926a0a9499814985a41d...
+2026-11-19 15:39:39,267 - automation_framework.utils.logger - INFO - 使用token访问API: 926a0a9499814985a41d...
+2026-11-19 15:39:39,511 - project_project_a - INFO - 生成测试报告: reports\project_a\html\report.html
+2026-11-19 15:39:51,722 - automation_framework.utils.logger - ERROR - 邮件发送失败: [Errno 11002] getaddrinfo failed
